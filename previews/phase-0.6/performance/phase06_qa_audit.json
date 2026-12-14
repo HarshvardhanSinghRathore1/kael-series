@@ -1,0 +1,63 @@
+{
+  "mp4_streams": [
+    {
+      "file": "test01_queen_and_kael.mp4",
+      "resolution": "720x1280",
+      "fps": "30/1",
+      "frames": 180,
+      "duration_sec": 6.06
+    },
+    {
+      "file": "test02_maid_emotional_acting.mp4",
+      "resolution": "720x1280",
+      "fps": "30/1",
+      "frames": 180,
+      "duration_sec": 6.06
+    },
+    {
+      "file": "test03_commander_walking.mp4",
+      "resolution": "720x1280",
+      "fps": "30/1",
+      "frames": 180,
+      "duration_sec": 6.06
+    },
+    {
+      "file": "test04_character_handover.mp4",
+      "resolution": "720x1280",
+      "fps": "30/1",
+      "frames": 240,
+      "duration_sec": 8.04
+    },
+    {
+      "file": "test05_sun_kingdom.mp4",
+      "resolution": "720x1280",
+      "fps": "30/1",
+      "frames": 240,
+      "duration_sec": 8.04
+    },
+    {
+      "file": "test06_cinematic_lighting.mp4",
+      "resolution": "720x1280",
+      "fps": "30/1",
+      "frames": 240,
+      "duration_sec": 8.04
+    },
+    {
+      "file": "test07_supernatural_awakening.mp4",
+      "resolution": "720x1280",
+      "fps": "30/1",
+      "frames": 180,
+      "duration_sec": 6.06
+    },
+    {
+      "file": "test08_character_turnaround.mp4",
+      "resolution": "720x1280",
+      "fps": "30/1",
+      "frames": 240,
+      "duration_sec": 8.04
+    }
+  ],
+  "qa_frames_checked": 40,
+  "qa_failures": 0,
+  "failures": []
+}

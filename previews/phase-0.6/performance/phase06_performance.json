@@ -1,0 +1,82 @@
+[
+  {
+    "id": "Phase06-Test01-QueenAndKael",
+    "out": "previews/phase-0.6/animations/test01_queen_and_kael.mp4",
+    "frames": 180,
+    "elapsedSec": 169.08,
+    "effectiveFps": 1.06,
+    "avgFrameMs": 939.3,
+    "browserErrors": 0,
+    "sizeBytes": 3771532
+  },
+  {
+    "id": "Phase06-Test02-MaidEmotionalActing",
+    "out": "previews/phase-0.6/animations/test02_maid_emotional_acting.mp4",
+    "frames": 180,
+    "elapsedSec": 142.35,
+    "effectiveFps": 1.26,
+    "avgFrameMs": 790.9,
+    "browserErrors": 0,
+    "sizeBytes": 2398610
+  },
+  {
+    "id": "Phase06-Test03-CommanderWalking",
+    "out": "previews/phase-0.6/animations/test03_commander_walking.mp4",
+    "frames": 180,
+    "elapsedSec": 150.78,
+    "effectiveFps": 1.19,
+    "avgFrameMs": 837.7,
+    "browserErrors": 0,
+    "sizeBytes": 2471146
+  },
+  {
+    "id": "Phase06-Test04-CharacterHandover",
+    "out": "previews/phase-0.6/animations/test04_character_handover.mp4",
+    "frames": 240,
+    "elapsedSec": 227.46,
+    "effectiveFps": 1.06,
+    "avgFrameMs": 947.8,
+    "browserErrors": 0,
+    "sizeBytes": 3677804
+  },
+  {
+    "id": "Phase06-Test05-SunKingdom",
+    "out": "previews/phase-0.6/animations/test05_sun_kingdom.mp4",
+    "frames": 240,
+    "elapsedSec": 200.18,
+    "effectiveFps": 1.2,
+    "avgFrameMs": 834.1,
+    "browserErrors": 0,
+    "sizeBytes": 6849939
+  },
+  {
+    "id": "Phase06-Test06-CinematicLighting",
+    "out": "previews/phase-0.6/animations/test06_cinematic_lighting.mp4",
+    "frames": 240,
+    "elapsedSec": 177.97,
+    "effectiveFps": 1.35,
+    "avgFrameMs": 741.5,
+    "browserErrors": 0,
+    "sizeBytes": 2659715
+  },
+  {
+    "id": "Phase06-Test07-SupernaturalAwakening",
+    "out": "previews/phase-0.6/animations/test07_supernatural_awakening.mp4",
+    "frames": 180,
+    "elapsedSec": 128.18,
+    "effectiveFps": 1.4,
+    "avgFrameMs": 712.1,
+    "browserErrors": 0,
+    "sizeBytes": 3082590
+  },
+  {
+    "id": "Phase06-Test08-CharacterTurnaround",
+    "out": "previews/phase-0.6/animations/test08_character_turnaround.mp4",
+    "frames": 240,
+    "elapsedSec": 132.03,
+    "effectiveFps": 1.82,
+    "avgFrameMs": 550.1,
+    "browserErrors": 0,
+    "sizeBytes": 6717231
+  }
+]

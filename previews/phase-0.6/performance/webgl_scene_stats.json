@@ -1,0 +1,66 @@
+[
+  {
+    "scene": "royal_nursery_queen",
+    "errors": 0,
+    "telemetry": {
+      "visibleMeshes": 154,
+      "sceneTriangles": 11740,
+      "geometries": 7,
+      "textures": 20,
+      "cache": {
+        "count": 8,
+        "max": 96
+      }
+    },
+    "jsHeapUsedMB": 15.5,
+    "jsHeapTotalMB": 21.8
+  },
+  {
+    "scene": "palace_corridor_commander",
+    "errors": 0,
+    "telemetry": {
+      "visibleMeshes": 55,
+      "sceneTriangles": 4190,
+      "geometries": 47,
+      "textures": 27,
+      "cache": {
+        "count": 5,
+        "max": 96
+      }
+    },
+    "jsHeapUsedMB": 22.9,
+    "jsHeapTotalMB": 35.6
+  },
+  {
+    "scene": "sun_kingdom_city",
+    "errors": 0,
+    "telemetry": {
+      "visibleMeshes": 163,
+      "sceneTriangles": 15116,
+      "geometries": 127,
+      "textures": 29,
+      "cache": {
+        "count": 8,
+        "max": 96
+      }
+    },
+    "jsHeapUsedMB": 24.3,
+    "jsHeapTotalMB": 46.6
+  },
+  {
+    "scene": "throne_room_queen",
+    "errors": 0,
+    "telemetry": {
+      "visibleMeshes": 57,
+      "sceneTriangles": 4816,
+      "geometries": 41,
+      "textures": 29,
+      "cache": {
+        "count": 8,
+        "max": 96
+      }
+    },
+    "jsHeapUsedMB": 34.7,
+    "jsHeapTotalMB": 53.7
+  }
+]
