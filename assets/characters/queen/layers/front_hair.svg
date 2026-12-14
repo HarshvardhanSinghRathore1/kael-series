@@ -1,71 +1,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="queen_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+    <linearGradient id="queen_skin" x1="0.16" y1="0" x2="0.84" y2="1">
       <stop offset="0%" stop-color="#F7DEC9"/>
-      <stop offset="62%" stop-color="#F7DEC9"/>
+      <stop offset="58%" stop-color="#F7DEC9"/>
       <stop offset="100%" stop-color="#D7AC96"/>
     </linearGradient>
     <linearGradient id="queen_skinDeep" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#D7AC96"/>
-      <stop offset="100%" stop-color="#9B6E5E"/>
+      <stop offset="100%" stop-color="#9A6C5C"/>
     </linearGradient>
-    <linearGradient id="queen_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="queen_hair" x1="0.14" y1="0" x2="0.86" y2="1">
       <stop offset="0%" stop-color="#FFF9EE"/>
-      <stop offset="26%" stop-color="#EFE5D4"/>
-      <stop offset="80%" stop-color="#B6A8AE"/>
+      <stop offset="22%" stop-color="#EFE5D4"/>
+      <stop offset="76%" stop-color="#B6A8AE"/>
       <stop offset="100%" stop-color="#B6A8AE"/>
     </linearGradient>
-    <linearGradient id="queen_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="queen_cloth1" x1="0.08" y1="0" x2="0.92" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="60%" stop-color="#F1E5CB"/>
+      <stop offset="56%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#C5B296"/>
     </linearGradient>
     <linearGradient id="queen_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#922D39"/>
-      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="66%" stop-color="#922D39"/>
       <stop offset="100%" stop-color="#C5B296"/>
     </linearGradient>
-    <linearGradient id="queen_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="queen_metal" x1="0.12" y1="0" x2="0.88" y2="1">
       <stop offset="0%" stop-color="#FFF3CC"/>
-      <stop offset="38%" stop-color="#D8AE50"/>
-      <stop offset="78%" stop-color="#D8AE50"/>
+      <stop offset="34%" stop-color="#D8AE50"/>
+      <stop offset="74%" stop-color="#D8AE50"/>
       <stop offset="100%" stop-color="#C5B296"/>
     </linearGradient>
-    <linearGradient id="queen_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+    <radialGradient id="queen_iris" cx="50%" cy="42%" r="58%">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="26%" stop-color="#D89B38"/>
-      <stop offset="78%" stop-color="#FFF3BE"/>
-      <stop offset="100%" stop-color="#D89B38"/>
-    </linearGradient>
+      <stop offset="34%" stop-color="#D89B38"/>
+      <stop offset="74%" stop-color="#FFF3BE"/>
+      <stop offset="100%" stop-color="#1E1626"/>
+    </radialGradient>
     <linearGradient id="queen_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#CFD3E2"/>
-      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="0%" stop-color="#C8CDE0"/>
+      <stop offset="28%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
-    <radialGradient id="queen_glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="queen_eye_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8C8" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#E6B64E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5C3BB8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="queen_stress" cx="50%" cy="10%" r="82%">
-      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
-      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    <radialGradient id="queen_stress" cx="50%" cy="8%" r="80%">
+      <stop offset="0%" stop-color="#1E1F2A" stop-opacity="0.44"/>
+      <stop offset="56%" stop-color="#1E1F2A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1E1F2A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_front_hair">
     
-      <path d="M 258.4 108 C 256 54.64, 344 54.64, 341.6 108
-               C 332 87.12, 322 89.36, 304 78.16
-               C 286 89.36, 268 87.12, 258.4 108 Z"
+      <path d="M 255.9 110 C 252.95999999999998 54.519999999999996, 347.04 54.519999999999996, 344.1 110
+               C 333.6 90.48, 324 92.8, 305 80.03999999999999
+               C 286 92.8, 266.4 90.48, 255.9 110 Z"
             fill="url(#queen_hair)" stroke="#1E1626" stroke-width="2.2"/>
-      <!-- Softly waved cheek-framing bridal/regal locks -->
-      <path d="M 259.2 96 C 254 156, 267.2 214, 275.2 260 C 271.2 209, 268 146, 267.2 96 Z"
-            fill="url(#queen_hair)" stroke="#1E1626" stroke-width="1.9"/>
-      <path d="M 340.8 96 C 346 156, 332.8 214, 324.8 260 C 328.8 209, 332 146, 332.8 96 Z"
-            fill="url(#queen_hair)" stroke="#1E1626" stroke-width="1.9"/>
-      <path d="M 274 71.44 Q 300 64.72 326 72.56" fill="none" stroke="#FFF9EE" stroke-width="4.0" stroke-linecap="round" opacity="0.72"/>
+      <!-- Braided temple strands framing cheekbones & collarbones -->
+      <path d="M 256.32 98 C 250.44 158, 264.72 220, 273.12 270 C 269.76 214, 265.56 150, 265.56 98 Z"
+            fill="url(#queen_hair)" stroke="#1E1626" stroke-width="1.85"/>
+      <path d="M 343.68 98 C 349.56 158, 335.28 220, 326.88 270 C 330.24 214, 334.44 150, 334.44 98 Z"
+            fill="url(#queen_hair)" stroke="#1E1626" stroke-width="1.85"/>
+      <path d="M 272 73.08 Q 292 64.96000000000001 310 70.75999999999999 Q 324 67.28 330 75.4" fill="none" stroke="#FFF9EE" stroke-width="4.2" stroke-linecap="round" opacity="0.76"/>
     
   </g>
 </svg>

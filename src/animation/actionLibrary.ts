@@ -1,12 +1,11 @@
 /**
- * Deterministic Reusable Animation Library for KAEL (Phase 0.5).
- * Upgrades:
- *  - Natural walking weight transfer & planted-foot stride (no robotic bounce or foot sliding)
- *  - Anticipation & follow-through on head turns, reaching, kneeling, and falling
- *  - Subtle facial micro-expressions & organic eye saccades
- *  - Expressive comforting/holding baby sway synchronized with foreground cradling hands
+ * Reusable Deterministic Animation Action Library for KAEL (Phase 0.6).
+ * Preserves all 18 core ActionIds while adding:
+ *  - Direction-aware 4-phase walking kinematics (Contact / Down / Passing / Up) with frontal perspective foreshortening & planted feet
+ *  - Dedicated baby holding, comforting & two-person handover actions
+ *  - Continuous progressive emotional timeline interpolation (evaluateMaidEmotionalTimeline, smoothStep)
  */
-import { mergePose, type CharacterPoseState } from "../characters/poseTypes";
+import { mergePose, type CharacterPoseState, type FacialRigOverrides, type WalkHeading } from "../characters/poseTypes";
 import type { ExpressionId } from "../characters/types";
 
 export type ActionId =
@@ -50,16 +49,98 @@ export const ALL_ACTIONS: ActionId[] = [
   "cape_movement",
 ];
 
-function blinkEnvelope(t: number, period = 2.8): number {
-  const phase = t % period;
-  if (phase < 0.05) return phase / 0.05;
-  if (phase < 0.11) return 1.0 - (phase - 0.05) / 0.06;
-  return 0;
+function easeInOut(t: number): number {
+  const x = Math.max(0, Math.min(1, t));
+  return x * x * (3 - 2 * x);
 }
 
-function easeInOut(u: number): number {
-  const x = Math.max(0, Math.min(1, u));
-  return x * x * (3 - 2 * x);
+function clamp01(v: number): number {
+  return Math.max(0, Math.min(1, v));
+}
+
+function lerp(a: number, b: number, t: number): number {
+  return a + (b - a) * clamp01(t);
+}
+
+/** Smooth single blink curve peaking at 1.0 every `periodSec`. */
+function blinkEnvelope(t: number, periodSec = 3.1, offset = 0.4): number {
+  const local = ((t + offset) % periodSec) + periodSec;
+  const phase = local % periodSec;
+  if (phase > 0.16) return 0;
+  return Math.sin((phase / 0.16) * Math.PI);
+}
+
+/** Progressive emotional timeline for Maid receiving news across 0..6s (Section 9). */
+export function evaluateMaidEmotionalTimeline(t: number): {
+  expression: ExpressionId;
+  facial: FacialRigOverrides;
+  headTiltDeg: number;
+  lookPitchDeg: number;
+  lookX: number;
+  lookY: number;
+  armLDeg: number;
+  forearmLDeg: number;
+  armRDeg: number;
+  forearmRDeg: number;
+  tearsIntensity: number;
+  trembleOffset: [number, number];
+  bobY: number;
+} {
+  // 0.0-0.5s: happy idle -> subtle eye shift toward speaker
+  // 0.5-1.0s: eyebrows rise, breathing pauses (confusion)
+  // 1.0-1.8s: eyes widen, pupils contract, lips part (shock)
+  // 1.8-2.6s: shoulders tense, right hand rises to chest/heart (fear)
+  // 2.6-3.8s: tear meniscus floods eyes, brow pitches inner-up (grief)
+  // 3.8-6.0s: head lowers slowly, quiet trembling breakdown -> determined grief
+  const kEye = easeInOut((t - 0.15) / 0.45);
+  const kConf = easeInOut((t - 0.55) / 0.55);
+  const kShock = easeInOut((t - 1.10) / 0.65);
+  const kHand = easeInOut((t - 1.75) / 0.75);
+  const kGrief = easeInOut((t - 2.65) / 0.95);
+  const kBow = easeInOut((t - 3.85) / 1.15);
+
+  const expression: ExpressionId =
+    t < 0.7 ? "happiness" : t < 1.3 ? "neutral" : t < 2.2 ? "shock" : t < 3.0 ? "fear" : t < 4.5 ? "grief" : "desperation";
+
+  const browRaise = lerp(0.22, 0.30, kConf) + kShock * 0.48 - kGrief * 0.42;
+  const browTilt = lerp(0.10, 0.24, kConf) + kShock * 0.25 + kGrief * 0.56;
+  const upperLid = lerp(0.18, 0.14, kConf) * (1 - kShock) + kGrief * 0.36 + kBow * 0.16;
+  const pupilScale = lerp(1.06, 0.92, kConf) - kShock * 0.38 + kGrief * 0.22;
+  const mouthCurve = lerp(0.75, -0.05, kConf) - kShock * 0.35 - kGrief * 0.45;
+  const jawDrop = kShock * 0.58 * (1 - kGrief * 0.55) + kGrief * 0.22;
+  const cheekFlush = Math.max(0, 0.26 * (1 - kConf) + kGrief * 0.16);
+  const stress = kConf * 0.15 + kShock * 0.25 + kGrief * 0.30;
+
+  const breathPause = kConf > 0.2 && kHand < 0.5 ? 0.25 : 1.0;
+  const trembleK = clamp01((t - 2.0) / 1.0) * (1 - kBow * 0.35);
+
+  return {
+    expression,
+    facial: {
+      browRaiseL: browRaise,
+      browRaiseR: browRaise,
+      browTiltL: browTilt,
+      browTiltR: browTilt,
+      upperLidPos: clamp01(upperLid),
+      lowerLidPos: kGrief * 0.26,
+      pupilScale: Math.max(0.50, pupilScale),
+      mouthCurve,
+      jawDrop,
+      foreheadStress: stress,
+      cheekFlush,
+    },
+    headTiltDeg: -kConf * 2.5 + kGrief * 3.0 + kBow * 5.5,
+    lookPitchDeg: -kConf * 3 + kBow * 14,
+    lookX: kEye * 0.48 * (1 - kGrief * 0.45),
+    lookY: kBow * 0.35,
+    armLDeg: lerp(6, 15, kHand),
+    forearmLDeg: lerp(-8, -32, kHand),
+    armRDeg: lerp(-6, -22, kHand),
+    forearmRDeg: lerp(8, 142, kHand),
+    tearsIntensity: clamp01((t - 2.55) / 1.35) * 0.95,
+    trembleOffset: [Math.sin(t * 32) * 1.4 * trembleK, Math.cos(t * 29) * 1.0 * trembleK],
+    bobY: Math.sin(t * 2.2) * 1.8 * breathPause + kBow * 3.5,
+  };
 }
 
 export interface EvaluatedAction {
@@ -71,7 +152,9 @@ export function evaluateAction(
   action: ActionId,
   t: number,
   expression: ExpressionId = "neutral",
-  baseOverrides?: Partial<CharacterPoseState>
+  baseOverrides?: Partial<CharacterPoseState>,
+  walkHeading: WalkHeading = "three_quarter",
+  walkSpeedScale = 1.0
 ): EvaluatedAction {
   const breath = Math.sin(t * 2.0);
   const overlap = Math.sin(t * 2.0 - 0.72);
@@ -82,9 +165,10 @@ export function evaluateAction(
     expression,
     blink: autoBlink,
     lookX: microSaccade,
-    bobY: breath * 1.8,
-    hairSwayDeg: overlap * 2.4,
-    capeSwayDeg: Math.sin(t * 1.7 - 0.95) * 3.0,
+    bobY: breath * 1.6,
+    hairSwayDeg: overlap * 2.2,
+    capeSwayDeg: Math.sin(t * 1.7 - 0.95) * 2.8,
+    walkHeading,
   });
   const rootOffset: [number, number, number] = [0, 0, 0];
 
@@ -104,13 +188,13 @@ export function evaluateAction(
       const scan = Math.sin(t * 1.25);
       pose.lookX = scan * 0.85;
       pose.lookY = Math.sin(t * 0.7) * 0.2;
-      pose.headTiltDeg = Math.sin(t * 1.25 - 0.35) * 5.5;
+      pose.headTiltDeg = Math.sin(t * 1.25 - 0.35) * 5.2;
       break;
     }
 
     case "head_turning": {
       const s = Math.sin(t * 1.1);
-      pose.view = s > 0.45 ? "side" : s < -0.45 ? "front" : "three_quarter";
+      pose.view = s > 0.45 ? "side_right" : s < -0.45 ? "front" : "three_quarter_right";
       pose.headTiltDeg = s * 4.5;
       pose.hairSwayDeg = Math.cos(t * 1.1) * 4.5;
       break;
@@ -126,43 +210,69 @@ export function evaluateAction(
     }
 
     case "walking": {
-      // Grounded stride: double-frequency vertical drop at mid-passing, subtle torso weight transfer, planted stride speed
-      const cyc = t * 4.2;
-      const stride = Math.sin(cyc);
-      const stepBob = (1 - Math.abs(Math.cos(cyc))) * 6.5; // lowest at max stride extension, highest on passing leg
+      // 4-phase direction-aware gait (Contact 0 -> Down 0.15 -> Passing 0.45 -> Up 0.75)
+      const gaitFreq = 0.82 * walkSpeedScale; // full 2-step cycle ~1.22s (natural commanding walk)
+      const phase = ((t * gaitFreq) % 1 + 1) % 1;
+      const rad = phase * Math.PI * 2;
+      const strideSin = Math.sin(rad);
+      const stepBob = Math.abs(Math.sin(rad - 0.35)) * 5.5;
+
+      pose.walkPhase = phase;
       pose.bobY = -stepBob;
-      pose.torsoTiltDeg = 2.8 + Math.sin(cyc * 2) * 0.8;
-      pose.headTiltDeg = -1.2 + Math.cos(cyc * 2) * 0.9;
-      pose.legLDeg = stride * 23;
-      pose.kneeLDeg = Math.max(0, -Math.cos(cyc) * 24 + 6);
-      pose.legRDeg = -stride * 23;
-      pose.kneeRDeg = Math.max(0, Math.cos(cyc) * 24 + 6);
-      pose.armLDeg = -stride * 18;
-      pose.forearmLDeg = -14 - Math.max(0, -stride) * 12;
-      pose.armRDeg = stride * 18;
-      pose.forearmRDeg = -14 - Math.max(0, stride) * 12;
-      pose.hairSwayDeg = Math.sin(cyc - 0.7) * 4.5;
-      pose.capeSwayDeg = 5 + Math.sin(cyc - 0.9) * 6.5;
-      rootOffset[2] = t * 1.08;
+      // Pelvis shifts subtly laterally over the planted foot & shoulder counter-twists opposite
+      pose.hipSwayX = -strideSin * 4.5;
+      pose.shoulderTwist = strideSin * 0.55;
+      pose.torsoTiltDeg = 2.0 + Math.sin(rad * 2) * 0.6;
+      pose.headTiltDeg = -1.0 - Math.sin(rad * 2) * 0.4; // stabilized head
+
+      if (walkHeading === "side") {
+        // Sagittal leg stride when viewed side-on
+        pose.legLDeg = strideSin * 22;
+        pose.kneeLDeg = Math.max(0, -Math.cos(rad) * 24 + 6);
+        pose.legRDeg = -strideSin * 22;
+        pose.kneeRDeg = Math.max(0, Math.cos(rad) * 24 + 6);
+      } else {
+        // Frontal / 3/4 walk keeps feet cleanly under hips (perspective foreshortening handles depth!)
+        pose.legLDeg = 0;
+        pose.kneeLDeg = 0;
+        pose.legRDeg = 0;
+        pose.kneeRDeg = 0;
+      }
+
+      // Natural counter-balanced arm swing (sword arm kept slightly poised)
+      pose.armLDeg = 8 + strideSin * 11;
+      pose.forearmLDeg = -10 - Math.max(0, strideSin) * 10;
+      pose.armRDeg = -8 - strideSin * 11;
+      pose.forearmRDeg = 10 + Math.max(0, -strideSin) * 10;
+      pose.hairSwayDeg = Math.sin(rad - 0.65) * 4.2;
+      pose.capeSwayDeg = 4 + Math.sin(rad - 0.85) * 5.5;
+
+      // Synchronized ground travel: ~0.62m per half-step * 2 = 1.24m per cycle * gaitFreq
+      rootOffset[2] = t * 1.24 * gaitFreq;
       break;
     }
 
     case "running": {
-      const cyc = t * 7.8;
-      const stride = Math.sin(cyc);
-      pose.bobY = -Math.abs(Math.cos(cyc)) * 12;
+      const gaitFreq = 1.45 * walkSpeedScale;
+      const phase = ((t * gaitFreq) % 1 + 1) % 1;
+      const rad = phase * Math.PI * 2;
+      const stride = Math.sin(rad);
+      pose.walkPhase = phase;
+      pose.bobY = -Math.abs(Math.cos(rad)) * 10;
       pose.torsoTiltDeg = 10.5;
-      pose.legLDeg = stride * 40;
-      pose.kneeLDeg = Math.max(0, -stride * 48 + 16);
-      pose.legRDeg = -stride * 40;
-      pose.kneeRDeg = Math.max(0, stride * 48 + 16);
-      pose.armLDeg = -stride * 34;
+      pose.hipSwayX = -stride * 5.5;
+      pose.shoulderTwist = stride * 0.85;
+      pose.legLDeg = stride * 36;
+      pose.kneeLDeg = Math.max(0, -stride * 44 + 14);
+      pose.legRDeg = -stride * 36;
+      pose.kneeRDeg = Math.max(0, stride * 44 + 14);
+      pose.armLDeg = -stride * 28;
       pose.forearmLDeg = -54;
-      pose.armRDeg = stride * 34;
-      pose.forearmRDeg = -54;
-      pose.hairSwayDeg = 9 + Math.sin(cyc - 0.6) * 7.5;
-      pose.capeSwayDeg = 14 + Math.sin(cyc - 0.8) * 9.5;
-      rootOffset[2] = t * 2.4;
+      pose.armRDeg = stride * 28;
+      pose.forearmRDeg = 54;
+      pose.hairSwayDeg = 9 + Math.sin(rad - 0.6) * 7.5;
+      pose.capeSwayDeg = 14 + Math.sin(rad - 0.8) * 9.5;
+      rootOffset[2] = t * 2.45 * walkSpeedScale;
       break;
     }
 
@@ -171,6 +281,7 @@ export function evaluateAction(
       pose.kneelFactor = k;
       pose.torsoTiltDeg = 5 * k;
       pose.headTiltDeg = 7 * k;
+      pose.lookPitchDeg = 8 * k;
       rootOffset[1] = -0.34 * k;
       break;
     }
@@ -183,20 +294,22 @@ export function evaluateAction(
 
     case "holding_baby":
       pose.cradleMode = true;
-      pose.headTiltDeg = 7.5 + Math.sin(t * 1.2) * 1.2;
-      pose.torsoTiltDeg = 1.8;
-      pose.lookY = 0.28;
+      pose.headTiltDeg = 6.5 + Math.sin(t * 1.2) * 1.0;
+      pose.lookPitchDeg = 14; // tenderly looking down at cradled Kael
+      pose.torsoTiltDeg = 1.5;
+      pose.lookY = 0.34;
       break;
 
     case "comforting_baby": {
-      const sway = Math.sin(t * 2.1);
-      const swayLag = Math.sin(t * 2.1 - 0.55);
+      const sway = Math.sin(t * 1.9);
+      const swayLag = Math.sin(t * 1.9 - 0.55);
       pose.cradleMode = true;
-      pose.torsoTiltDeg = 2.0 + sway * 2.6;
-      pose.headTiltDeg = 8.0 + swayLag * 3.0;
-      pose.bobY = Math.abs(sway) * 3.0;
-      pose.lookY = 0.30;
-      pose.hairSwayDeg = swayLag * 4.0;
+      pose.torsoTiltDeg = 1.8 + sway * 2.2;
+      pose.headTiltDeg = 7.0 + swayLag * 2.4;
+      pose.lookPitchDeg = 14 + sway * 2.0;
+      pose.bobY = Math.abs(sway) * 2.6;
+      pose.lookY = 0.35;
+      pose.hairSwayDeg = swayLag * 3.8;
       break;
     }
 
@@ -204,12 +317,13 @@ export function evaluateAction(
       pose.tearsIntensity = 0.92;
       pose.torsoTiltDeg = 4.5 + Math.sin(t * 6.5) * 1.4;
       pose.headTiltDeg = 9.0;
-      pose.bobY = Math.sin(t * 6.5) * 2.8;
-      pose.trembleOffset = [Math.sin(t * 24) * 1.4, Math.cos(t * 21) * 1.0];
+      pose.lookPitchDeg = 10;
+      pose.bobY = Math.sin(t * 6.5) * 2.6;
+      pose.trembleOffset = [Math.sin(t * 24) * 1.3, Math.cos(t * 21) * 0.9];
       break;
 
     case "trembling":
-      pose.trembleOffset = [Math.sin(t * 36) * 2.2, Math.cos(t * 31) * 1.5];
+      pose.trembleOffset = [Math.sin(t * 34) * 1.8, Math.cos(t * 30) * 1.2];
       pose.armLDeg = 16;
       pose.forearmLDeg = -34;
       pose.armRDeg = -22;
@@ -228,9 +342,12 @@ export function evaluateAction(
 
     case "reaching_out": {
       const r = easeInOut(Math.min(1, t / 0.5));
-      pose.torsoTiltDeg = 6 * r;
-      pose.armRDeg = -78 * r + Math.sin(t * 3) * 3;
-      pose.forearmRDeg = -14 * r;
+      pose.torsoTiltDeg = 5 * r;
+      pose.armRDeg = -26 * r;
+      pose.forearmRDeg = 62 * r;
+      pose.armLDeg = 22 * r;
+      pose.forearmLDeg = -72 * r;
+      pose.reachExtend = r;
       break;
     }
 

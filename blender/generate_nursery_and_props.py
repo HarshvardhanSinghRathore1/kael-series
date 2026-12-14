@@ -399,10 +399,19 @@ def build_nursery_and_core_props():
     # Side walls + Oak wainscoting + Gold cornice trim
     env.append(add_box("wall_west", (0.55, 10.5, 5.4), (-5.0, 0, 2.7), m["limestone"], uv_scale=0.3))
     env.append(add_box("wall_east", (0.55, 10.5, 5.4), (5.0, 0, 2.7), m["limestone"], uv_scale=0.3))
+    env.append(add_box("cornice_n", (10.0, 0.24, 0.22), (0, 4.52, 4.98), m["gold"], bevel=0.02))
+    env.append(add_box("cornice_w", (0.24, 9.8, 0.22), (-4.66, 0, 4.98), m["gold"], bevel=0.02))
+    env.append(add_box("cornice_e", (0.24, 9.8, 0.22), (4.66, 0, 4.98), m["gold"], bevel=0.02))
     env.append(add_box("wainscot_n_l", (3.2, 0.14, 1.15), (-3.5, 4.48, 0.575), m["oak"], bevel=0.015))
     env.append(add_box("wainscot_n_r", (3.2, 0.14, 1.15), (3.5, 4.48, 0.575), m["oak"], bevel=0.015))
     env.append(add_box("wainscot_w", (0.14, 9.8, 1.15), (-4.68, 0, 0.575), m["oak"], bevel=0.015))
     env.append(add_box("wainscot_e", (0.14, 9.8, 1.15), (4.68, 0, 0.575), m["oak"], bevel=0.015))
+
+    # Carved Royal Chest on left + Lily Vase Pedestal framing foreground edges cleanly
+    env.append(add_box("nur_chest_body", (1.25, 0.62, 0.54), (-2.35, 2.45, 0.27), m["oak"], bevel=0.02))
+    env.append(add_box("nur_chest_lid", (1.30, 0.66, 0.12), (-2.35, 2.45, 0.58), m["gold"], bevel=0.02))
+    env.append(add_box("nur_fg_ped", (0.48, 0.48, 0.72), (-2.65, -2.0, 0.36), m["limestone"], bevel=0.02))
+    env.append(make_lathe("nur_fg_vase", [(0.09, 0.72), (0.16, 0.88), (0.07, 1.04), (0.10, 1.10)], (-2.65, -2.0, 0), m["ivory"], segs=20))
 
     # 4 Fluted Columns with sculpted bases & gold capitals
     for px, py in [(-3.6, 3.6), (3.6, 3.6), (-3.6, -2.6), (3.6, -2.6)]:

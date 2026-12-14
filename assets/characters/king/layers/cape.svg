@@ -1,71 +1,70 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="king_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+    <linearGradient id="king_skin" x1="0.16" y1="0" x2="0.84" y2="1">
       <stop offset="0%" stop-color="#DFB08C"/>
-      <stop offset="62%" stop-color="#DFB08C"/>
+      <stop offset="58%" stop-color="#DFB08C"/>
       <stop offset="100%" stop-color="#B37E5F"/>
     </linearGradient>
     <linearGradient id="king_skinDeep" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#B37E5F"/>
-      <stop offset="100%" stop-color="#9B6E5E"/>
+      <stop offset="100%" stop-color="#9A6C5C"/>
     </linearGradient>
-    <linearGradient id="king_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="king_hair" x1="0.14" y1="0" x2="0.86" y2="1">
       <stop offset="0%" stop-color="#F7DC8C"/>
-      <stop offset="26%" stop-color="#D4A64A"/>
-      <stop offset="80%" stop-color="#8A611C"/>
+      <stop offset="22%" stop-color="#D4A64A"/>
+      <stop offset="76%" stop-color="#8A611C"/>
       <stop offset="100%" stop-color="#8A611C"/>
     </linearGradient>
-    <linearGradient id="king_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="king_cloth1" x1="0.08" y1="0" x2="0.92" y2="1">
       <stop offset="0%" stop-color="#922D39"/>
-      <stop offset="60%" stop-color="#922D39"/>
+      <stop offset="56%" stop-color="#922D39"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
     <linearGradient id="king_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="66%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
-    <linearGradient id="king_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="king_metal" x1="0.12" y1="0" x2="0.88" y2="1">
       <stop offset="0%" stop-color="#FFF1C1"/>
-      <stop offset="38%" stop-color="#D8AE50"/>
-      <stop offset="78%" stop-color="#D8AE50"/>
+      <stop offset="34%" stop-color="#D8AE50"/>
+      <stop offset="74%" stop-color="#D8AE50"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
-    <linearGradient id="king_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+    <radialGradient id="king_iris" cx="50%" cy="42%" r="58%">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="26%" stop-color="#E0A832"/>
-      <stop offset="78%" stop-color="#FFF6D1"/>
-      <stop offset="100%" stop-color="#E0A832"/>
-    </linearGradient>
+      <stop offset="34%" stop-color="#E0A832"/>
+      <stop offset="74%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#1E1626"/>
+    </radialGradient>
     <linearGradient id="king_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#CFD3E2"/>
-      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="0%" stop-color="#C8CDE0"/>
+      <stop offset="28%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
-    <radialGradient id="king_glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="king_eye_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8C8" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#E6B64E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5C3BB8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="king_stress" cx="50%" cy="10%" r="82%">
-      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
-      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    <radialGradient id="king_stress" cx="50%" cy="8%" r="80%">
+      <stop offset="0%" stop-color="#1E1F2A" stop-opacity="0.44"/>
+      <stop offset="56%" stop-color="#1E1F2A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1E1F2A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_cape">
     
       <g id="layer_cape">
-        <path d="M 234.012 198
-                 C 177.12400000000002 388, 161.12400000000002 784, 173.12400000000002 944
-                 Q 300 962 426.876 944
-                 C 438.876 784, 422.876 388, 365.988 198 Z"
+        <path d="M 218.7088 198
+                 C 161.8464 388, 147.8464 784, 157.8464 944
+                 Q 300 962 442.1536 944
+                 C 452.1536 784, 438.1536 388, 381.2912 198 Z"
               fill="#842230" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
-        <!-- Drapery fold shading lines -->
-        <path d="M 272 268 Q 258 548 248 920" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.45"/>
-        <path d="M 328 268 Q 342 548 352 920" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.45"/>
-        <path d="M 177.12400000000002 932 Q 300 950 422.876 932" fill="none" stroke="#D8AE50" stroke-width="3.5" opacity="0.88"/>
+        <path d="M 268 268 Q 254 548 244 920" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.45"/>
+        <path d="M 332 268 Q 346 548 356 920" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.45"/>
+        <path d="M 161.8464 932 Q 300 950 438.1536 932" fill="none" stroke="#D8AE50" stroke-width="3.2" opacity="0.86"/>
       </g>
     
   </g>

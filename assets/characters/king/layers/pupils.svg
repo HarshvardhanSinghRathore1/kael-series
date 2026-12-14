@@ -1,81 +1,87 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="king_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+    <linearGradient id="king_skin" x1="0.16" y1="0" x2="0.84" y2="1">
       <stop offset="0%" stop-color="#DFB08C"/>
-      <stop offset="62%" stop-color="#DFB08C"/>
+      <stop offset="58%" stop-color="#DFB08C"/>
       <stop offset="100%" stop-color="#B37E5F"/>
     </linearGradient>
     <linearGradient id="king_skinDeep" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#B37E5F"/>
-      <stop offset="100%" stop-color="#9B6E5E"/>
+      <stop offset="100%" stop-color="#9A6C5C"/>
     </linearGradient>
-    <linearGradient id="king_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="king_hair" x1="0.14" y1="0" x2="0.86" y2="1">
       <stop offset="0%" stop-color="#F7DC8C"/>
-      <stop offset="26%" stop-color="#D4A64A"/>
-      <stop offset="80%" stop-color="#8A611C"/>
+      <stop offset="22%" stop-color="#D4A64A"/>
+      <stop offset="76%" stop-color="#8A611C"/>
       <stop offset="100%" stop-color="#8A611C"/>
     </linearGradient>
-    <linearGradient id="king_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="king_cloth1" x1="0.08" y1="0" x2="0.92" y2="1">
       <stop offset="0%" stop-color="#922D39"/>
-      <stop offset="60%" stop-color="#922D39"/>
+      <stop offset="56%" stop-color="#922D39"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
     <linearGradient id="king_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="66%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
-    <linearGradient id="king_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="king_metal" x1="0.12" y1="0" x2="0.88" y2="1">
       <stop offset="0%" stop-color="#FFF1C1"/>
-      <stop offset="38%" stop-color="#D8AE50"/>
-      <stop offset="78%" stop-color="#D8AE50"/>
+      <stop offset="34%" stop-color="#D8AE50"/>
+      <stop offset="74%" stop-color="#D8AE50"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
-    <linearGradient id="king_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+    <radialGradient id="king_iris" cx="50%" cy="42%" r="58%">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="26%" stop-color="#E0A832"/>
-      <stop offset="78%" stop-color="#FFF6D1"/>
-      <stop offset="100%" stop-color="#E0A832"/>
-    </linearGradient>
+      <stop offset="34%" stop-color="#E0A832"/>
+      <stop offset="74%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#1E1626"/>
+    </radialGradient>
     <linearGradient id="king_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#CFD3E2"/>
-      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="0%" stop-color="#C8CDE0"/>
+      <stop offset="28%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
-    <radialGradient id="king_glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="king_eye_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8C8" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#E6B64E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5C3BB8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="king_stress" cx="50%" cy="10%" r="82%">
-      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
-      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    <radialGradient id="king_stress" cx="50%" cy="8%" r="80%">
+      <stop offset="0%" stop-color="#1E1F2A" stop-opacity="0.44"/>
+      <stop offset="56%" stop-color="#1E1F2A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1E1F2A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_pupils">
     
     <g clip-path="url(#kingL_ec_l)">
+      <ellipse cx="288.8856" cy="112.75386" rx="6.490000000000001" ry="7.74" fill="url(#kingL_iris)" stroke="#1E1626" stroke-width="1.35"/>
+      <!-- Radial iris depth ring & inner amber highlight arc -->
+      <ellipse cx="288.8856" cy="112.75386" rx="5.062200000000001" ry="6.0372" fill="none" stroke="#E0A832" stroke-width="1.2" opacity="0.65"/>
+      <ellipse cx="288.8856" cy="113.55386" rx="2.7258000000000004" ry="3.2709600000000005" fill="#1E1626"/>
       
-      <ellipse cx="289.2384" cy="111.2379904" rx="6.384000000000001" ry="7.215999999999999" fill="url(#kingL_iris)" stroke="#1E1626" stroke-width="1.4"/>
-      <ellipse cx="289.2384" cy="112.2379904" rx="2.6812800000000006" ry="3.1639104000000007" fill="#1E1626"/>
-      <!-- Upper lid cast shadow across sclera and iris -->
-      <path d="M 296.6384 103.3244 L 281.83840000000004 103.3244 L 281.83840000000004 109.7368 Q 289.2384 108.07712 296.6384 109.7368 Z" fill="#20212A" opacity="0.22"/>
-      <path d="M 285.72720000000004 113.5471104 Q 289.2384 116.8664704 292.7496 113.5471104" fill="none" stroke="#FFF6D1" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
-      <ellipse cx="287.06784" cy="109.6504704" rx="1.6598400000000004" ry="1.2768000000000004" fill="#FFFFFF" opacity="0.94"/>
-      <circle cx="291.15360000000004" cy="113.4027904" r="0.7022400000000001" fill="#FFFFFF" opacity="0.86"/>
+      <path d="M 285.2512 115.07586 Q 288.8856 119.10066 292.52000000000004 115.07586" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.92"/>
+      <!-- Upper lid sclera/iris cast shadow -->
+      <path d="M 296.6856 102.82 L 281.0856 102.82 L 281.0856 111.8113408 Q 288.8856 110.3231968 296.6856 111.8113408 Z" fill="#1D1F2C" opacity="0.24"/>
+      <ellipse cx="286.67900000000003" cy="110.89626" rx="1.8172000000000004" ry="1.4278000000000002" fill="#FFFFFF" opacity="0.96"/>
+      <circle cx="290.9624" cy="115.23066" r="0.7788000000000002" fill="#FFFFFF" opacity="0.88"/>
+      
     </g>
   
     <g clip-path="url(#kingR_ec_r)">
+      <ellipse cx="324.3424" cy="112.75386" rx="5.5814" ry="7.74" fill="url(#kingR_iris)" stroke="#1E1626" stroke-width="1.35"/>
+      <!-- Radial iris depth ring & inner amber highlight arc -->
+      <ellipse cx="324.3424" cy="112.75386" rx="4.353492" ry="6.0372" fill="none" stroke="#E0A832" stroke-width="1.2" opacity="0.65"/>
+      <ellipse cx="324.3424" cy="113.55386" rx="2.344188" ry="2.8130256" fill="#1E1626"/>
       
-      <ellipse cx="323.1536" cy="111.2379904" rx="5.490240000000001" ry="7.215999999999999" fill="url(#kingR_iris)" stroke="#1E1626" stroke-width="1.4"/>
-      <ellipse cx="323.1536" cy="112.2379904" rx="2.3059008000000003" ry="2.720962944" fill="#1E1626"/>
-      <!-- Upper lid cast shadow across sclera and iris -->
-      <path d="M 309.3496 103.3244 L 336.95759999999996 103.3244 L 336.95759999999996 109.7368 Q 323.1536 108.07712 309.3496 109.7368 Z" fill="#20212A" opacity="0.22"/>
-      <path d="M 320.133968 113.5471104 Q 323.1536 116.8664704 326.173232 113.5471104" fill="none" stroke="#FFF6D1" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
-      <ellipse cx="321.2869184" cy="109.6504704" rx="1.4274624000000002" ry="1.0980480000000001" fill="#FFFFFF" opacity="0.94"/>
-      <circle cx="324.80067199999996" cy="113.4027904" r="0.6039264000000001" fill="#FFFFFF" opacity="0.86"/>
+      <path d="M 321.216816 115.07586 Q 324.3424 119.10066 327.467984 115.07586" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.92"/>
+      <!-- Upper lid sclera/iris cast shadow -->
+      <path d="M 310.1944 102.82 L 338.4904 102.82 L 338.4904 111.8113408 Q 324.3424 110.3231968 310.1944 111.8113408 Z" fill="#1D1F2C" opacity="0.24"/>
+      <ellipse cx="322.444724" cy="110.89626" rx="1.5627920000000002" ry="1.227908" fill="#FFFFFF" opacity="0.96"/>
+      <circle cx="326.128448" cy="115.23066" r="0.669768" fill="#FFFFFF" opacity="0.88"/>
+      
     </g>
   
   </g>

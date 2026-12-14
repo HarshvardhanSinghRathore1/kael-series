@@ -221,7 +221,7 @@ export const AssetGalleryApp: React.FC = () => {
             <div style={{ fontFamily: "Georgia, serif", fontSize: 17, fontWeight: 700, color: "#D8AE50", letterSpacing: 1.4 }}>
               KAEL ASSET GALLERY
             </div>
-            <div style={{ fontSize: 11, color: "#C9B79A" }}>Phase 0 — 2.5D Production Library</div>
+            <div style={{ fontSize: 11, color: "#C9B79A" }}>Phase 0.6 — 2.5D Production Library</div>
           </div>
         </div>
 
@@ -263,7 +263,7 @@ export const AssetGalleryApp: React.FC = () => {
               ))}
             </select>
 
-            <span style={labelStyle}>Expression (11)</span>
+            <span style={labelStyle}>Expression ({ALL_EXPRESSIONS.length})</span>
             <select value={expression} onChange={(e) => setExpression(e.target.value as ExpressionId)} style={selectStyle}>
               {ALL_EXPRESSIONS.map((ex) => (
                 <option key={ex} value={ex}>

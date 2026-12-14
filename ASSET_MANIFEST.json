@@ -1,7 +1,8 @@
 {
   "project": "KAEL - Dark Fantasy Animated Series",
-  "phase": "Phase 0.5 - Upgraded Production 2.5D Asset Library",
-  "version": "1.5.0",
+  "phase": "Phase 0.6 - Character Art, Animation and Cinematic Upgrade",
+  "version": "1.6.0",
+  "episode_1_status": "NOT_STARTED",
   "target_specs": {
     "preview_resolution": "720x1280",
     "final_resolution": "1080x1920",
@@ -446,9 +447,48 @@
       "size_kb": 323.9
     }
   ],
+  "phase06_deliverables": {
+    "technical_tests_mp4": [
+      "previews/phase-0.6/animations/test01_queen_and_kael.mp4",
+      "previews/phase-0.6/animations/test02_maid_emotional_acting.mp4",
+      "previews/phase-0.6/animations/test03_commander_walking.mp4",
+      "previews/phase-0.6/animations/test04_character_handover.mp4",
+      "previews/phase-0.6/animations/test05_sun_kingdom.mp4",
+      "previews/phase-0.6/animations/test06_cinematic_lighting.mp4",
+      "previews/phase-0.6/animations/test07_supernatural_awakening.mp4",
+      "previews/phase-0.6/animations/test08_character_turnaround.mp4"
+    ],
+    "contact_sheets": [
+      "previews/phase-0.6/contact-sheets/all_8_tests_overview_sheet.png",
+      "previews/phase-0.6/contact-sheets/test01_queen_and_kael_sheet.png",
+      "previews/phase-0.6/contact-sheets/test02_maid_emotional_acting_sheet.png",
+      "previews/phase-0.6/contact-sheets/test03_commander_walking_sheet.png",
+      "previews/phase-0.6/contact-sheets/test04_character_handover_sheet.png",
+      "previews/phase-0.6/contact-sheets/test05_sun_kingdom_sheet.png",
+      "previews/phase-0.6/contact-sheets/test06_cinematic_lighting_sheet.png",
+      "previews/phase-0.6/contact-sheets/test07_supernatural_awakening_sheet.png",
+      "previews/phase-0.6/contact-sheets/test08_character_turnaround_sheet.png"
+    ],
+    "comparisons_and_lighting": [
+      "previews/phase-0.6/comparisons/before_after_characters.png",
+      "previews/phase-0.6/comparisons/before_after_environments.png",
+      "previews/phase-0.6/comparisons/before_after_phase05_vs_06_animations.png",
+      "previews/phase-0.6/lighting/lighting_6_presets_sheet.png"
+    ],
+    "documentation": [
+      "PHASE_0_6_REPORT.md",
+      "CHARACTER_ART_GUIDE.md",
+      "documentation/ANIMATION_GUIDE.md",
+      "documentation/LIGHTING_GUIDE.md",
+      "PERFORMANCE_REPORT.md",
+      "REMAINING_ISSUES.md"
+    ]
+  },
   "qa_summary": {
-    "total_images_checked": 77,
-    "passed": 77,
+    "phase_0_5_images_checked": 77,
+    "phase_0_6_mp4_streams_verified": 8,
+    "phase_0_6_qa_frames_checked": 40,
+    "passed": 40,
     "failed": 0,
     "failures": []
   }

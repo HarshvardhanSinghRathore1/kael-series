@@ -19,8 +19,8 @@ import { LensBlur } from "../shaders/lensBlur";
 import { GradeEffect } from "../shaders/gradeEffect";
 import { KAEL_CHAR_GLOBAL_UNIFORMS } from "../shaders/kaelCharacterShader";
 import { loadKaelGLB } from "../asset-loader/gltfLoader";
-import { KaelCharacterRig3D, whenAllCharacterTexturesReady } from "../characters/characterRig3D";
-import type { CharacterPoseState } from "../characters/poseTypes";
+import { KaelCharacterRig3D, getCharacterCacheStats, whenAllCharacterTexturesReady } from "../characters/characterRig3D";
+import type { CharacterPoseState, WalkHeading } from "../characters/poseTypes";
 import type { CharacterId, ExpressionId, ViewAngle } from "../characters/types";
 import { evaluateAction, type ActionId } from "../animation/actionLibrary";
 import { ENVIRONMENT_SPECS, type EnvironmentId, type SceneVariant, VARIANT_TO_LIGHTING } from "../environments/registry";
@@ -37,6 +37,13 @@ export interface SceneActorConfig {
   poseOverrides?: Partial<CharacterPoseState>;
   /** Attach baby to another actor's cradle anchor by index */
   attachToActorIndex?: number;
+  /** Optional second holder index + blend [0..1] for seamless handover transitions */
+  attachBlendToActorIndex?: number;
+  attachBlendAlpha?: number;
+  /** Direction-aware walking heading & speed */
+  walkHeading?: WalkHeading;
+  walkSpeedScale?: number;
+  walkDebug?: boolean;
 }
 
 export interface KaelStageProps {
@@ -253,7 +260,8 @@ export const StageInner: React.FC<Omit<KaelStageProps, "width" | "height" | "can
     let activeDof = dofStrength;
 
     if (cameraKeys && cameraKeys.length > 0 && !interactiveOrbit) {
-      const ev = evaluateCameraTrack(cameraKeys, tSec * 30);
+      const bounds = mode === "environment" ? ENVIRONMENT_SPECS[environmentId]?.boundsMeters : undefined;
+      const ev = evaluateCameraTrack(cameraKeys, tSec * 30, bounds);
       cam.position.copy(ev.pos);
       cam.lookAt(ev.look);
       cam.fov = ev.fov;
@@ -293,10 +301,11 @@ export const StageInner: React.FC<Omit<KaelStageProps, "width" | "height" | "can
     gl.toneMappingExposure = exposure ?? preset.exposure;
     KAEL_CHAR_GLOBAL_UNIFORMS.uCharPx.value = Math.max(0.5, size.height / 1920);
 
-    // Update actors & attachment sockets
+    // Update actors & attachment sockets (supports seamless 2-actor baby handover)
     actors.forEach((a, idx) => {
       const charRig = actorRigsRef.current[idx];
       if (!charRig) return;
+      charRig.setWalkDebug(!!a.walkDebug);
       const evaluated = evaluateAction(
         a.action ?? "idle_breathing",
         tSec,
@@ -304,17 +313,32 @@ export const StageInner: React.FC<Omit<KaelStageProps, "width" | "height" | "can
         {
           ...(a.forcedView ? { view: a.forcedView } : {}),
           ...(a.poseOverrides ?? {}),
-        }
+        },
+        a.walkHeading ?? "three_quarter",
+        a.walkSpeedScale ?? 1.0
       );
       if (a.attachToActorIndex !== undefined && actorRigsRef.current[a.attachToActorIndex]) {
         const holder = actorRigsRef.current[a.attachToActorIndex];
         const attach = holder.getCradleAttachment(cam.position);
+        let targetPos = attach.position.clone();
+        let targetTilt = attach.infantTiltDeg;
+        if (
+          a.attachBlendToActorIndex !== undefined &&
+          a.attachBlendAlpha !== undefined &&
+          actorRigsRef.current[a.attachBlendToActorIndex]
+        ) {
+          const holderB = actorRigsRef.current[a.attachBlendToActorIndex];
+          const attachB = holderB.getCradleAttachment(cam.position);
+          const alpha = Math.max(0, Math.min(1, a.attachBlendAlpha));
+          targetPos.lerp(attachB.position, alpha);
+          targetTilt = THREE.MathUtils.lerp(attach.infantTiltDeg, attachB.infantTiltDeg, alpha);
+        }
         charRig.root.position.set(
-          attach.position.x + a.position[0],
-          attach.position.y + a.position[1] + evaluated.rootOffset[1],
-          attach.position.z + a.position[2]
+          targetPos.x + a.position[0],
+          targetPos.y + a.position[1] + evaluated.rootOffset[1],
+          targetPos.z + a.position[2]
         );
-        evaluated.pose.torsoTiltDeg = attach.infantTiltDeg;
+        evaluated.pose.torsoTiltDeg = targetTilt;
       } else {
         charRig.root.position.set(
           a.position[0] + evaluated.rootOffset[0],
@@ -325,6 +349,25 @@ export const StageInner: React.FC<Omit<KaelStageProps, "width" | "height" | "can
       charRig.applyPose(evaluated.pose);
       charRig.updateForCamera(cam.position, rig.sunDir);
     });
+
+    // Subtle deterministic ambient motion for environment banners & distant birds
+    if (envGroupRef.current) {
+      let idx = 0;
+      envGroupRef.current.traverse((obj) => {
+        if (obj.name.includes("banner") || obj.name.endsWith("_cloth")) {
+          obj.rotation.x = Math.sin(tSec * 2.4 + idx * 0.9) * 0.045;
+          idx++;
+        } else if (obj.name.startsWith("sky_bird")) {
+          if (obj.userData.baseX === undefined) {
+            obj.userData.baseX = obj.position.x;
+            obj.userData.baseY = obj.position.y;
+          }
+          obj.position.y = (obj.userData.baseY as number) + Math.sin(tSec * 2.2 + idx) * 0.35;
+          obj.position.x = (obj.userData.baseX as number) + Math.cos(tSec * 0.7 + idx * 1.3) * 1.4;
+          idx++;
+        }
+      });
+    }
 
     // Update VFX
     vfxLayersRef.current.forEach((v) => v.update(tSec, cam.position));
@@ -344,6 +387,26 @@ export const StageInner: React.FC<Omit<KaelStageProps, "width" | "height" | "can
       propGroupRef.current.rotation.y += delta * 0.28;
     }
     applyFrameState(timeSec);
+    if (typeof window !== "undefined") {
+      let visibleMeshes = 0;
+      let sceneTriangles = 0;
+      scene.traverse((obj) => {
+        const m = obj as THREE.Mesh & { isInstancedMesh?: boolean; isPoints?: boolean; count?: number };
+        if (!m.visible || (!m.isMesh && !m.isPoints)) return;
+        visibleMeshes += 1;
+        const g = m.geometry;
+        if (!g) return;
+        const tri = g.index ? g.index.count / 3 : (g.attributes.position?.count ?? 0) / 3;
+        sceneTriangles += Math.round(tri * (m.isInstancedMesh ? m.count ?? 1 : 1));
+      });
+      (window as unknown as { __KAEL_TELEMETRY?: unknown }).__KAEL_TELEMETRY = {
+        visibleMeshes,
+        sceneTriangles,
+        geometries: gl.info.memory.geometries,
+        textures: gl.info.memory.textures,
+        cache: getCharacterCacheStats(),
+      };
+    }
   });
 
   // Ensure initial frame state runs synchronously for Remotion still captures

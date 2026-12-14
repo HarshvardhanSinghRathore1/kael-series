@@ -1,66 +1,66 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="royal_maid_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+    <linearGradient id="royal_maid_skin" x1="0.16" y1="0" x2="0.84" y2="1">
       <stop offset="0%" stop-color="#EED0B7"/>
-      <stop offset="62%" stop-color="#EED0B7"/>
+      <stop offset="58%" stop-color="#EED0B7"/>
       <stop offset="100%" stop-color="#C79C84"/>
     </linearGradient>
     <linearGradient id="royal_maid_skinDeep" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#C79C84"/>
-      <stop offset="100%" stop-color="#9B6E5E"/>
+      <stop offset="100%" stop-color="#9A6C5C"/>
     </linearGradient>
-    <linearGradient id="royal_maid_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="royal_maid_hair" x1="0.14" y1="0" x2="0.86" y2="1">
       <stop offset="0%" stop-color="#8D5E4C"/>
-      <stop offset="26%" stop-color="#5E3A2F"/>
-      <stop offset="80%" stop-color="#351E1B"/>
+      <stop offset="22%" stop-color="#5E3A2F"/>
+      <stop offset="76%" stop-color="#351E1B"/>
       <stop offset="100%" stop-color="#351E1B"/>
     </linearGradient>
-    <linearGradient id="royal_maid_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="royal_maid_cloth1" x1="0.08" y1="0" x2="0.92" y2="1">
       <stop offset="0%" stop-color="#481B29"/>
-      <stop offset="60%" stop-color="#481B29"/>
+      <stop offset="56%" stop-color="#481B29"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
     <linearGradient id="royal_maid_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="66%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
-    <linearGradient id="royal_maid_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="royal_maid_metal" x1="0.12" y1="0" x2="0.88" y2="1">
       <stop offset="0%" stop-color="#E0C98F"/>
-      <stop offset="38%" stop-color="#A38A58"/>
-      <stop offset="78%" stop-color="#A38A58"/>
+      <stop offset="34%" stop-color="#A38A58"/>
+      <stop offset="74%" stop-color="#A38A58"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
-    <linearGradient id="royal_maid_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+    <radialGradient id="royal_maid_iris" cx="50%" cy="42%" r="58%">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="26%" stop-color="#87583A"/>
-      <stop offset="78%" stop-color="#D4A373"/>
-      <stop offset="100%" stop-color="#87583A"/>
-    </linearGradient>
+      <stop offset="34%" stop-color="#87583A"/>
+      <stop offset="74%" stop-color="#D4A373"/>
+      <stop offset="100%" stop-color="#1E1626"/>
+    </radialGradient>
     <linearGradient id="royal_maid_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#CFD3E2"/>
-      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="0%" stop-color="#C8CDE0"/>
+      <stop offset="28%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
-    <radialGradient id="royal_maid_glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="royal_maid_eye_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8C8" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#E6B64E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5C3BB8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="royal_maid_stress" cx="50%" cy="10%" r="82%">
-      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
-      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    <radialGradient id="royal_maid_stress" cx="50%" cy="8%" r="80%">
+      <stop offset="0%" stop-color="#1E1F2A" stop-opacity="0.44"/>
+      <stop offset="56%" stop-color="#1E1F2A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1E1F2A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_eyes">
     
-    <clipPath id="royal_maidL_ec_l"><path d="M 302.344 113 C 297.784 102.8332, 282.39400000000006 104.8332, 279.54400000000004 111 C 282.96400000000006 117.58256, 297.784 117.58256, 302.344 113 Z"/></clipPath>
-    <path d="M 302.344 113 C 297.784 102.8332, 282.39400000000006 104.8332, 279.54400000000004 111 C 282.96400000000006 117.58256, 297.784 117.58256, 302.344 113 Z" fill="url(#royal_maidL_sclera)" stroke="none"/>
+    <clipPath id="royal_maidL_ec_l"><path d="M 302.3912 115 C 298.14320000000004 104.40046559999999, 281.3872 106.90046559999999, 278.7912 112.5 C 282.0952 119.702567808, 298.14320000000004 119.702567808, 302.3912 115 Z"/></clipPath>
+    <path d="M 302.3912 115 C 298.14320000000004 104.40046559999999, 281.3872 106.90046559999999, 278.7912 112.5 C 282.0952 119.702567808, 298.14320000000004 119.702567808, 302.3912 115 Z" fill="url(#royal_maidL_sclera)" stroke="none"/>
   
-    <clipPath id="royal_maidR_ec_r"><path d="M 311.97200000000004 113 C 315.89360000000005 102.8332, 329.12899999999996 104.8332, 331.58 111 C 328.6388 117.58256, 315.89360000000005 117.58256, 311.97200000000004 113 Z"/></clipPath>
-    <path d="M 311.97200000000004 113 C 315.89360000000005 102.8332, 329.12899999999996 104.8332, 331.58 111 C 328.6388 117.58256, 315.89360000000005 117.58256, 311.97200000000004 113 Z" fill="url(#royal_maidR_sclera)" stroke="none"/>
+    <clipPath id="royal_maidR_ec_r"><path d="M 312.8168 115 C 316.47008 104.40046559999999, 330.8802400000001 106.90046559999999, 333.11280000000005 112.5 C 330.2713600000001 119.702567808, 316.47008 119.702567808, 312.8168 115 Z"/></clipPath>
+    <path d="M 312.8168 115 C 316.47008 104.40046559999999, 330.8802400000001 106.90046559999999, 333.11280000000005 112.5 C 330.2713600000001 119.702567808, 316.47008 119.702567808, 312.8168 115 Z" fill="url(#royal_maidR_sclera)" stroke="none"/>
   
   </g>
 </svg>

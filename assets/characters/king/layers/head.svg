@@ -1,83 +1,91 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="king_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+    <linearGradient id="king_skin" x1="0.16" y1="0" x2="0.84" y2="1">
       <stop offset="0%" stop-color="#DFB08C"/>
-      <stop offset="62%" stop-color="#DFB08C"/>
+      <stop offset="58%" stop-color="#DFB08C"/>
       <stop offset="100%" stop-color="#B37E5F"/>
     </linearGradient>
     <linearGradient id="king_skinDeep" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#B37E5F"/>
-      <stop offset="100%" stop-color="#9B6E5E"/>
+      <stop offset="100%" stop-color="#9A6C5C"/>
     </linearGradient>
-    <linearGradient id="king_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="king_hair" x1="0.14" y1="0" x2="0.86" y2="1">
       <stop offset="0%" stop-color="#F7DC8C"/>
-      <stop offset="26%" stop-color="#D4A64A"/>
-      <stop offset="80%" stop-color="#8A611C"/>
+      <stop offset="22%" stop-color="#D4A64A"/>
+      <stop offset="76%" stop-color="#8A611C"/>
       <stop offset="100%" stop-color="#8A611C"/>
     </linearGradient>
-    <linearGradient id="king_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="king_cloth1" x1="0.08" y1="0" x2="0.92" y2="1">
       <stop offset="0%" stop-color="#922D39"/>
-      <stop offset="60%" stop-color="#922D39"/>
+      <stop offset="56%" stop-color="#922D39"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
     <linearGradient id="king_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="66%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
-    <linearGradient id="king_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="king_metal" x1="0.12" y1="0" x2="0.88" y2="1">
       <stop offset="0%" stop-color="#FFF1C1"/>
-      <stop offset="38%" stop-color="#D8AE50"/>
-      <stop offset="78%" stop-color="#D8AE50"/>
+      <stop offset="34%" stop-color="#D8AE50"/>
+      <stop offset="74%" stop-color="#D8AE50"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
-    <linearGradient id="king_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+    <radialGradient id="king_iris" cx="50%" cy="42%" r="58%">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="26%" stop-color="#E0A832"/>
-      <stop offset="78%" stop-color="#FFF6D1"/>
-      <stop offset="100%" stop-color="#E0A832"/>
-    </linearGradient>
+      <stop offset="34%" stop-color="#E0A832"/>
+      <stop offset="74%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#1E1626"/>
+    </radialGradient>
     <linearGradient id="king_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#CFD3E2"/>
-      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="0%" stop-color="#C8CDE0"/>
+      <stop offset="28%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
-    <radialGradient id="king_glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="king_eye_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8C8" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#E6B64E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5C3BB8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="king_stress" cx="50%" cy="10%" r="82%">
-      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
-      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    <radialGradient id="king_stress" cx="50%" cy="8%" r="80%">
+      <stop offset="0%" stop-color="#1E1F2A" stop-opacity="0.44"/>
+      <stop offset="56%" stop-color="#1E1F2A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1E1F2A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_head">
     
     <g id="layer_head">
-      <path d="M 258.64 115 C 250.72 106, 251.6 134, 261.28 134" fill="url(#king_skin)" stroke="#1E1626" stroke-width="1.9"/>
+      <path d="M 256.76 117 C 248.48 108, 249.4 136, 259.52 136" fill="url(#king_skin)" stroke="#1E1626" stroke-width="1.9"/>
       
-      <path d="M 257.76 102.8 C 256.88 56.879999999999995, 344 56.879999999999995, 341.36 105.03999999999999 C 340.48 137.52, 329.92 157.68, 316 164.4 Q 307 166.64 296 164.4 C 278.88 157.68, 261.28 139.76, 257.76 102.8 Z" fill="url(#king_skin)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M 255.38 104.4
+                   C 253.38 56.839999999999996, 345.7 56.839999999999996, 343.7 106.72
+                   C 341.7 140.36, 331.28 161.24, 317.5 168.2
+                   Q 307.5 170.51999999999998 297.5 168.2
+                   C 277.92 161.24, 259.52 142.68, 255.38 104.4 Z" fill="url(#king_skin)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
       
-    <clipPath id="king_hclip"><path d="M 257.76 102.8 C 256.88 56.879999999999995, 344 56.879999999999995, 341.36 105.03999999999999 C 340.48 137.52, 329.92 157.68, 316 164.4 Q 307 166.64 296 164.4 C 278.88 157.68, 261.28 139.76, 257.76 102.8 Z"/></clipPath>
+    <clipPath id="king_hclip"><path d="M 255.38 104.4
+                   C 253.38 56.839999999999996, 345.7 56.839999999999996, 343.7 106.72
+                   C 341.7 140.36, 331.28 161.24, 317.5 168.2
+                   Q 307.5 170.51999999999998 297.5 168.2
+                   C 277.92 161.24, 259.52 142.68, 255.38 104.4 Z"/></clipPath>
     <g clip-path="url(#king_hclip)">
-      <!-- Side cheek & jaw cel shadow band (3-level shading) -->
-      <path d="M 253.8 58 L 275.36 91.6 C 271.4 132, 289 161.6, 306 170 L 251.6 170 Z"
+      <path d="M 251.7 58 L 276.08 92.8 C 272.4 134, 289.88 165.3, 306 174 L 249.4 174 Z"
             fill="#B37E5F" opacity="0.46"/>
-      <!-- Bangs cast shadow across upper forehead -->
-      <path d="M 256 58 L 344 58 L 344 100.56 Q 300 90.48 256 101.68 Z"
+      <path d="M 254 58 L 346 58 L 346 103.24 Q 300 93.96000000000001 254 104.4 Z"
             fill="#B37E5F" opacity="0.34"/>
+      <ellipse cx="320" cy="130" rx="12" ry="7" fill="#FFF8F2" opacity="0.22"/>
     </g>
   
       
       
-      <ellipse cx="287.76" cy="130" rx="9.5" ry="4.5" fill="#E88B84" opacity="0.06"/>
-         <ellipse cx="327.36" cy="130" rx="9.5" ry="4.5" fill="#E88B84" opacity="0.06"/>
-      <path d="M 309.5 112 L 313.5 126 L 309.5 128.5" fill="none" stroke="#1E1626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
-         <path d="M 308.5 116 L 312.5 126 L 309 127.5 Z" fill="#B37E5F" opacity="0.32"/>
-      <path d="M 290 140 Q 308 170 326 140 Q 308 156 290 140 Z" fill="url(#king_hair)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="287.34" cy="132" rx="9.5" ry="4.5" fill="#E88B84" opacity="0.08"/>
+         <ellipse cx="328.74" cy="132" rx="9.5" ry="4.5" fill="#E88B84" opacity="0.08"/>
+      
+      <path d="M 310 114 L 314.5 128 L 310 130.5" fill="none" stroke="#1E1626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.74"/>
+         <path d="M 309 118 L 313.5 128 L 309.5 129.5 Z" fill="#B37E5F" opacity="0.34"/>
+      <path d="M 290.5 143 Q 308.5 174 326.5 143 Q 308.5 159 290.5 143 Z" fill="url(#king_hair)" stroke="#1E1626" stroke-width="1.5"/>
     </g>
   
   </g>

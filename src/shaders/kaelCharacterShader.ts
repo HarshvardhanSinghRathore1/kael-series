@@ -52,6 +52,7 @@ float skinMask = smoothstep( 0.04, 0.18, baseCol.r - baseCol.b )
                * smoothstep( 0.22, 0.45, baseCol.r );
 vec3 safeTint = mix( normTint, mix( vec3( 1.0 ), normTint, 0.48 ), skinMask );
 vec3 outgoingLight = baseCol * safeTint;
+float rimGlowAcc = 0.0;
 
 #if NUM_DIR_LIGHTS > 0
 {
@@ -79,12 +80,14 @@ vec3 outgoingLight = baseCol * safeTint;
   float goldness = smoothstep( 0.14, 0.36, baseCol.r - baseCol.b ) * smoothstep( 0.20, 0.48, baseCol.g ) * ( 1.0 - skinMask );
   float goldSpec = goldness * uGoldLift * smoothstep( 0.0, 0.82, lightAlign );
 
-  // Cast shadow reception with readability floor (single clean blend, never double-multiplied)
-  float effFloor = mix( uCharShadeFloor, max( uCharShadeFloor, 0.82 ), skinMask );
+  // Preserve luminous golden/pale eyes in dark scenes while grounding cloth & shadows
+  float eyeHighlight = headZone * smoothstep( 0.58, 0.90, dot( baseCol, vec3( 0.28, 0.50, 0.22 ) ) ) * ( 1.0 - skinMask );
+  float effFloor = mix( uCharShadeFloor, max( uCharShadeFloor, 0.84 ), max( skinMask, eyeHighlight ) );
   float shadowFactor = mix( effFloor, 1.0, sunVis );
 
   outgoingLight *= formTint * shadeDarken * shadowFactor;
   outgoingLight += baseCol * vec3( 1.25, 1.05, 0.52 ) * goldSpec;
+  outgoingLight += baseCol * eyeHighlight * 0.14 * ( 1.0 - sunVis );
 
   // Subtle zenith key catchlight on hair crown & shoulders
   float topBoost = 1.0 + 0.05 * smoothstep( 0.62, 0.95, vMapUv.y ) * max( sunV.y, 0.0 );
@@ -100,14 +103,15 @@ vec3 outgoingLight = baseCol * safeTint;
     float innerEdge = smoothstep( 0.65, 0.15, outsideAlpha );
     float rimMask = pow( innerEdge, max( 0.5, 3.0 - uCharRimPower ) ) * smoothstep( 0.05, 0.45, sl + 0.25 );
     float rimVis = mix( 0.45, 1.0, sunVis );
+    rimGlowAcc = rimMask;
     outgoingLight += uCharRimCol * uCharRimStrength * rimMask * rimVis * ( 1.0 - skinMask * 0.35 );
   }
   #endif
 }
 #endif
 
-// Supernatural eye/aura glow (triggers HDR bloom when > 1.0)
-outgoingLight += uGlowColor * uGlowStrength;
+// Rim- and eye-selective supernatural energy glow (never washes out face/clothing)
+outgoingLight += uGlowColor * uGlowStrength * ( 0.25 + 1.6 * rimGlowAcc );
 `;
 
 export interface KaelCharMaterialOptions {

@@ -1,72 +1,75 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="royal_commander_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+    <linearGradient id="royal_commander_skin" x1="0.16" y1="0" x2="0.84" y2="1">
       <stop offset="0%" stop-color="#EED0B7"/>
-      <stop offset="62%" stop-color="#EED0B7"/>
+      <stop offset="58%" stop-color="#EED0B7"/>
       <stop offset="100%" stop-color="#B89389"/>
     </linearGradient>
     <linearGradient id="royal_commander_skinDeep" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#B89389"/>
-      <stop offset="100%" stop-color="#9B6E5E"/>
+      <stop offset="100%" stop-color="#9A6C5C"/>
     </linearGradient>
-    <linearGradient id="royal_commander_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="royal_commander_hair" x1="0.14" y1="0" x2="0.86" y2="1">
       <stop offset="0%" stop-color="#495275"/>
-      <stop offset="26%" stop-color="#1B1E2E"/>
-      <stop offset="80%" stop-color="#0F101A"/>
+      <stop offset="22%" stop-color="#1B1E2E"/>
+      <stop offset="76%" stop-color="#0F101A"/>
       <stop offset="100%" stop-color="#0F101A"/>
     </linearGradient>
-    <linearGradient id="royal_commander_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="royal_commander_cloth1" x1="0.08" y1="0" x2="0.92" y2="1">
       <stop offset="0%" stop-color="#172139"/>
-      <stop offset="60%" stop-color="#172139"/>
+      <stop offset="56%" stop-color="#172139"/>
       <stop offset="100%" stop-color="#0E1424"/>
     </linearGradient>
     <linearGradient id="royal_commander_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#481B29"/>
-      <stop offset="68%" stop-color="#481B29"/>
+      <stop offset="66%" stop-color="#481B29"/>
       <stop offset="100%" stop-color="#0E1424"/>
     </linearGradient>
-    <linearGradient id="royal_commander_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="royal_commander_metal" x1="0.12" y1="0" x2="0.88" y2="1">
       <stop offset="0%" stop-color="#8E9BB8"/>
-      <stop offset="38%" stop-color="#3D4559"/>
-      <stop offset="78%" stop-color="#3D4559"/>
+      <stop offset="34%" stop-color="#3D4559"/>
+      <stop offset="74%" stop-color="#3D4559"/>
       <stop offset="100%" stop-color="#0E1424"/>
     </linearGradient>
-    <linearGradient id="royal_commander_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+    <radialGradient id="royal_commander_iris" cx="50%" cy="42%" r="58%">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="26%" stop-color="#6C5B9E"/>
-      <stop offset="78%" stop-color="#C2B5EB"/>
-      <stop offset="100%" stop-color="#6C5B9E"/>
-    </linearGradient>
+      <stop offset="34%" stop-color="#6C5B9E"/>
+      <stop offset="74%" stop-color="#C2B5EB"/>
+      <stop offset="100%" stop-color="#1E1626"/>
+    </radialGradient>
     <linearGradient id="royal_commander_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#CFD3E2"/>
-      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="0%" stop-color="#C8CDE0"/>
+      <stop offset="28%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
-    <radialGradient id="royal_commander_glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="royal_commander_eye_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8C8" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#E6B64E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5C3BB8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="royal_commander_stress" cx="50%" cy="10%" r="82%">
-      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
-      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    <radialGradient id="royal_commander_stress" cx="50%" cy="8%" r="80%">
+      <stop offset="0%" stop-color="#1E1F2A" stop-opacity="0.44"/>
+      <stop offset="56%" stop-color="#1E1F2A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1E1F2A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_clothing">
     
       <g id="layer_clothing">
-        <!-- Sculpted breastplate with beveled chest planes -->
-               <path d="M 235.416 212 L 364.584 212
-                        C 358.968 276, 341.472 374, 341.472 374
-                        L 258.528 374
-                        C 258.528 374, 241.03199999999998 276, 235.416 212 Z"
-                     fill="url(#royal_commander_metal)" stroke="#1E1626" stroke-width="2.4"/>
-               <path d="M 300 220 L 300 368" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
-               <path d="M 260.256 382 L 243.552 591 Q 300 606 356.448 591 L 339.744 382 Z"
+        <!-- Layered gorget + beveled breastplate + faulds & burgundy tasset surcoat -->
+               <path d="M 220.4384 210 L 379.5616 210
+                        C 372.6432 280, 348.6864 376, 348.6864 376
+                        L 251.3136 376
+                        C 251.3136 376, 227.3568 280, 220.4384 210 Z"
+                     fill="url(#royal_commander_metal)" stroke="#1E1626" stroke-width="2.5"/>
+               <path d="M 264 212 Q 300 232 336 212" fill="none" stroke="#D8AE50" stroke-width="3.0" opacity="0.88"/>
+               <path d="M 300 230 L 300 370" stroke="#1E1626" stroke-width="1.7" opacity="0.48"/>
+               <path d="M 253.3008 384 L 234.0544 591 Q 300 606 365.9456 591 L 346.6992 384 Z"
                      fill="url(#royal_commander_cloth2)" stroke="#1E1626" stroke-width="2.4"/>
-        <rect x="255.072" y="366" width="89.85600000000001" height="17" rx="4" fill="url(#royal_commander_metal)" stroke="#1E1626" stroke-width="2.1"/>
+               <path d="M 282 396 Q 276 516 272 586" fill="none" stroke="#1E1626" stroke-width="1.35" opacity="0.45"/>
+               <path d="M 318 396 Q 324 516 328 586" fill="none" stroke="#1E1626" stroke-width="1.35" opacity="0.45"/>
+        <rect x="247.836" y="368" width="104.328" height="18" rx="4" fill="url(#royal_commander_metal)" stroke="#1E1626" stroke-width="2.1"/>
       </g>
     
   </g>

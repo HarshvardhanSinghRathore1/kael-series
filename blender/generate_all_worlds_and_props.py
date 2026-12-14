@@ -452,9 +452,13 @@ def build_remaining_environments():
         city.append(add_box(f"stall_base_{sx}", (2.0, 1.2, 0.9), (sx, -4.5, 0.45), m["oak"], bevel=0.02))
         city.append(add_box(f"stall_awning_{sx}", (2.2, 1.5, 0.14), (sx, -4.5, 2.3), m["crimson"], rot=(0.25, 0, 0), bevel=0.02))
 
-    # Open Royal Courtyard + Towering Golden-Domed Palace Citadel at y = +28 (real recessed portal archway, not a solid box!)
+    # Open Royal Courtyard + Towering Golden-Domed Palace Citadel at y = +28 (layered cathedral wings & golden secondary domes!)
     city.append(make_sun_disc_medallion("city_plaza_mosaic", 3.4, 0.03, (0, 15.0, 0.01), m["mosaic"]))
     city.append(add_box("palace_citadel_base", (24.0, 10.0, 11.5), (0, 28.0, 5.75), m["limestone"], uv_scale=0.18, bevel=0.06))
+    city.append(add_box("palace_wing_l", (9.0, 8.0, 8.6), (-14.5, 29.0, 4.3), m["limestone"], uv_scale=0.18, bevel=0.05))
+    city.append(add_box("palace_wing_r", (9.0, 8.0, 8.6), (14.5, 29.0, 4.3), m["limestone"], uv_scale=0.18, bevel=0.05))
+    city.append(add_sphere("palace_wing_dome_l", 2.2, (-14.5, 29.0, 9.0), m["gold"], (1.0, 1.0, 1.1)))
+    city.append(add_sphere("palace_wing_dome_r", 2.2, (14.5, 29.0, 9.0), m["gold"], (1.0, 1.0, 1.1)))
     city.append(add_box("palace_gate_l", (1.1, 1.4, 6.2), (-2.1, 22.8, 3.1), m["gold"], bevel=0.04))
     city.append(add_box("palace_gate_r", (1.1, 1.4, 6.2), (2.1, 22.8, 3.1), m["gold"], bevel=0.04))
     city.append(add_box("palace_gate_lintel", (5.4, 1.4, 1.4), (0, 22.8, 6.5), m["gold"], bevel=0.04))
@@ -465,6 +469,28 @@ def build_remaining_environments():
     for sx in (-8.5, 8.5):
         city.append(make_lathe(f"palace_keep_{sx}", [(2.3, 0), (2.1, 15.0), (2.35, 15.5)], (sx, 26.0, 0), m["limestone"], segs=16))
         city.append(add_cone(f"palace_keep_roof_{sx}", 2.6, 0.05, 5.2, (sx, 26.0, 18.1), m["slate"], segs=16))
+
+    # Crenellated Battlements along walls + Street Lamp Standards + Market Barrels
+    for cx_cren in range(-22, 23, 3):
+        if abs(cx_cren) < 5:
+            continue
+        city.append(add_box(f"cren_{cx_cren}", (1.4, 0.9, 1.1), (cx_cren, 3.8, 8.15), m["limestone"], bevel=0.02))
+    for lx in (-4.4, 4.4):
+        for ly in (-12.5, -1.5, 11.5):
+            city.append(add_cyl(f"lamp_post_{lx}_{ly}", 0.08, 3.2, (lx, ly, 1.6), m["iron"], segs=10))
+            city.append(add_box(f"lamp_head_{lx}_{ly}", (0.28, 0.28, 0.36), (lx, ly, 3.32), m["window_glow"], bevel=0.02))
+    for bx, by in [(-3.2, -5.8), (-3.8, -6.2), (3.4, -5.6), (3.9, -6.1)]:
+        city.append(add_cyl(f"barrel_{bx}_{by}", 0.28, 0.72, (bx, by, 0.36), m["oak"], segs=12))
+
+    # Sculpted Sun Kingdom Obelisks & Festival Banner Standards flanking courtyard (real 2D KaelCharacterRig3D actors populate scenes!)
+    for idx, (px, py) in enumerate([(-4.2, 11.5), (4.2, 11.5)]):
+        city.append(add_box(f"plaza_ped_{idx}", (0.72, 0.72, 1.35), (px, py, 0.675), m["limestone"], bevel=0.04))
+        city.append(add_cyl(f"plaza_urn_{idx}", 0.24, 0.52, (px, py, 1.58), m["gold"], segs=14))
+
+    # Wheeling Distant Birds above the Kingdom spires (animated via KaelSceneCanvas)
+    for bidx, (bx, by, bz) in enumerate([(-4.5, 16.0, 17.5), (3.2, 20.0, 19.2), (-1.4, 24.0, 21.0), (5.8, 14.0, 16.5)]):
+        city.append(add_box(f"sky_bird_{bidx}_l", (0.75, 0.14, 0.04), (bx - 0.35, by, bz), m["iron"], rot=(0, 0.25, 0.2)))
+        city.append(add_box(f"sky_bird_{bidx}_r", (0.75, 0.14, 0.04), (bx + 0.35, by, bz), m["iron"], rot=(0, -0.25, -0.2)))
 
     # Distant Mountain Silhouettes & Stylized Trees
     for mx, mz, r in [(-26, 44, 14), (-8, 48, 17), (16, 46, 15), (34, 42, 12)]:

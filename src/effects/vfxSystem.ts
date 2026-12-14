@@ -1,9 +1,9 @@
 /**
- * Deterministic Seeded Visual Effects System for KAEL (Remotion 30fps safe).
- * Supports all 15 configurable effects:
- *   golden_sunlight, divine_energy, living_shadows, magical_glowing_eyes,
- *   floating_dust, flower_petals, rain, fire, smoke, embers, fog,
- *   candle_flicker, wind, tears, magical_particles
+ * Deterministic Seeded Visual Effects System for KAEL (Phase 0.6).
+ * Preserves all 15 VfxTypes while upgrading Supernatural Awakening VFX:
+ *  - Organic dark-indigo & violet shadow wisps orbiting cleanly around (never blurring out) Kael's face
+ *  - Crisp pinpoint gold-violet motes instead of muddy oversized blobs
+ *  - Foreground dust / sunlight shafts scaled for 9:16 portrait readability
  */
 import * as THREE from "three";
 import { NOINK_LAYER } from "../shaders/inkPass";
@@ -29,7 +29,7 @@ export interface VfxConfig {
   type: VfxType;
   enabled: boolean;
   seed: number;
-  intensity: number; // 0..2
+  intensity: number;
   color: string;
   speed: number;
   direction: [number, number, number];
@@ -60,18 +60,32 @@ function seededRand(seed: number, idx: number): number {
   return x - Math.floor(x);
 }
 
-function makeGlowSpriteTex(mode: "soft" | "petal" | "streak" | "flame" | "shadow"): THREE.CanvasTexture {
+function makeGlowSpriteTex(mode: "soft" | "petal" | "streak" | "flame" | "shadow" | "mote"): THREE.CanvasTexture {
   const cv = document.createElement("canvas");
   cv.width = 128;
   cv.height = 128;
   const ctx = cv.getContext("2d")!;
   if (mode === "soft") {
-    const g = ctx.createRadialGradient(64, 64, 4, 64, 64, 60);
-    g.addColorStop(0, "rgba(255,255,255,1)");
-    g.addColorStop(0.45, "rgba(255,255,255,0.48)");
+    const g = ctx.createRadialGradient(64, 64, 3, 64, 64, 58);
+    g.addColorStop(0, "rgba(255,255,255,0.92)");
+    g.addColorStop(0.35, "rgba(255,255,255,0.36)");
     g.addColorStop(1, "rgba(255,255,255,0)");
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, 128, 128);
+  } else if (mode === "mote") {
+    // Crisp crystalline 4-point pinpoint mote (never muddy)
+    const g = ctx.createRadialGradient(64, 64, 1, 64, 64, 42);
+    g.addColorStop(0, "rgba(255,255,255,1)");
+    g.addColorStop(0.25, "rgba(255,255,255,0.55)");
+    g.addColorStop(1, "rgba(255,255,255,0)");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 128, 128);
+    ctx.fillStyle = "rgba(255,255,255,0.85)";
+    ctx.beginPath();
+    ctx.moveTo(64, 16); ctx.quadraticCurveTo(68, 60, 112, 64);
+    ctx.quadraticCurveTo(68, 68, 64, 112); ctx.quadraticCurveTo(60, 68, 16, 64);
+    ctx.quadraticCurveTo(60, 60, 64, 16);
+    ctx.fill();
   } else if (mode === "petal") {
     ctx.fillStyle = "#ffffff";
     ctx.beginPath();
@@ -94,13 +108,18 @@ function makeGlowSpriteTex(mode: "soft" | "petal" | "streak" | "flame" | "shadow
     ctx.bezierCurveTo(28, 108, 20, 56, 64, 10);
     ctx.fill();
   } else {
-    // Stylized living shadow wisp
-    const g = ctx.createRadialGradient(64, 64, 8, 64, 64, 60);
-    g.addColorStop(0, "rgba(22,14,36,0.95)");
-    g.addColorStop(0.65, "rgba(48,35,77,0.72)");
-    g.addColorStop(1, "rgba(48,35,77,0)");
-    ctx.fillStyle = g;
-    ctx.fillRect(0, 0, 128, 128);
+    // Crisp dark ink-edged organic crescent shadow tendril (never blurry violet smudge)
+    ctx.clearRect(0, 0, 128, 128);
+    ctx.fillStyle = "rgba(18, 12, 30, 0.94)";
+    ctx.beginPath();
+    ctx.moveTo(26, 114);
+    ctx.bezierCurveTo(18, 62, 46, 18, 96, 10);
+    ctx.bezierCurveTo(64, 34, 52, 68, 62, 110);
+    ctx.quadraticCurveTo(44, 120, 26, 114);
+    ctx.fill();
+    ctx.strokeStyle = "rgba(116, 86, 196, 0.72)";
+    ctx.lineWidth = 2.6;
+    ctx.stroke();
   }
   const tex = new THREE.CanvasTexture(cv);
   tex.colorSpace = THREE.SRGBColorSpace;
@@ -108,7 +127,7 @@ function makeGlowSpriteTex(mode: "soft" | "petal" | "streak" | "flame" | "shadow
 }
 
 const TEX_CACHE = new Map<string, THREE.CanvasTexture>();
-function getVfxTex(mode: "soft" | "petal" | "streak" | "flame" | "shadow"): THREE.CanvasTexture {
+function getVfxTex(mode: "soft" | "petal" | "streak" | "flame" | "shadow" | "mote"): THREE.CanvasTexture {
   let t = TEX_CACHE.get(mode);
   if (!t) {
     t = makeGlowSpriteTex(mode);
@@ -147,27 +166,28 @@ export class KaelVfxLayer {
         ? "flame"
         : this.cfg.type === "living_shadows"
         ? "shadow"
+        : this.cfg.type === "magical_particles" || this.cfg.type === "divine_energy"
+        ? "mote"
         : "soft";
 
     this.mat = new THREE.SpriteMaterial({
       map: getVfxTex(mode),
       color: new THREE.Color(this.cfg.color),
       transparent: true,
-      opacity: 0.8 * this.cfg.intensity,
+      opacity: (mode === "mote" ? 0.58 : 0.78) * this.cfg.intensity,
       depthWrite: false,
       blending: isAdditive ? THREE.AdditiveBlending : THREE.NormalBlending,
       toneMapped: !isAdditive,
     });
 
     if (this.cfg.type === "golden_sunlight") {
-      // Volumetric diagonal sunbeam shafts
       const beamGeo = new THREE.PlaneGeometry(1.4, 7.0);
       for (let i = 0; i < 4; i++) {
         const bMat = new THREE.MeshBasicMaterial({
           map: getVfxTex("soft"),
-          color: new THREE.Color(this.cfg.color).multiplyScalar(1.2),
+          color: new THREE.Color(this.cfg.color).multiplyScalar(1.15),
           transparent: true,
-          opacity: 0.18 * this.cfg.intensity,
+          opacity: 0.14 * this.cfg.intensity,
           depthWrite: false,
           blending: THREE.AdditiveBlending,
           side: THREE.DoubleSide,
@@ -203,13 +223,14 @@ export class KaelVfxLayer {
     if (type === "golden_sunlight") {
       this.beams.forEach((b, i) => {
         const pulse = 0.78 + 0.22 * Math.sin(t * 0.9 + i * 1.3);
-        (b.material as THREE.MeshBasicMaterial).opacity = 0.16 * intensity * pulse;
+        (b.material as THREE.MeshBasicMaterial).opacity = 0.14 * intensity * pulse;
         if (cameraPos) b.lookAt(cameraPos.x, b.position.y, cameraPos.z);
       });
       return;
     }
 
-    this.mat.opacity = Math.min(1, 0.75 * intensity);
+    const baseOp = type === "divine_energy" || type === "magical_particles" ? 0.55 : 0.78;
+    this.mat.opacity = Math.min(1, baseOp * intensity);
     const dirLen = Math.hypot(direction[0], direction[1], direction[2]) || 1;
     const dx = direction[0] / dirLen;
     const dy = direction[1] / dirLen;
@@ -223,18 +244,31 @@ export class KaelVfxLayer {
       const rz = seededRand(seed, i * 3 + 2) - 0.5;
       const phase = seededRand(seed, i * 7 + 5);
 
-      if (type === "living_shadows" || type === "divine_energy") {
-        // Orbiting spiral tendrils around origin (Baby Kael or hero character)
-        const ang = phase * Math.PI * 2 + t * (type === "living_shadows" ? 1.4 : 1.1) + i * 0.35;
-        const rad = (0.32 + 0.55 * seededRand(seed, i + 99)) * size;
-        const lift = ((phase + t * 0.25) % 1.0) * spread[1] * 0.75;
+      if (type === "living_shadows") {
+        // Slow autonomous serpentine shadow tendrils coiling BEHIND & flanking the hero (never crossing face!)
+        const ang = phase * Math.PI * 2 + t * 0.85 + i * 0.42;
+        const rad = (0.42 + 0.38 * seededRand(seed, i + 99)) * size;
+        const lift = ((phase + t * 0.16) % 1.0) * spread[1] * 0.65;
+        const behindZ = -Math.abs(Math.sin(ang)) * 0.28 - 0.08;
         sp.position.set(
           origin[0] + Math.cos(ang) * rad,
-          origin[1] - 0.15 + lift,
-          origin[2] + Math.sin(ang) * rad * 0.65
+          origin[1] - 0.18 + lift,
+          origin[2] + behindZ
         );
-        const s = (0.18 + 0.25 * Math.sin(ang * 2)) * size;
-        sp.scale.set(s, s * 1.45, 1);
+        const s = (0.14 + 0.10 * Math.sin(ang * 2)) * size;
+        sp.scale.set(s, s * 1.7, 1);
+      } else if (type === "divine_energy") {
+        // Fine perimeter sparks rising gently around outer silhouette (never covering eyes/face)
+        const ang = phase * Math.PI * 2 + t * 0.9 + i * 0.48;
+        const rad = (0.38 + 0.24 * seededRand(seed, i + 77)) * size;
+        const lift = ((phase + t * 0.22) % 1.0) * spread[1] * 0.72;
+        sp.position.set(
+          origin[0] + Math.cos(ang) * rad,
+          origin[1] - 0.20 + lift,
+          origin[2] - 0.05 + Math.sin(ang) * rad * 0.35
+        );
+        const s = (0.045 + 0.03 * Math.sin(ang * 3)) * size;
+        sp.scale.set(s, s, 1);
       } else if (type === "rain") {
         const cycle = (phase + t * 2.4) % 1.0;
         sp.position.set(
@@ -255,15 +289,14 @@ export class KaelVfxLayer {
           type === "smoke"
             ? (0.4 + cycle * 0.9) * size
             : type === "embers"
-            ? (0.04 + 0.04 * (1 - cycle)) * size
+            ? (0.035 + 0.035 * (1 - cycle)) * size
             : (0.28 + 0.28 * (1 - cycle)) * size;
         sp.scale.set(s, s * (type === "fire" ? 1.4 : 1.0), 1);
       } else if (type === "candle_flicker" || type === "magical_glowing_eyes") {
         const pulse = 0.85 + 0.22 * Math.sin(t * 11 + i * 2.1);
         sp.position.set(origin[0] + rx * 0.06, origin[1] + ry * 0.04, origin[2] + rz * 0.04);
-        sp.scale.set(0.18 * size * pulse, 0.22 * size * pulse, 1);
+        sp.scale.set(0.14 * size * pulse, 0.18 * size * pulse, 1);
       } else {
-        // floating_dust, flower_petals, fog, wind, tears, magical_particles
         const cycle = (phase + t * 0.18) % 1.0;
         const driftX = Math.sin(t * 0.8 + i * 1.7) * 0.25 + cycle * dx * spread[0] * 0.5;
         const driftY =
@@ -275,7 +308,7 @@ export class KaelVfxLayer {
           origin[1] + driftY,
           origin[2] + rz * spread[2] + cycle * dz * spread[2] * 0.5
         );
-        const baseScale = type === "fog" ? 1.4 : type === "wind" ? 0.55 : type === "floating_dust" ? 0.032 : 0.08;
+        const baseScale = type === "fog" ? 1.4 : type === "wind" ? 0.55 : type === "floating_dust" ? 0.028 : 0.042;
         sp.scale.set(baseScale * size * (type === "wind" ? 2.2 : 1.0), baseScale * size, 1);
       }
     }

@@ -1,197 +1,193 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="royal_messenger_rear_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+    <linearGradient id="royal_messenger_rear_skin" x1="0.16" y1="0" x2="0.84" y2="1">
       <stop offset="0%" stop-color="#DFB08C"/>
-      <stop offset="62%" stop-color="#DFB08C"/>
+      <stop offset="58%" stop-color="#DFB08C"/>
       <stop offset="100%" stop-color="#B37E5F"/>
     </linearGradient>
     <linearGradient id="royal_messenger_rear_skinDeep" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#B37E5F"/>
-      <stop offset="100%" stop-color="#9B6E5E"/>
+      <stop offset="100%" stop-color="#9A6C5C"/>
     </linearGradient>
-    <linearGradient id="royal_messenger_rear_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="royal_messenger_rear_hair" x1="0.14" y1="0" x2="0.86" y2="1">
       <stop offset="0%" stop-color="#B08B68"/>
-      <stop offset="26%" stop-color="#7E5E42"/>
-      <stop offset="80%" stop-color="#4A3423"/>
+      <stop offset="22%" stop-color="#7E5E42"/>
+      <stop offset="76%" stop-color="#4A3423"/>
       <stop offset="100%" stop-color="#4A3423"/>
     </linearGradient>
-    <linearGradient id="royal_messenger_rear_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="royal_messenger_rear_cloth1" x1="0.08" y1="0" x2="0.92" y2="1">
       <stop offset="0%" stop-color="#172139"/>
-      <stop offset="60%" stop-color="#172139"/>
+      <stop offset="56%" stop-color="#172139"/>
       <stop offset="100%" stop-color="#0F1626"/>
     </linearGradient>
     <linearGradient id="royal_messenger_rear_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="66%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#0F1626"/>
     </linearGradient>
-    <linearGradient id="royal_messenger_rear_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="royal_messenger_rear_metal" x1="0.12" y1="0" x2="0.88" y2="1">
       <stop offset="0%" stop-color="#F5DC93"/>
-      <stop offset="38%" stop-color="#D8AE50"/>
-      <stop offset="78%" stop-color="#D8AE50"/>
+      <stop offset="34%" stop-color="#D8AE50"/>
+      <stop offset="74%" stop-color="#D8AE50"/>
       <stop offset="100%" stop-color="#0F1626"/>
     </linearGradient>
-    <linearGradient id="royal_messenger_rear_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+    <radialGradient id="royal_messenger_rear_iris" cx="50%" cy="42%" r="58%">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="26%" stop-color="#4D6D9A"/>
-      <stop offset="78%" stop-color="#9BBBE3"/>
-      <stop offset="100%" stop-color="#4D6D9A"/>
-    </linearGradient>
+      <stop offset="34%" stop-color="#4D6D9A"/>
+      <stop offset="74%" stop-color="#9BBBE3"/>
+      <stop offset="100%" stop-color="#1E1626"/>
+    </radialGradient>
     <linearGradient id="royal_messenger_rear_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#CFD3E2"/>
-      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="0%" stop-color="#C8CDE0"/>
+      <stop offset="28%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
-    <radialGradient id="royal_messenger_rear_glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="royal_messenger_rear_eye_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8C8" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#E6B64E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5C3BB8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="royal_messenger_rear_stress" cx="50%" cy="10%" r="82%">
-      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
-      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    <radialGradient id="royal_messenger_rear_stress" cx="50%" cy="8%" r="80%">
+      <stop offset="0%" stop-color="#1E1F2A" stop-opacity="0.44"/>
+      <stop offset="56%" stop-color="#1E1F2A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1E1F2A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
     
         
-        <g transform="rotate(8 246.06 221)">
-          <path d="M 233.56 225 Q 246.06 209.75 258.56 225
-                   C 259.185 276.8, 256.056 337, 255.86 349
-                   Q 246.06 351.86 236.26 349
-                   C 236.064 337, 232.935 276.8, 233.56 225 Z"
+        <g transform="rotate(8 232.14 221)">
+          <path d="M 217.14 225 Q 232.14 207.5 247.14 225
+                   C 247.89 277.7, 244.176 339, 243.94 351
+                   Q 232.14 355.26 220.33999999999997 351
+                   C 220.10399999999998 339, 216.39 277.7, 217.14 225 Z"
                 fill="url(#royal_messenger_rear_cloth1)" stroke="none"/>
-          <path d="M 233.56 225 C 232.935 276.8, 236.064 337, 236.26 345"
+          <path d="M 217.14 225 C 216.39 277.7, 220.10399999999998 339, 220.33999999999997 347"
                 fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
-          <path d="M 258.56 225 C 259.185 276.8, 256.056 337, 255.86 345"
+          <path d="M 247.14 225 C 247.89 277.7, 244.176 339, 243.94 347"
                 fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
         </g>
-        <g transform="rotate(8 246.06 221) rotate(-10 246.06 345)">
-          <circle cx="246.06" cy="345" r="9.212" fill="url(#royal_messenger_rear_cloth1)"/>
-          <path d="M 236.26 345 C 237.044 393.6, 237.696 453, 237.86 453
-                   L 254.26 453 C 254.424 453, 255.076 393.6, 255.86 345 Z"
+        <g transform="rotate(8 232.14 221) rotate(-10 232.14 347)">
+          <circle cx="232.14" cy="347" r="11.092" fill="url(#royal_messenger_rear_cloth1)"/>
+          <path d="M 220.33999999999997 347 C 221.284 397.4, 222.34799999999998 459, 222.54 459
+                   L 241.73999999999998 459 C 241.932 459, 242.99599999999998 397.4, 243.94 347 Z"
                 fill="url(#royal_messenger_rear_cloth1)" stroke="none"/>
-          <path d="M 236.26 345 C 237.044 393.6, 237.696 453, 237.86 453
-                   L 254.26 453 C 254.424 453, 255.076 393.6, 255.86 345"
+          <path d="M 220.33999999999997 347 C 221.284 397.4, 222.34799999999998 459, 222.54 459
+                   L 241.73999999999998 459 C 241.932 459, 242.99599999999998 397.4, 243.94 347"
                 fill="none" stroke="#1E1626" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
           
         </g>
-        <g transform="rotate(8 246.06 221) rotate(-10 246.06 345)">
+        <g transform="rotate(8 232.14 221) rotate(-10 232.14 347)">
           
     <g>
-      <path d="M 239.06 450
-               C 236.06 460, 234.06 472, 241.06 479
-               Q 245.06 482 249.06 478
-               C 255.06 474, 256.06 461, 253.06 450 Z"
+      <path d="M 224.64 456
+               C 221.14 467, 219.14 480, 226.64 487
+               Q 231.14 490 235.64 486
+               C 242.14 481, 243.14 467, 239.64 456 Z"
             fill="url(#royal_messenger_rear_skin)" stroke="#1E1626" stroke-width="1.7" stroke-linejoin="round"/>
-      <!-- Thumb & finger crease ticks -->
-      <path d="M 253.06 457 q 5 6 2 11" fill="none" stroke="#1E1626" stroke-width="1.4" stroke-linecap="round"/>
-      <path d="M 244.06 468 l 0 9 M 248.06 468 l 1 8" stroke="#1E1626" stroke-width="1.0" opacity="0.6" stroke-linecap="round"/>
+      <path d="M 239.64 463 q 5.5 6.5 2 12" fill="none" stroke="#1E1626" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M 229.64 475 l 0 10 M 234.64 475 l 1 9" stroke="#1E1626" stroke-width="1.05" opacity="0.62" stroke-linecap="round"/>
     </g>
   
         </g>
         
-        <g transform="rotate(-8 353.94 221)">
-          <path d="M 341.44 225 Q 353.94 209.75 366.44 225
-                   C 367.065 276.8, 363.936 337, 363.74 349
-                   Q 353.94 351.86 344.14 349
-                   C 343.944 337, 340.815 276.8, 341.44 225 Z"
+        <g transform="rotate(-8 367.86 221)">
+          <path d="M 352.86 225 Q 367.86 207.5 382.86 225
+                   C 383.61 277.7, 379.896 339, 379.66 351
+                   Q 367.86 355.26 356.06 351
+                   C 355.824 339, 352.11 277.7, 352.86 225 Z"
                 fill="url(#royal_messenger_rear_cloth1)" stroke="none"/>
-          <path d="M 341.44 225 C 340.815 276.8, 343.944 337, 344.14 345"
+          <path d="M 352.86 225 C 352.11 277.7, 355.824 339, 356.06 347"
                 fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
-          <path d="M 366.44 225 C 367.065 276.8, 363.936 337, 363.74 345"
+          <path d="M 382.86 225 C 383.61 277.7, 379.896 339, 379.66 347"
                 fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
         </g>
-        <g transform="rotate(-8 353.94 221) rotate(10 353.94 345)">
-          <circle cx="353.94" cy="345" r="9.212" fill="url(#royal_messenger_rear_cloth1)"/>
-          <path d="M 344.14 345 C 344.924 393.6, 345.576 453, 345.74 453
-                   L 362.14 453 C 362.304 453, 362.956 393.6, 363.74 345 Z"
+        <g transform="rotate(-8 367.86 221) rotate(10 367.86 347)">
+          <circle cx="367.86" cy="347" r="11.092" fill="url(#royal_messenger_rear_cloth1)"/>
+          <path d="M 356.06 347 C 357.004 397.4, 358.06800000000004 459, 358.26 459
+                   L 377.46000000000004 459 C 377.652 459, 378.716 397.4, 379.66 347 Z"
                 fill="url(#royal_messenger_rear_cloth1)" stroke="none"/>
-          <path d="M 344.14 345 C 344.924 393.6, 345.576 453, 345.74 453
-                   L 362.14 453 C 362.304 453, 362.956 393.6, 363.74 345"
+          <path d="M 356.06 347 C 357.004 397.4, 358.06800000000004 459, 358.26 459
+                   L 377.46000000000004 459 C 377.652 459, 378.716 397.4, 379.66 347"
                 fill="none" stroke="#1E1626" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
           
         </g>
-        <g transform="rotate(-8 353.94 221) rotate(10 353.94 345)">
+        <g transform="rotate(-8 367.86 221) rotate(10 367.86 347)">
           
     <g>
-      <path d="M 346.94 450
-               C 343.94 460, 341.94 472, 348.94 479
-               Q 352.94 482 356.94 478
-               C 362.94 474, 363.94 461, 360.94 450 Z"
+      <path d="M 360.36 456
+               C 356.86 467, 354.86 480, 362.36 487
+               Q 366.86 490 371.36 486
+               C 377.86 481, 378.86 467, 375.36 456 Z"
             fill="url(#royal_messenger_rear_skin)" stroke="#1E1626" stroke-width="1.7" stroke-linejoin="round"/>
-      <!-- Thumb & finger crease ticks -->
-      <path d="M 346.94 457 q -5 6 -2 11" fill="none" stroke="#1E1626" stroke-width="1.4" stroke-linecap="round"/>
-      <path d="M 351.94 468 l 0 9 M 355.94 468 l 1 8" stroke="#1E1626" stroke-width="1.0" opacity="0.6" stroke-linecap="round"/>
+      <path d="M 360.36 463 q -5.5 6.5 -2 12" fill="none" stroke="#1E1626" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M 365.36 475 l 0 10 M 370.36 475 l 1 9" stroke="#1E1626" stroke-width="1.05" opacity="0.62" stroke-linecap="round"/>
     </g>
   
         </g>
         
-        <g transform="rotate(-3 279 456)">
-          <path d="M 261 456 C 258.84 553.2, 263.6 672, 265 672
-                   L 293 672 C 294.4 672, 299.16 553.2, 297 456 Z"
+        <g transform="rotate(-2 274.48 456)">
+          <path d="M 254.98000000000002 456 C 252.64000000000001 553.2, 257.98 672, 259.48 672
+                   L 289.48 672 C 290.98 672, 296.32000000000005 553.2, 293.98 456 Z"
                 fill="#0F1626" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
         </g>
-        <g transform="rotate(-3 279 456) rotate(3 279 672)">
-          <path d="M 265 666 C 262.48 750.48, 268.92 890, 269.9 890
-                   L 288.1 890 C 289.08 890, 295.52 750.48, 293 666 Z"
+        <g transform="rotate(-2 274.48 456) rotate(3 274.48 672)">
+          <path d="M 259.48 666 C 256.78000000000003 750.48, 263.68 890, 264.73 890
+                   L 284.23 890 C 285.28000000000003 890, 292.18 750.48, 289.48 666 Z"
                 fill="#281E24" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
-          <!-- Knee guard / boot cuff line -->
-          <path d="M 265.7 686 Q 279 692 292.3 686" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.65"/>
+          <path d="M 260.23 686 Q 274.48 692 288.73 686" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.65"/>
         </g>
-        <g transform="rotate(-3 279 456) rotate(3 279 672)">
-          <path d="M 269.9 886
-                   L 250 901
-                   Q 247 914 293 912
+        <g transform="rotate(-2 274.48 456) rotate(3 274.48 672)">
+          <path d="M 264.73 886
+                   L 259.08000000000004 901
+                   Q 257.98 914 282.18 912
                    Z"
                 fill="#281E24" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
         </g>
-        
-        <g transform="rotate(3 321 456)">
-          <path d="M 303 456 C 300.84 553.2, 305.6 672, 307 672
-                   L 335 672 C 336.4 672, 341.16 553.2, 339 456 Z"
+        <g transform="rotate(2 325.52 456)">
+          <path d="M 306.02 456 C 303.67999999999995 553.2, 309.02 672, 310.52 672
+                   L 340.52 672 C 342.02 672, 347.36 553.2, 345.02 456 Z"
                 fill="#0F1626" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
         </g>
-        <g transform="rotate(3 321 456) rotate(2 321 672)">
-          <path d="M 307 666 C 304.48 750.48, 310.92 890, 311.9 890
-                   L 330.1 890 C 331.08 890, 337.52 750.48, 335 666 Z"
+        <g transform="rotate(2 325.52 456) rotate(2 325.52 672)">
+          <path d="M 310.52 666 C 307.82 750.48, 314.71999999999997 890, 315.77 890
+                   L 335.27 890 C 336.32 890, 343.21999999999997 750.48, 340.52 666 Z"
                 fill="#281E24" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
-          <!-- Knee guard / boot cuff line -->
-          <path d="M 307.7 686 Q 321 692 334.3 686" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.65"/>
+          <path d="M 311.27 686 Q 325.52 692 339.77 686" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.65"/>
         </g>
-        <g transform="rotate(3 321 456) rotate(2 321 672)">
-          <path d="M 311.9 886
-                   L 350 901
-                   Q 353 914 307 912
+        <g transform="rotate(2 325.52 456) rotate(2 325.52 672)">
+          <path d="M 315.77 886
+                   L 340.91999999999996 901
+                   Q 342.02 914 317.82 912
                    Z"
                 fill="#281E24" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
         </g>
-        <g id="layer_neck"><path d="M 287.8 148 L 312.2 148 L 315.86 218 L 284.14 218 Z" fill="url(#royal_messenger_rear_skin)" stroke="#1E1626" stroke-width="2.0"/></g>
+        <g id="layer_neck"><path d="M 286.5 152 L 313.5 152 L 318.9 220 L 281.1 220 Z" fill="url(#royal_messenger_rear_skin)" stroke="#1E1626" stroke-width="2.0"/></g>
     <g id="layer_torso">
-      <path d="M 274 196
-               Q 255.36 200 238 216
-               C 240.48000000000002 266, 261.52 338, 263 374
-               C 252.5 409, 250 441, 250 456
-               L 350 456
-               C 350 441, 347.5 409, 337 374
-               C 338.48 338, 359.52 266, 362 216
-               Q 344.64 200 326 196 Z"
+      <path d="M 272 196
+               Q 242.28 198 222 218
+               C 225.12 270, 249.6 340, 252 376
+               C 244.32 412, 242 442, 242 456
+               L 358 456
+               C 358 442, 355.68 412, 348 376
+               C 350.4 340, 374.88 270, 378 218
+               Q 357.72 198 328 196 Z"
             fill="url(#royal_messenger_rear_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
     </g>
   
       <g id="layer_clothing">
-        <path d="M 263.74 374 L 245 566 Q 300 580 355 566 L 336.26 374 Z"
+        <path d="M 252.96 376 L 235.04 566 Q 300 580 364.96000000000004 566 L 347.04 376 Z"
                      fill="url(#royal_messenger_rear_cloth2)" stroke="#1E1626" stroke-width="2.3"/>
-        <rect x="261.52" y="366" width="76.96000000000001" height="17" rx="4" fill="#2B1E24" stroke="#1E1626" stroke-width="2.1"/>
+        <rect x="249.6" y="368" width="100.80000000000001" height="18" rx="4" fill="#2B1E24" stroke="#1E1626" stroke-width="2.1"/>
       </g>
     
-        <g transform="rotate(0 300 156)">
+        <g transform="rotate(0 300 158)">
     <g id="layer_head">
       
       
-      <path d="<ellipse cx="300" cy="110" rx="38.4" ry="52.64" fill="url(#royal_messenger_rear_skin)" stroke="#1E1626" stroke-width="2.4"/>" fill="url(#royal_messenger_rear_skin)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="<ellipse cx="300" cy="112" rx="40.32" ry="54.519999999999996" fill="url(#royal_messenger_rear_skin)" stroke="#1E1626" stroke-width="2.4"/>" fill="url(#royal_messenger_rear_skin)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+      
       
       
       
@@ -200,14 +196,16 @@
       
     </g>
   
-      <path d="M 257.6 106 C 256.8 53.519999999999996, 343.2 53.519999999999996, 342.4 106
-               L 336 176 L 316 168 L 300 188 L 284 168 L 264 176 Z"
+      <path d="M 255.48 108 C 254.64 53.36, 345.36 53.36, 344.52 108
+               C 341.15999999999997 158, 338.64 182, 335.28 190
+               L 318 174 L 300 192 L 282 174 L 264.72 190
+               C 261.36 182, 258.84000000000003 158, 255.48 108 Z"
             fill="url(#royal_messenger_rear_hair)" stroke="#1E1626" stroke-width="2.4"/>
     </g>
         
         
-      <line x1="255.36" y1="208" x2="349" y2="402" stroke="#593525" stroke-width="8"/>
-      <rect x="336" y="394" width="32" height="42" rx="6" fill="#6D432E" stroke="#1E1626" stroke-width="2.1"/>
+      <line x1="243.84" y1="208" x2="356.84" y2="404" stroke="#593525" stroke-width="8"/>
+      <rect x="341.76" y="396" width="32" height="42" rx="6" fill="#6D432E" stroke="#1E1626" stroke-width="2.1"/>
     
       
   </g>

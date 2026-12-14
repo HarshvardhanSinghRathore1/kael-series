@@ -1,81 +1,87 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
   
   <defs>
-    <linearGradient id="kael_baby_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+    <linearGradient id="kael_baby_skin" x1="0.16" y1="0" x2="0.84" y2="1">
       <stop offset="0%" stop-color="#FAE3D3"/>
-      <stop offset="62%" stop-color="#FAE3D3"/>
+      <stop offset="58%" stop-color="#FAE3D3"/>
       <stop offset="100%" stop-color="#DFB8A6"/>
     </linearGradient>
     <linearGradient id="kael_baby_skinDeep" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#DFB8A6"/>
-      <stop offset="100%" stop-color="#9B6E5E"/>
+      <stop offset="100%" stop-color="#9A6C5C"/>
     </linearGradient>
-    <linearGradient id="kael_baby_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="kael_baby_hair" x1="0.14" y1="0" x2="0.86" y2="1">
       <stop offset="0%" stop-color="#4D3B73"/>
-      <stop offset="26%" stop-color="#241B36"/>
-      <stop offset="80%" stop-color="#140E21"/>
+      <stop offset="22%" stop-color="#241B36"/>
+      <stop offset="76%" stop-color="#140E21"/>
       <stop offset="100%" stop-color="#140E21"/>
     </linearGradient>
-    <linearGradient id="kael_baby_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="kael_baby_cloth1" x1="0.08" y1="0" x2="0.92" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="60%" stop-color="#F1E5CB"/>
+      <stop offset="56%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
     <linearGradient id="kael_baby_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#922D39"/>
-      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="66%" stop-color="#922D39"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
-    <linearGradient id="kael_baby_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="kael_baby_metal" x1="0.12" y1="0" x2="0.88" y2="1">
       <stop offset="0%" stop-color="#FFF2CC"/>
-      <stop offset="38%" stop-color="#D8AE50"/>
-      <stop offset="78%" stop-color="#D8AE50"/>
+      <stop offset="34%" stop-color="#D8AE50"/>
+      <stop offset="74%" stop-color="#D8AE50"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
-    <linearGradient id="kael_baby_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+    <radialGradient id="kael_baby_iris" cx="50%" cy="42%" r="58%">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="26%" stop-color="#D8AE50"/>
-      <stop offset="78%" stop-color="#FFF4C2"/>
-      <stop offset="100%" stop-color="#D8AE50"/>
-    </linearGradient>
+      <stop offset="34%" stop-color="#D8AE50"/>
+      <stop offset="74%" stop-color="#FFF4C2"/>
+      <stop offset="100%" stop-color="#1E1626"/>
+    </radialGradient>
     <linearGradient id="kael_baby_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#CFD3E2"/>
-      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="0%" stop-color="#C8CDE0"/>
+      <stop offset="28%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
-    <radialGradient id="kael_baby_glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="kael_baby_eye_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8C8" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#E6B64E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5C3BB8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="kael_baby_stress" cx="50%" cy="10%" r="82%">
-      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
-      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    <radialGradient id="kael_baby_stress" cx="50%" cy="8%" r="80%">
+      <stop offset="0%" stop-color="#1E1F2A" stop-opacity="0.44"/>
+      <stop offset="56%" stop-color="#1E1F2A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1E1F2A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_pupils">
     
     <g clip-path="url(#kael_babyL_ec_l)">
+      <ellipse cx="184.6216" cy="170.413184" rx="7.688" ry="9.856" fill="url(#kael_babyL_iris)" stroke="#1E1626" stroke-width="1.35"/>
+      <!-- Radial iris depth ring & inner amber highlight arc -->
+      <ellipse cx="184.6216" cy="170.413184" rx="5.99664" ry="7.68768" fill="none" stroke="#D8AE50" stroke-width="1.2" opacity="0.65"/>
+      <ellipse cx="184.6216" cy="171.213184" rx="3.22896" ry="3.8747519999999995" fill="#1E1626"/>
       
-      <ellipse cx="184.9744" cy="171.001024" rx="7.319999999999999" ry="9.459999999999999" fill="url(#kael_babyL_iris)" stroke="#1E1626" stroke-width="1.4"/>
-      <ellipse cx="184.9744" cy="172.001024" rx="3.0744" ry="3.6277919999999995" fill="#1E1626"/>
-      <!-- Upper lid cast shadow across sclera and iris -->
-      <path d="M 193.1744 160.362 L 176.7744 160.362 L 176.7744 168.964 Q 184.9744 166.7376 193.1744 168.964 Z" fill="#20212A" opacity="0.22"/>
-      <path d="M 180.9484 174.028224 Q 184.9744 178.379824 189.0004 174.028224" fill="none" stroke="#FFF4C2" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
-      <ellipse cx="182.4856" cy="168.919824" rx="1.9032" ry="1.464" fill="#FFFFFF" opacity="0.94"/>
-      <circle cx="187.1704" cy="173.839024" r="0.8051999999999999" fill="#FFFFFF" opacity="0.86"/>
+      <path d="M 180.31632 173.369984 Q 184.6216 178.495104 188.92688 173.369984" fill="none" stroke="#FFF4C2" stroke-width="2.4" stroke-linecap="round" opacity="0.92"/>
+      <!-- Upper lid sclera/iris cast shadow -->
+      <path d="M 193.0216 157.44 L 176.2216 157.44 L 176.2216 166.86966080000002 Q 184.6216 164.9316128 193.0216 166.86966080000002 Z" fill="#1D1F2C" opacity="0.24"/>
+      <ellipse cx="182.00768" cy="168.047744" rx="2.1526400000000003" ry="1.69136" fill="#FFFFFF" opacity="0.96"/>
+      <circle cx="187.08176" cy="173.567104" r="0.9225599999999999" fill="#FFFFFF" opacity="0.88"/>
+      
     </g>
   
     <g clip-path="url(#kael_babyR_ec_r)">
+      <ellipse cx="227.7864" cy="170.413184" rx="6.61168" ry="9.856" fill="url(#kael_babyR_iris)" stroke="#1E1626" stroke-width="1.35"/>
+      <!-- Radial iris depth ring & inner amber highlight arc -->
+      <ellipse cx="227.7864" cy="170.413184" rx="5.1571104" ry="7.68768" fill="none" stroke="#D8AE50" stroke-width="1.2" opacity="0.65"/>
+      <ellipse cx="227.7864" cy="171.213184" rx="2.7769055999999996" ry="3.3322867199999995" fill="#1E1626"/>
       
-      <ellipse cx="226.5976" cy="171.001024" rx="6.2951999999999995" ry="9.459999999999999" fill="url(#kael_babyR_iris)" stroke="#1E1626" stroke-width="1.4"/>
-      <ellipse cx="226.5976" cy="172.001024" rx="2.6439839999999997" ry="3.1199011199999993" fill="#1E1626"/>
-      <!-- Upper lid cast shadow across sclera and iris -->
-      <path d="M 212.1056 160.362 L 241.0896 160.362 L 241.0896 168.964 Q 226.5976 166.7376 212.1056 168.964 Z" fill="#20212A" opacity="0.22"/>
-      <path d="M 223.13524 174.028224 Q 226.5976 178.379824 230.05996 174.028224" fill="none" stroke="#FFF4C2" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
-      <ellipse cx="224.457232" cy="168.919824" rx="1.636752" ry="1.25904" fill="#FFFFFF" opacity="0.94"/>
-      <circle cx="228.48616" cy="173.839024" r="0.692472" fill="#FFFFFF" opacity="0.86"/>
+      <path d="M 224.08385919999998 173.369984 Q 227.7864 178.495104 231.4889408 173.369984" fill="none" stroke="#FFF4C2" stroke-width="2.4" stroke-linecap="round" opacity="0.92"/>
+      <!-- Upper lid sclera/iris cast shadow -->
+      <path d="M 213.1224 157.44 L 242.45039999999997 157.44 L 242.45039999999997 166.86966080000002 Q 227.7864 164.9316128 213.1224 166.86966080000002 Z" fill="#1D1F2C" opacity="0.24"/>
+      <ellipse cx="225.5384288" cy="168.047744" rx="1.8512704000000002" ry="1.4545696" fill="#FFFFFF" opacity="0.96"/>
+      <circle cx="229.90213759999997" cy="173.567104" r="0.7934015999999999" fill="#FFFFFF" opacity="0.88"/>
+      
     </g>
   
   </g>

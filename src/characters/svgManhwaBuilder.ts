@@ -1,8 +1,8 @@
 /**
- * Unified Korean Manhwa Layered SVG Builder for KAEL (Phase 0.5).
+ * Unified Korean Manhwa Layered SVG Builder for KAEL (Phase 0.6).
  */
 import { CHARACTER_SPECS } from "./bible";
-import { buildCharacterHeadLayers, buildCharacterDefs } from "./svgFace";
+import { buildCharacterHeadLayers, buildCharacterDefs, normalizeViewMeta } from "./svgFace";
 import { buildAdultBodyLayers, buildNewbornBodyLayers, buildCradleHandsOverlayMarkup } from "./svgBody";
 import { DEFAULT_POSE, mergePose, type CharacterPoseState } from "./poseTypes";
 import { ALL_EXPRESSIONS, ALL_VIEWS, type CharacterId, type ExpressionId, type ViewAngle } from "./types";
@@ -26,8 +26,8 @@ export function buildCharacterSVG(
   const h = spec.isInfant ? 500 : 1000;
   const defs = buildCharacterDefs(spec, prefix);
 
-  const headCx = spec.isInfant ? 200 : 300;
-  const headCy = spec.isInfant ? 168 : 114; // Adjusted upward to match anatomically realistic neck!
+  const headCx = (spec.isInfant ? 200 : 300) + (spec.isInfant ? 0 : pose.hipSwayX * 0.35);
+  const headCy = spec.isInfant ? 168 : 116;
 
   const face = buildCharacterHeadLayers(spec, pose, headCx, headCy, prefix);
   const body = spec.isInfant
@@ -37,8 +37,19 @@ export function buildCharacterSVG(
   const headGroup = (content: string) =>
     `<g transform="rotate(${pose.headTiltDeg} ${headCx} ${headCy + 42})">${content}</g>`;
 
+  const { base: baseView } = normalizeViewMeta(pose.view);
+
+  // Depth-aware leg ordering during frontal walking so near-foot overlaps far-foot cleanly
+  const swapLegs =
+    pose.walkPhase !== null &&
+    baseView !== "side" &&
+    Math.sin(pose.walkPhase * Math.PI * 2) * (pose.walkHeading === "away" ? -1 : 1) > 0;
+  const legsOrdered = swapLegs
+    ? `${body.upperLegR}${body.lowerLegR}${body.footR}${body.upperLegL}${body.lowerLegL}${body.footL}`
+    : `${body.upperLegL}${body.lowerLegL}${body.footL}${body.upperLegR}${body.lowerLegR}${body.footR}`;
+
   const rearOverlay =
-    pose.view === "rear"
+    baseView === "rear"
       ? `${headGroup(face.head + face.backHair + face.frontHair + face.headAccessories)}`
       : `${headGroup(face.backHair + face.head + face.eyes + face.pupils + face.eyelids + face.eyebrows + face.mouth + face.frontHair + face.headAccessories)}`;
 
@@ -71,12 +82,11 @@ export function buildCharacterSVG(
   };
 
   const bodyOrdered =
-    pose.view === "rear"
+    baseView === "rear"
       ? `
         ${body.upperArmL}${body.forearmL}${body.handL}
         ${body.upperArmR}${body.forearmR}${body.handR}
-        ${body.upperLegL}${body.lowerLegL}${body.footL}
-        ${body.upperLegR}${body.lowerLegR}${body.footR}
+        ${legsOrdered}
         ${body.neck}${body.torso}${body.clothing}
         ${rearOverlay}
         ${body.cape}
@@ -86,8 +96,7 @@ export function buildCharacterSVG(
         ${body.cape}
         ${headGroup(face.backHair)}
         ${body.upperArmL}${body.forearmL}${body.handL}
-        ${body.upperLegL}${body.lowerLegL}${body.footL}
-        ${body.upperLegR}${body.lowerLegR}${body.footR}
+        ${legsOrdered}
         ${body.torso}${body.clothing}${body.neck}
         ${headGroup(face.head + face.eyes + face.pupils + face.eyelids + face.eyebrows + face.mouth + face.frontHair + face.headAccessories)}
         ${body.upperArmR}${body.forearmR}${body.handR}
@@ -98,7 +107,6 @@ export function buildCharacterSVG(
   const ty = pose.bobY + pose.trembleOffset[1];
   const rootPivotX = w / 2;
   const rootPivotY = spec.isInfant ? 260 : 965;
-  // Infants receive world-space Z rotation on KaelCharacterRig3D.cardMesh; avoid double-rotating inside SVG
   const svgTiltDeg = spec.isInfant ? 0 : pose.torsoTiltDeg;
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">
@@ -152,105 +160,76 @@ export function wrapSingleLayerSVG(
 
 export function buildTurnaroundSheetSVG(characterId: CharacterId): string {
   const spec = CHARACTER_SPECS[characterId];
-  const sheetW = 1920;
-  const sheetH = 1080;
-  const panelW = 430;
-  const labels: Record<ViewAngle, string> = {
-    front: "FRONT VIEW",
-    three_quarter: "3/4 VIEW",
-    side: "SIDE PROFILE",
-    rear: "REAR VIEW",
-  };
-
+  const labels = ["FRONT VIEW", "3/4 VIEW", "SIDE PROFILE", "REAR VIEW"];
   const panels = ALL_VIEWS.map((view, idx) => {
-    const built = buildCharacterSVG(characterId, { ...DEFAULT_POSE, view }, `${characterId}_${view}`);
-    const x = 95 + idx * 440;
-    const scale = spec.isInfant ? 1.35 : 0.78;
-    const drawW = built.width * scale;
-    const drawH = built.height * scale;
-    const drawX = x + (panelW - drawW) / 2;
-    const drawY = spec.isInfant ? 260 : 185;
+    const built = buildCharacterSVG(characterId, { view, expression: "neutral" }, `${characterId}_t_${view}`);
     const inner = built.svg.replace(/^<svg[^>]*>/, "").replace(/<\/svg>$/, "");
+    const px = 80 + idx * 450;
+    const scale = spec.isInfant ? 0.92 : 0.72;
+    const tx = px + (420 - built.width * scale) / 2;
+    const ty = spec.isInfant ? 185 : 155;
     return `
-      <g>
-        <rect x="${x}" y="145" width="${panelW}" height="820" rx="14" fill="#172139" fill-opacity="0.55" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
-        <text x="${x + panelW / 2}" y="182" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="2">${labels[view]}</text>
-        <svg x="${drawX}" y="${drawY}" width="${drawW}" height="${drawH}" viewBox="0 0 ${built.width} ${built.height}">
-          ${inner}
-        </svg>
-      </g>
+      <rect x="${px}" y="135" width="420" height="750" rx="14" fill="#182032" stroke="#D8AE50" stroke-width="1.4" opacity="0.9"/>
+      <text x="${px + 210}" y="172" text-anchor="middle" fill="#F1E5CB" font-family="Georgia,serif" font-size="18" letter-spacing="2">${labels[idx]}</text>
+      <g transform="translate(${tx.toFixed(1)}, ${ty}) scale(${scale})">${inner}</g>
     `;
-  }).join("\n");
+  }).join("");
 
-  const swatches = Object.entries(spec.palette)
-    .slice(0, 8)
-    .map(([key, hex], i) => {
-      const sx = 95 + i * 215;
+  const paletteEntries = Object.entries(spec.palette).slice(0, 8);
+  const swatches = paletteEntries
+    .map(([k, hex], i) => {
+      const sx = 95 + i * 222;
       return `
-        <g>
-          <rect x="${sx}" y="988" width="42" height="42" rx="6" fill="${hex}" stroke="#F1E5CB" stroke-width="1.5"/>
-          <text x="${sx + 52}" y="1006" fill="#F1E5CB" font-family="monospace" font-size="13">${key}</text>
-          <text x="${sx + 52}" y="1024" fill="#D8AE50" font-family="monospace" font-size="13">${hex}</text>
-        </g>
+        <rect x="${sx}" y="925" width="42" height="42" rx="6" fill="${hex}" stroke="#F1E5CB" stroke-width="1.5"/>
+        <text x="${sx + 52}" y="943" fill="#F1E5CB" font-family="Segoe UI,sans-serif" font-size="13">${k}</text>
+        <text x="${sx + 52}" y="961" fill="#D8AE50" font-family="monospace" font-size="12">${hex}</text>
       `;
     })
     .join("");
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${sheetW} ${sheetH}" width="${sheetW}" height="${sheetH}">
-  <rect width="${sheetW}" height="${sheetH}" fill="#20212A"/>
-  <rect x="28" y="24" width="${sheetW - 56}" height="${sheetH - 48}" rx="18" fill="none" stroke="#D8AE50" stroke-width="2.5" stroke-opacity="0.6"/>
-  <text x="95" y="76" fill="#D8AE50" font-family="Georgia, serif" font-size="34" font-weight="bold" letter-spacing="3">${spec.assetCode} — ${spec.name.toUpperCase()}</text>
-  <text x="95" y="112" fill="#F1E5CB" font-family="sans-serif" font-size="18" opacity="0.88">Height: ${spec.heightMeters}m (${spec.headHeights} head-heights)  |  ${spec.role}</text>
-  ${panels}
-  ${swatches}
-</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+    <rect width="1920" height="1080" fill="#141620"/>
+    <rect x="24" y="24" width="1872" height="1032" rx="18" fill="none" stroke="#D8AE50" stroke-width="2" opacity="0.7"/>
+    <text x="95" y="76" fill="#D8AE50" font-family="Georgia,serif" font-size="34" font-weight="bold" letter-spacing="3">${spec.assetCode} — ${spec.name.toUpperCase()}</text>
+    <text x="95" y="108" fill="#C9C5D6" font-family="Segoe UI,sans-serif" font-size="18">Height: ${spec.heightMeters}m (${spec.headHeights} head-heights) | ${spec.role}</text>
+    ${panels}
+    ${swatches}
+  </svg>`;
 }
 
 export function buildExpressionSheetSVG(characterId: CharacterId): string {
   const spec = CHARACTER_SPECS[characterId];
-  const sheetW = 1920;
-  const sheetH = 1080;
-  const cols = 4;
-  const cellW = 435;
-  const cellH = 285;
-  const vbY = spec.isInfant ? 45 : 8;
-  const vbH = spec.isInfant ? 250 : 225;
-  const vbX = spec.isInfant ? 70 : 170;
-  const vbW = 260;
-
-  const cards = ALL_EXPRESSIONS.map((expr: ExpressionId, idx: number) => {
-    const col = idx % cols;
-    const row = Math.floor(idx / cols);
-    const x = 85 + col * (cellW + 15);
-    const y = 135 + row * (cellH + 18);
+  const cells = ALL_EXPRESSIONS.map((expr, idx) => {
+    const col = idx % 4;
+    const row = Math.floor(idx / 4);
+    const x = 70 + col * 455;
+    const y = 135 + row * 305;
     const built = buildCharacterSVG(
       characterId,
-      {
-        ...DEFAULT_POSE,
-        view: "three_quarter",
-        expression: expr,
-        tearsIntensity: expr === "grief" ? 0.85 : expr === "sadness" ? 0.35 : 0,
-        eyeGlow: characterId === "kael_baby" && (expr === "anger" || expr === "fear" || expr === "shock") ? 0.85 : 0,
-      },
-      `${characterId}_ex_${expr}`
+      { view: "three_quarter", expression: expr, tearsIntensity: expr === "grief" || expr === "sadness" ? 0.8 : 0 },
+      `${characterId}_e_${expr}`
     );
     const inner = built.svg.replace(/^<svg[^>]*>/, "").replace(/<\/svg>$/, "");
+    const clipId = `clip_expr_${idx}`;
+    const zoomScale = spec.isInfant ? 1.05 : 1.05;
+    const offsetY = spec.isInfant ? -24 : -10;
     return `
-      <g>
-        <rect x="${x}" y="${y}" width="${cellW}" height="${cellH}" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
-        <svg x="${x + 95}" y="${y + 12}" width="245" height="225" viewBox="${vbX} ${vbY} ${vbW} ${vbH}">
-          ${inner}
-        </svg>
-        <text x="${x + cellW / 2}" y="${y + cellH - 18}" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">${expr.replace("_", " ").toUpperCase()}</text>
+      <clipPath id="${clipId}"><rect x="${x + 12}" y="${y + 38}" width="416" height="238" rx="10"/></clipPath>
+      <rect x="${x}" y="${y}" width="440" height="288" rx="14" fill="#182032" stroke="#D8AE50" stroke-width="1.3"/>
+      <text x="${x + 220}" y="${y + 28}" text-anchor="middle" fill="#D8AE50" font-family="Georgia,serif" font-size="17" letter-spacing="2">${expr.replace("_", " ").toUpperCase()}</text>
+      <g clip-path="url(#${clipId})">
+        <g transform="translate(${x + 220 - (spec.isInfant ? 200 : 300) * zoomScale}, ${y + offsetY}) scale(${zoomScale})">${inner}</g>
       </g>
     `;
-  }).join("\n");
+  }).join("");
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${sheetW} ${sheetH}" width="${sheetW}" height="${sheetH}">
-  <rect width="${sheetW}" height="${sheetH}" fill="#20212A"/>
-  <rect x="24" y="22" width="${sheetW - 48}" height="${sheetH - 44}" rx="16" fill="none" stroke="#D8AE50" stroke-width="2.5" stroke-opacity="0.6"/>
-  <text x="85" y="72" fill="#D8AE50" font-family="Georgia, serif" font-size="32" font-weight="bold" letter-spacing="2.5">${spec.assetCode} — ${spec.name.toUpperCase()} — 11 EXPRESSION SHEET</text>
-  <text x="85" y="106" fill="#F1E5CB" font-family="sans-serif" font-size="17" opacity="0.85">Eye colour: ${spec.eyeColorName}  |  Skin: ${spec.skinToneName}</text>
-  ${cards}
-</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+    <rect width="1920" height="1080" fill="#141620"/>
+    <rect x="24" y="24" width="1872" height="1032" rx="18" fill="none" stroke="#D8AE50" stroke-width="2" opacity="0.7"/>
+    <text x="72" y="76" fill="#D8AE50" font-family="Georgia,serif" font-size="34" font-weight="bold" letter-spacing="3">${spec.assetCode} — ${spec.name.toUpperCase()} — 11 EXPRESSION CLOSE-UPS</text>
+    <text x="72" y="106" fill="#C9C5D6" font-family="Segoe UI,sans-serif" font-size="17">${spec.facialStructure} | ${spec.eyeShape}</text>
+    ${cells}
+  </svg>`;
 }
+
+export { DEFAULT_POSE };

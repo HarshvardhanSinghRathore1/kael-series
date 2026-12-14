@@ -1,14 +1,16 @@
 /**
- * Articulated 2.5D Three.js Character Rig for KAEL (Phase 0.5).
+ * Articulated 2.5D Three.js Character Rig for KAEL (Phase 0.6).
  * Upgrades:
  *  - Bounded LRU GPU texture cache (evicts & disposes unused CanvasTextures to cap VRAM)
- *  - Pose-dependent infant attachment transform (derived from torso/arm/hand kinematics)
- *  - Alpha-tested directional silhouette cast shadows + subtle twin-foot contact AO (no big dark oval blob)
- *  - Optional foreground cradling-hand overlay mesh for realistic baby support occlusion
+ *  - Exact 2D-FK-derived infant attachment & wrist/forearm/head/body sockets (zero chest approximation!)
+ *  - Authored 6-direction camera view selection without mirror-flipping asymmetric armor/scars
+ *  - Optional walk debug visualization (hip pivot, stance/swing contact rings, stride ruler, velocity vector)
  */
 import * as THREE from "three";
 import { CHARACTER_SPECS } from "./bible";
 import { buildCharacterSVG, buildForegroundCradleHandsSVG } from "./svgManhwaBuilder";
+import { computeArmFK } from "./svgBody";
+import { normalizeViewMeta } from "./svgFace";
 import { mergePose, type CharacterPoseState } from "./poseTypes";
 import { createKaelCharacterMaterial } from "../shaders/kaelCharacterShader";
 import { NOINK_LAYER } from "../shaders/inkPass";
@@ -66,7 +68,7 @@ export function getCharacterCacheStats() {
   return { count: TEXTURE_CACHE.size, max: MAX_CACHED_TEXTURES };
 }
 
-/** Subtle twin-foot grounding AO texture (soft warm-charcoal shadow directly beneath soles, never an oval blob). */
+/** Subtle twin-foot grounding AO texture (soft charcoal shadow directly beneath soles, never an oval blob). */
 let CONTACT_SHADOW_TEX: THREE.CanvasTexture | null = null;
 function getContactShadowTex(): THREE.CanvasTexture {
   if (CONTACT_SHADOW_TEX) return CONTACT_SHADOW_TEX;
@@ -78,9 +80,9 @@ function getContactShadowTex(): THREE.CanvasTexture {
   ctx.fillRect(0, 0, 128, 64);
   for (const fx of [46, 82]) {
     const g = ctx.createRadialGradient(fx, 32, 3, fx, 32, 26);
-    g.addColorStop(0, "rgba(38, 36, 46, 0.42)");
-    g.addColorStop(0.55, "rgba(38, 36, 46, 0.16)");
-    g.addColorStop(1, "rgba(38, 36, 46, 0.0)");
+    g.addColorStop(0, "rgba(32, 30, 40, 0.44)");
+    g.addColorStop(0.55, "rgba(32, 30, 40, 0.16)");
+    g.addColorStop(1, "rgba(32, 30, 40, 0.0)");
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, 128, 64);
   }
@@ -100,32 +102,37 @@ const BLANK_TEX = (() => {
 
 function poseKey(id: CharacterId, p: CharacterPoseState, suffix = ""): string {
   const q = (v: number, step = 1) => Math.round(v / step) * step;
+  const f = p.facial;
   return [
     id,
     suffix,
     p.view,
     p.expression,
-    q(p.blink, 0.25),
-    q(p.mouthOpen, 0.2),
-    q(p.lookX, 0.25),
+    q(p.lookPitchDeg, 3),
+    q(p.blink, 0.2),
+    q(p.mouthOpen, 0.15),
+    q(p.lookX, 0.2),
+    q(p.lookY, 0.2),
+    f ? `${q(f.browRaiseL ?? 0, 0.12)},${q(f.browTiltL ?? 0, 0.12)},${q(f.upperLidPos ?? 0, 0.12)},${q(f.mouthCurve ?? 0, 0.12)},${q(f.jawDrop ?? 0, 0.12)},${q(f.pupilScale ?? 1, 0.1)}` : "-",
+    q(p.bobY, 1),
+    q(p.hipSwayX, 1),
+    q(p.shoulderTwist, 0.2),
     q(p.torsoTiltDeg, 1),
     q(p.headTiltDeg, 1),
     q(p.armLDeg, 2),
     q(p.forearmLDeg, 2),
     q(p.armRDeg, 2),
     q(p.forearmRDeg, 2),
-    q(p.legLDeg, 2),
-    q(p.kneeLDeg, 2),
-    q(p.legRDeg, 2),
-    q(p.kneeRDeg, 2),
+    p.walkPhase === null ? "-" : `${p.walkHeading}:${q(p.walkPhase, 0.04)}`,
+    p.walkPhase === null ? `${q(p.legLDeg, 2)},${q(p.kneeLDeg, 2)},${q(p.legRDeg, 2)},${q(p.kneeRDeg, 2)}` : "w",
     q(p.capeSwayDeg, 2),
     q(p.hairSwayDeg, 2),
     q(p.kneelFactor, 0.1),
     q(p.sitFactor, 0.1),
-    p.cradleMode ? 1 : 0,
-    q(p.tearsIntensity, 0.25),
-    q(p.eyeGlow, 0.2),
-    q(p.shadowAura, 0.2),
+    p.cradleMode ? `c:${q(p.cradleExtend, 0.1)}` : `r:${q(p.reachExtend, 0.1)}`,
+    q(p.tearsIntensity, 0.15),
+    q(p.eyeGlow, 0.15),
+    q(p.shadowAura, 0.15),
   ].join("|");
 }
 
@@ -185,17 +192,16 @@ export function selectViewForCamera(
   charYawRad: number,
   cameraPos: THREE.Vector3
 ): { view: ViewAngle; mirror: boolean } {
-  const dx = cameraPos.x - charWorldPos.x;
-  const dz = cameraPos.z - charWorldPos.z;
-  const camAngle = Math.atan2(dx, dz);
-  let rel = camAngle - charYawRad;
+  const toCamAngle = Math.atan2(cameraPos.x - charWorldPos.x, cameraPos.z - charWorldPos.z);
+  let rel = toCamAngle - charYawRad;
   while (rel > Math.PI) rel -= Math.PI * 2;
   while (rel < -Math.PI) rel += Math.PI * 2;
-  const absRel = Math.abs(rel);
-  const mirror = rel < 0;
-  if (absRel < 0.36) return { view: "front", mirror: false };
-  if (absRel < 1.15) return { view: "three_quarter", mirror };
-  if (absRel < 2.25) return { view: "side", mirror };
+  const absDeg = Math.abs((rel * 180) / Math.PI);
+
+  // Use true authored left/right views (zero horizontal mirror-flipping so asymmetric scarves & scars hold true!)
+  if (absDeg <= 24) return { view: "front", mirror: false };
+  if (absDeg <= 68) return { view: rel >= 0 ? "three_quarter_right" : "three_quarter_left", mirror: false };
+  if (absDeg <= 122) return { view: rel >= 0 ? "side_right" : "side_left", mirror: false };
   return { view: "rear", mirror: false };
 }
 
@@ -203,6 +209,11 @@ export interface CradleTransformResult {
   position: THREE.Vector3;
   infantTiltDeg: number;
   chestSupportY: number;
+  wristLSocket: THREE.Vector3;
+  wristRSocket: THREE.Vector3;
+  forearmSocket: THREE.Vector3;
+  headSupportSocket: THREE.Vector3;
+  bodySupportSocket: THREE.Vector3;
 }
 
 export class KaelCharacterRig3D {
@@ -211,6 +222,7 @@ export class KaelCharacterRig3D {
   readonly cardMesh: THREE.Mesh;
   readonly overlayHandMesh: THREE.Mesh | null = null;
   readonly shadowMesh: THREE.Mesh;
+  readonly debugGroup: THREE.Group;
   readonly mat: THREE.MeshLambertMaterial;
   readonly overlayMat: THREE.MeshLambertMaterial | null = null;
   readonly depthMat: THREE.MeshDepthMaterial;
@@ -232,7 +244,6 @@ export class KaelCharacterRig3D {
     const hMeters = this.spec.heightMeters / (this.spec.isInfant ? 0.72 : 0.87);
     const wMeters = hMeters * aspect;
 
-    // Anchor soles at y = 0 for adults; center newborn around swaddle waist for cradle tilt
     const anchorOffset = this.spec.isInfant ? (260 / 500 - 0.5) * hMeters : (965 / 1000 - 0.5) * hMeters;
     const geo = new THREE.PlaneGeometry(wMeters, hMeters);
     geo.translate(0, anchorOffset, 0);
@@ -257,7 +268,6 @@ export class KaelCharacterRig3D {
     this.cardMesh.userData.noInk = true;
     this.root.add(this.cardMesh);
 
-    // Foreground hand/forearm overlay mesh for adult caregivers cradling an infant
     if (!this.spec.isInfant) {
       const ovGeo = geo.clone();
       this.overlayMat = createKaelCharacterMaterial({
@@ -274,7 +284,6 @@ export class KaelCharacterRig3D {
       this.root.add(this.overlayHandMesh);
     }
 
-    // Subtle twin-foot grounding AO (never an artificial oval blob)
     const sGeo = new THREE.PlaneGeometry(0.42, 0.22);
     sGeo.rotateX(-Math.PI / 2);
     const sMat = new THREE.MeshBasicMaterial({
@@ -299,8 +308,30 @@ export class KaelCharacterRig3D {
     this.shadowMesh.visible = !this.spec.isInfant;
     this.root.add(this.shadowMesh);
 
+    // Optional walk debug visualization gizmos (hidden by default unless enabled)
+    this.debugGroup = new THREE.Group();
+    this.debugGroup.visible = false;
+    this.debugGroup.layers.set(NOINK_LAYER);
+    const markerGeo = new THREE.SphereGeometry(0.032, 10, 8);
+    const hipM = new THREE.Mesh(markerGeo, new THREE.MeshBasicMaterial({ color: "#FFE066" }));
+    hipM.name = "dbg_hip";
+    const fLM = new THREE.Mesh(markerGeo, new THREE.MeshBasicMaterial({ color: "#4EE88C" }));
+    fLM.name = "dbg_foot_l";
+    const fRM = new THREE.Mesh(markerGeo, new THREE.MeshBasicMaterial({ color: "#FF6B7A" }));
+    fRM.name = "dbg_foot_r";
+    const rulerGeo = new THREE.RingGeometry(0.36, 0.39, 24);
+    rulerGeo.rotateX(-Math.PI / 2);
+    const rulerM = new THREE.Mesh(rulerGeo, new THREE.MeshBasicMaterial({ color: "#D8AE50", side: THREE.DoubleSide }));
+    rulerM.position.y = 0.02;
+    this.debugGroup.add(hipM, fLM, fRM, rulerM);
+    this.root.add(this.debugGroup);
+
     this.root.name = `CharRig_${characterId}`;
     this.applyPose(this.currentPose);
+  }
+
+  setWalkDebug(enabled: boolean) {
+    this.debugGroup.visible = enabled && !this.spec.isInfant;
   }
 
   setFacingYaw(yawRad: number) {
@@ -317,24 +348,35 @@ export class KaelCharacterRig3D {
 
     const u = this.mat.userData.kaelUniforms;
     if (u) {
-      // Keep shader glow subtle so facial features, dark hair & crimson swaddle remain crisp during aura ramp
-      u.uGlowStrength.value = p.eyeGlow * 0.06 + p.shadowAura * 0.06;
+      // Subtle edge/aura highlight only — never washes out facial details or dark irises
+      u.uGlowStrength.value = p.eyeGlow * 0.045 + p.shadowAura * 0.045;
       if (this.id === "kael_baby") {
-        u.uGlowColor.value.set(p.shadowAura > 0.3 ? "#6B45B8" : "#D8AE50");
+        u.uGlowColor.value.set(p.shadowAura > 0.3 ? "#5A38A8" : "#D8AE50");
       }
     }
     this.cardMesh.rotation.z = this.spec.isInfant ? (-p.torsoTiltDeg * Math.PI) / 180 : 0;
 
-    // Hide ground contact AO when sitting/kneeling/infant
+    // Ground contact AO stays synchronized with planted feet; hides when crouching/seated
     this.shadowMesh.visible = !this.spec.isInfant && p.kneelFactor < 0.3 && p.sitFactor < 0.3;
+
+    if (this.debugGroup.visible) {
+      const pxToM = this.spec.heightMeters / 870;
+      const hip = this.debugGroup.getObjectByName("dbg_hip");
+      const fl = this.debugGroup.getObjectByName("dbg_foot_l");
+      const fr = this.debugGroup.getObjectByName("dbg_foot_r");
+      if (hip) hip.position.set(p.hipSwayX * pxToM, this.spec.heightMeters * 0.56 - p.bobY * pxToM, 0.06);
+      const stepOffset = p.walkPhase !== null ? Math.sin(p.walkPhase * Math.PI * 2) * 0.28 : 0;
+      if (fl) fl.position.set(-0.14, 0.03 + Math.max(0, -stepOffset) * 0.14, stepOffset);
+      if (fr) fr.position.set(0.14, 0.03 + Math.max(0, stepOffset) * 0.14, -stepOffset);
+    }
 
     const key = poseKey(this.id, p);
     if (key !== this.lastKey) {
       if (this.lastKey) releaseCacheKey(this.lastKey);
       this.lastKey = key;
       const built = buildCharacterSVG(this.id, p, `${this.id}_rt`);
-      const texW = this.spec.isInfant ? 512 : 768;
-      const texH = this.spec.isInfant ? 640 : 1280;
+      const texW = this.spec.isInfant ? 512 : 896;
+      const texH = this.spec.isInfant ? 640 : 1493;
       const tex = rasterizeSvgToCanvasTexture(key, built.svg, texW, texH, (readyTex) => {
         this.mat.map = readyTex;
         this.depthMat.map = readyTex;
@@ -346,16 +388,16 @@ export class KaelCharacterRig3D {
       this.mat.needsUpdate = true;
     }
 
-    // Foreground cradling hands overlay
+    const { base: baseView } = normalizeViewMeta(p.view);
     if (this.overlayHandMesh && this.overlayMat) {
-      if (p.cradleMode && p.view !== "rear") {
+      if ((p.cradleMode || p.reachExtend > 0.45) && baseView !== "rear") {
         this.overlayHandMesh.visible = true;
         const ovKey = poseKey(this.id, p, "ovhands");
         if (ovKey !== this.lastOverlayKey) {
           if (this.lastOverlayKey) releaseCacheKey(this.lastOverlayKey);
           this.lastOverlayKey = ovKey;
           const ovSvg = buildForegroundCradleHandsSVG(this.id, p, `${this.id}_ov`);
-          const ovTex = rasterizeSvgToCanvasTexture(ovKey, ovSvg, 768, 1280, (readyTex) => {
+          const ovTex = rasterizeSvgToCanvasTexture(ovKey, ovSvg, 896, 1493, (readyTex) => {
             this.overlayMat!.map = readyTex;
             this.overlayMat!.needsUpdate = true;
           });
@@ -399,16 +441,15 @@ export class KaelCharacterRig3D {
       if (this.overlayHandMesh && this.overlayMat) {
         this.overlayHandMesh.rotation.y = this.cardMesh.rotation.y;
         this.overlayHandMesh.scale.x = 1;
-        this.overlayHandMesh.position.z = 0.055; // sits cleanly in front of cradled infant plane (+0.035)
         const ou = this.overlayMat.userData.kaelUniforms;
         if (ou) ou.uFlipFacing.value = 1;
       }
     }
 
     if (this.overlayHandMesh && this.overlayHandMesh.visible) {
-      // Position hand overlay just forward of the cradled infant along view axis
       const dirToCam = new THREE.Vector3(dx, 0, dz).normalize();
-      this.overlayHandMesh.position.set(dirToCam.x * 0.065, 0, dirToCam.z * 0.065);
+      const fwdDist = 0.068 + this.currentPose.cradleExtend * 0.16;
+      this.overlayHandMesh.position.set(dirToCam.x * fwdDist, 0, dirToCam.z * fwdDist);
     }
 
     if (sunDirWorld && this.shadowMesh.visible) {
@@ -418,8 +459,8 @@ export class KaelCharacterRig3D {
   }
 
   /**
-   * Pose-dependent infant attachment derived from the caregiver's actual animated torso,
-   * bob, arm/forearm cradle geometry, and camera-facing direction.
+   * True FK-socket infant attachment derived directly from computeArmFK() wrist/elbow/shoulder coordinates.
+   * Converts exact SVG design space coordinates into world space sockets (wristL, wristR, forearm, head, body).
    */
   getCradleAttachment(cameraPos: THREE.Vector3): CradleTransformResult {
     const worldPos = new THREE.Vector3();
@@ -431,25 +472,44 @@ export class KaelCharacterRig3D {
     toCam.normalize();
     const camRight = new THREE.Vector3().crossVectors(new THREE.Vector3(0, 1, 0), toCam).normalize();
 
-    const pxToM = this.spec.heightMeters / 870;
+    const hMeters = this.spec.heightMeters / 0.87;
+    const pxToM = hMeters / 1000;
     const bobM = p.bobY * pxToM;
     const kneelDrop = p.kneelFactor * 0.34 + p.sitFactor * 0.28;
     const torsoTiltRad = (p.torsoTiltDeg * Math.PI) / 180;
 
-    // Cradle pocket sits cleanly above the supporting right forearm (~0.698 * heightMeters)
-    const chestY = this.spec.heightMeters * 0.698 - kneelDrop - bobM;
-    const lateralShift = (p.armLDeg + p.armRDeg) * 0.0015 + Math.sin(torsoTiltRad) * 0.08;
-    const forwardChestOffset = 0.032; // snug against chest, behind foreground hands at +0.065
+    const fk = computeArmFK(this.spec, p);
+    const toWorld = (px: [number, number], fwdOffset: number) => {
+      const lx = (px[0] - 300) * pxToM + Math.sin(torsoTiltRad) * 0.06;
+      const ly = (965 - px[1]) * pxToM - kneelDrop - bobM;
+      return worldPos.clone().addScaledVector(toCam, fwdOffset).addScaledVector(camRight, lx).setY(worldPos.y + ly);
+    };
 
-    const pos = worldPos
-      .clone()
-      .addScaledVector(toCam, forwardChestOffset)
-      .addScaledVector(camRight, 0.028 + lateralShift);
-    pos.y += chestY;
+    const fwd = 0.032 + Math.max(p.cradleExtend, p.reachExtend) * 0.14;
+    const wristLSocket = toWorld(fk.wristL, fwd);
+    const wristRSocket = toWorld(fk.wristR, fwd + 0.015);
+    const forearmPx: [number, number] = [
+      (fk.wristR[0] + fk.elbowL[0]) * 0.5 + 16,
+      0.52 * fk.wristR[1] + 0.48 * fk.elbowL[1] - 12,
+    ];
+    const forearmSocket = toWorld(forearmPx, fwd);
+    const headSupportSocket = toWorld(fk.elbowL, fwd - 0.01);
+    const bodySupportSocket = toWorld(fk.wristR, fwd);
 
-    // Infant tilts at a gentle 56 deg nursing cradle angle (single rotation on cardMesh.rotation.z)
-    const infantTiltDeg = -56 + p.torsoTiltDeg * 0.55 + Math.sin(p.bobY * 0.3) * 2.2;
-    return { position: pos, infantTiltDeg, chestSupportY: chestY };
+    const pos = forearmSocket.clone();
+    const chestSupportY = pos.y - worldPos.y;
+    const infantTiltDeg = -56 + p.torsoTiltDeg * 0.55 + p.cradleExtend * 8.0 + Math.sin(p.bobY * 0.3) * 2.0;
+
+    return {
+      position: pos,
+      infantTiltDeg,
+      chestSupportY,
+      wristLSocket,
+      wristRSocket,
+      forearmSocket,
+      headSupportSocket,
+      bodySupportSocket,
+    };
   }
 
   dispose() {
@@ -461,5 +521,13 @@ export class KaelCharacterRig3D {
     this.depthMat.dispose();
     if (this.overlayHandMesh) this.overlayHandMesh.geometry.dispose();
     if (this.overlayMat) this.overlayMat.dispose();
+    this.debugGroup.traverse((o) => {
+      if ((o as THREE.Mesh).isMesh) {
+        (o as THREE.Mesh).geometry.dispose();
+        const m = (o as THREE.Mesh).material;
+        if (Array.isArray(m)) m.forEach((mm) => mm.dispose());
+        else if (m) m.dispose();
+      }
+    });
   }
 }

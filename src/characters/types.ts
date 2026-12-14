@@ -14,11 +14,20 @@ export type CharacterId =
   | "enemy_soldier"
   | "kingdom_citizen";
 
-export type ViewAngle = "front" | "three_quarter" | "side" | "rear";
+export type ViewAngle =
+  | "front"
+  | "three_quarter"
+  | "three_quarter_left"
+  | "three_quarter_right"
+  | "side"
+  | "side_left"
+  | "side_right"
+  | "rear";
 
 export type ExpressionId =
   | "neutral"
   | "happiness"
+  | "gentle_smile"
   | "sadness"
   | "fear"
   | "shock"
@@ -27,7 +36,11 @@ export type ExpressionId =
   | "grief"
   | "exhaustion"
   | "suspicion"
-  | "sinister_smile";
+  | "sinister_smile"
+  | "desperation"
+  | "weakness"
+  | "breakdown"
+  | "relief";
 
 export const ALL_EXPRESSIONS: ExpressionId[] = [
   "neutral",
@@ -43,7 +56,24 @@ export const ALL_EXPRESSIONS: ExpressionId[] = [
   "sinister_smile",
 ];
 
+export const ALL_EXTENDED_EXPRESSIONS: ExpressionId[] = [
+  ...ALL_EXPRESSIONS,
+  "gentle_smile",
+  "desperation",
+  "weakness",
+  "breakdown",
+  "relief",
+];
+
 export const ALL_VIEWS: ViewAngle[] = ["front", "three_quarter", "side", "rear"];
+export const ALL_RIG_VIEWS: ViewAngle[] = [
+  "front",
+  "three_quarter_left",
+  "three_quarter_right",
+  "side_left",
+  "side_right",
+  "rear",
+];
 
 export type CharacterLayerId =
   | "cape"

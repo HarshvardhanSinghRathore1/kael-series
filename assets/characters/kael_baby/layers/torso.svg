@@ -1,74 +1,73 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
   
   <defs>
-    <linearGradient id="kael_baby_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+    <linearGradient id="kael_baby_skin" x1="0.16" y1="0" x2="0.84" y2="1">
       <stop offset="0%" stop-color="#FAE3D3"/>
-      <stop offset="62%" stop-color="#FAE3D3"/>
+      <stop offset="58%" stop-color="#FAE3D3"/>
       <stop offset="100%" stop-color="#DFB8A6"/>
     </linearGradient>
     <linearGradient id="kael_baby_skinDeep" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#DFB8A6"/>
-      <stop offset="100%" stop-color="#9B6E5E"/>
+      <stop offset="100%" stop-color="#9A6C5C"/>
     </linearGradient>
-    <linearGradient id="kael_baby_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="kael_baby_hair" x1="0.14" y1="0" x2="0.86" y2="1">
       <stop offset="0%" stop-color="#4D3B73"/>
-      <stop offset="26%" stop-color="#241B36"/>
-      <stop offset="80%" stop-color="#140E21"/>
+      <stop offset="22%" stop-color="#241B36"/>
+      <stop offset="76%" stop-color="#140E21"/>
       <stop offset="100%" stop-color="#140E21"/>
     </linearGradient>
-    <linearGradient id="kael_baby_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="kael_baby_cloth1" x1="0.08" y1="0" x2="0.92" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="60%" stop-color="#F1E5CB"/>
+      <stop offset="56%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
     <linearGradient id="kael_baby_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#922D39"/>
-      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="66%" stop-color="#922D39"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
-    <linearGradient id="kael_baby_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="kael_baby_metal" x1="0.12" y1="0" x2="0.88" y2="1">
       <stop offset="0%" stop-color="#FFF2CC"/>
-      <stop offset="38%" stop-color="#D8AE50"/>
-      <stop offset="78%" stop-color="#D8AE50"/>
+      <stop offset="34%" stop-color="#D8AE50"/>
+      <stop offset="74%" stop-color="#D8AE50"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
-    <linearGradient id="kael_baby_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+    <radialGradient id="kael_baby_iris" cx="50%" cy="42%" r="58%">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="26%" stop-color="#D8AE50"/>
-      <stop offset="78%" stop-color="#FFF4C2"/>
-      <stop offset="100%" stop-color="#D8AE50"/>
-    </linearGradient>
+      <stop offset="34%" stop-color="#D8AE50"/>
+      <stop offset="74%" stop-color="#FFF4C2"/>
+      <stop offset="100%" stop-color="#1E1626"/>
+    </radialGradient>
     <linearGradient id="kael_baby_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#CFD3E2"/>
-      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="0%" stop-color="#C8CDE0"/>
+      <stop offset="28%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
-    <radialGradient id="kael_baby_glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="kael_baby_eye_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8C8" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#E6B64E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5C3BB8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="kael_baby_stress" cx="50%" cy="10%" r="82%">
-      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
-      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    <radialGradient id="kael_baby_stress" cx="50%" cy="8%" r="80%">
+      <stop offset="0%" stop-color="#1E1F2A" stop-opacity="0.44"/>
+      <stop offset="56%" stop-color="#1E1F2A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1E1F2A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_torso">
     
     
     <g id="layer_swaddle_torso">
-      <!-- Plush quilted collar nestling softly under infant chin -->
-      <ellipse cx="200" cy="226" rx="52.8" ry="18" fill="url(#kael_baby_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
-      <path d="M 149.6 226
-               C 131.60000000000002 278, 136.4 378, 170 414
-               Q 200 428 230 414
-               C 263.6 378, 268.4 278, 250.4 226
-               Q 200 242 149.6 226 Z"
-            fill="url(#kael_baby_cloth1)" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
-      <!-- Cel-shaded left fold shadow -->
-      <path d="M 149.6 230 C 136.4 294, 142.4 374, 176 412 L 196 420 C 156 362, 150 292, 158 236 Z"
-            fill="#C9B79A" opacity="0.48"/>
+      <ellipse cx="200" cy="226" rx="58.08" ry="19" fill="url(#kael_baby_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+      <path d="M 144.56 226
+               C 124.10000000000001 278, 130.04 378, 166 416
+               Q 200 430 234 416
+               C 269.96000000000004 378, 275.9 278, 255.44 226
+               Q 200 244 144.56 226 Z"
+            fill="url(#kael_baby_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+      <!-- Soft organic drapery crease & cel shadow -->
+      <path d="M 144.56 230 C 130.04 294, 136.64 374, 174 414 L 196 422 C 156 362, 148 292, 156 236 Z"
+            fill="#C9B79A" opacity="0.44"/>
     </g>
   
   </g>

@@ -1,74 +1,76 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="royal_maid_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+    <linearGradient id="royal_maid_skin" x1="0.16" y1="0" x2="0.84" y2="1">
       <stop offset="0%" stop-color="#EED0B7"/>
-      <stop offset="62%" stop-color="#EED0B7"/>
+      <stop offset="58%" stop-color="#EED0B7"/>
       <stop offset="100%" stop-color="#C79C84"/>
     </linearGradient>
     <linearGradient id="royal_maid_skinDeep" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#C79C84"/>
-      <stop offset="100%" stop-color="#9B6E5E"/>
+      <stop offset="100%" stop-color="#9A6C5C"/>
     </linearGradient>
-    <linearGradient id="royal_maid_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="royal_maid_hair" x1="0.14" y1="0" x2="0.86" y2="1">
       <stop offset="0%" stop-color="#8D5E4C"/>
-      <stop offset="26%" stop-color="#5E3A2F"/>
-      <stop offset="80%" stop-color="#351E1B"/>
+      <stop offset="22%" stop-color="#5E3A2F"/>
+      <stop offset="76%" stop-color="#351E1B"/>
       <stop offset="100%" stop-color="#351E1B"/>
     </linearGradient>
-    <linearGradient id="royal_maid_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="royal_maid_cloth1" x1="0.08" y1="0" x2="0.92" y2="1">
       <stop offset="0%" stop-color="#481B29"/>
-      <stop offset="60%" stop-color="#481B29"/>
+      <stop offset="56%" stop-color="#481B29"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
     <linearGradient id="royal_maid_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="66%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
-    <linearGradient id="royal_maid_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="royal_maid_metal" x1="0.12" y1="0" x2="0.88" y2="1">
       <stop offset="0%" stop-color="#E0C98F"/>
-      <stop offset="38%" stop-color="#A38A58"/>
-      <stop offset="78%" stop-color="#A38A58"/>
+      <stop offset="34%" stop-color="#A38A58"/>
+      <stop offset="74%" stop-color="#A38A58"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
-    <linearGradient id="royal_maid_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+    <radialGradient id="royal_maid_iris" cx="50%" cy="42%" r="58%">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="26%" stop-color="#87583A"/>
-      <stop offset="78%" stop-color="#D4A373"/>
-      <stop offset="100%" stop-color="#87583A"/>
-    </linearGradient>
+      <stop offset="34%" stop-color="#87583A"/>
+      <stop offset="74%" stop-color="#D4A373"/>
+      <stop offset="100%" stop-color="#1E1626"/>
+    </radialGradient>
     <linearGradient id="royal_maid_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#CFD3E2"/>
-      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="0%" stop-color="#C8CDE0"/>
+      <stop offset="28%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
-    <radialGradient id="royal_maid_glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
-      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="royal_maid_eye_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8C8" stop-opacity="0.96"/>
+      <stop offset="48%" stop-color="#E6B64E" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#5C3BB8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="royal_maid_stress" cx="50%" cy="10%" r="82%">
-      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
-      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    <radialGradient id="royal_maid_stress" cx="50%" cy="8%" r="80%">
+      <stop offset="0%" stop-color="#1E1F2A" stop-opacity="0.44"/>
+      <stop offset="56%" stop-color="#1E1F2A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1E1F2A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_eyelids">
     
-    <path d="M 300.344 100.8332 Q 290.944 97.3332 281.54400000000004 101.8332" fill="none" stroke="#C79C84" stroke-width="1.15" opacity="0.78" stroke-linecap="round"/>
-    <path d="M 302.344 113 C 298.012 102.03320000000001, 282.052 103.6332, 275.54400000000004 108.5
-             C 282.39400000000006 106.6332, 297.784 105.6332, 302.344 113 Z"
+    <path d="M 300.19120000000004 102.50046559999998 Q 290.5912 98.90046559999999 280.7912 103.70046559999999" fill="none" stroke="#C79C84" stroke-width="1.2" opacity="0.82" stroke-linecap="round"/>
+    <path d="M 302.3912 115 C 298.3792 103.90046559999999, 281.1512 105.50046559999998, 274.5912 110.4
+             C 281.3872 108.90046559999999, 297.90720000000005 107.90046559999999, 302.3912 115 Z"
           fill="#1E1626"/>
-    <path d="M 281.04400000000004 110 l -3.5 -3.5" stroke="#1E1626" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M 299.152 117.08256 Q 290.944 118.58256 281.824 116.58256" fill="none" stroke="#1E1626" stroke-width="1.15" opacity="0.58" stroke-linecap="round"/>
+    <path d="M 280.2912 112 l -4.8 -3.8 M 282.2912 110.4 l -4.2 -4.2" stroke="#1E1626" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M 299.32320000000004 119.202567808 Q 290.5912 120.902567808 280.9152 118.502567808" fill="none" stroke="#1E1626" stroke-width="1.15" opacity="0.62" stroke-linecap="round"/>
+    <path d="M 299.7952 122.902567808 Q 290.5912 124.702567808 281.3872 122.702567808" fill="none" stroke="#C79C84" stroke-width="1.05" opacity="0.48" stroke-linecap="round"/>
   
-    <path d="M 313.97200000000004 100.8332 Q 321.776 97.3332 329.58 101.8332" fill="none" stroke="#C79C84" stroke-width="1.15" opacity="0.78" stroke-linecap="round"/>
-    <path d="M 311.97200000000004 113 C 315.69752000000005 102.03320000000001, 329.42312 103.6332, 335.58 108.5
-             C 329.12899999999996 106.6332, 315.89360000000005 105.6332, 311.97200000000004 113 Z"
+    <path d="M 315.0168 102.50046559999998 Q 322.9648 98.90046559999999 331.11280000000005 103.70046559999999" fill="none" stroke="#C79C84" stroke-width="1.2" opacity="0.82" stroke-linecap="round"/>
+    <path d="M 312.8168 115 C 316.26712 103.90046559999999, 331.08320000000003 105.50046559999998, 337.31280000000004 110.4
+             C 330.8802400000001 108.90046559999999, 316.67304 107.90046559999999, 312.8168 115 Z"
           fill="#1E1626"/>
-    <path d="M 330.08 110 l 3.5 -3.5" stroke="#1E1626" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M 314.71712 117.08256 Q 321.776 118.58256 329.6192 116.58256" fill="none" stroke="#1E1626" stroke-width="1.15" opacity="0.58" stroke-linecap="round"/>
+    <path d="M 331.61280000000005 112 l 4.8 -3.8 M 329.61280000000005 110.4 l 4.2 -4.2" stroke="#1E1626" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="M 315.45528 119.202567808 Q 322.9648 120.902567808 331.28616000000005 118.502567808" fill="none" stroke="#1E1626" stroke-width="1.15" opacity="0.62" stroke-linecap="round"/>
+    <path d="M 315.04936 122.902567808 Q 322.9648 124.702567808 330.8802400000001 122.702567808" fill="none" stroke="#C79C84" stroke-width="1.05" opacity="0.48" stroke-linecap="round"/>
   
   </g>
 </svg>
