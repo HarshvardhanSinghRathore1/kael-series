@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  
+  <defs>
+    <linearGradient id="kael_baby_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FAE3D3"/>
+      <stop offset="70%" stop-color="#FAE3D3"/>
+      <stop offset="100%" stop-color="#DFB8A6"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#4D3B73"/>
+      <stop offset="30%" stop-color="#241B36"/>
+      <stop offset="86%" stop-color="#140E21"/>
+      <stop offset="100%" stop-color="#140E21"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF2CC"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#D8AE50"/>
+      <stop offset="78%" stop-color="#FFF4C2"/>
+      <stop offset="100%" stop-color="#D8AE50"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="kael_baby_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="kael_baby_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="isolated_eyelids">
+    
+    <path d="M 192.94 155.985 Q 180.44 152.485 167.94 156.985" fill="none" stroke="#DFB8A6" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 158.485, 169.565 160.485, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 182.78 Q 180.44 184.48 168.84 182.28" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 155.985 Q 232.12 152.485 242.59 156.985" fill="none" stroke="#DFB8A6" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 158.485, 241.4725 160.485, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 182.78 Q 232.12 184.48 242.096 182.28" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+  </g>
+</svg>

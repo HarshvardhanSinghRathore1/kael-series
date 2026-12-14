@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
+  
+  <defs>
+    <linearGradient id="royal_commander_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#EED0B7"/>
+      <stop offset="70%" stop-color="#EED0B7"/>
+      <stop offset="100%" stop-color="#B89389"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#495275"/>
+      <stop offset="30%" stop-color="#1B1E2E"/>
+      <stop offset="86%" stop-color="#0F101A"/>
+      <stop offset="100%" stop-color="#0F101A"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#172139"/>
+      <stop offset="68%" stop-color="#172139"/>
+      <stop offset="100%" stop-color="#0E1424"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#481B29"/>
+      <stop offset="100%" stop-color="#0E1424"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8E9BB8"/>
+      <stop offset="45%" stop-color="#3D4559"/>
+      <stop offset="100%" stop-color="#0E1424"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6C5B9E"/>
+      <stop offset="78%" stop-color="#C2B5EB"/>
+      <stop offset="100%" stop-color="#6C5B9E"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="royal_commander_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="royal_commander_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="isolated_pupils">
+    
+    <g clip-path="url(#royal_commanderL_ec_l)">
+      
+      <ellipse cx="288.84" cy="124.21592" rx="7.000000000000001" ry="7.92" fill="url(#royal_commanderL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="125.21592" rx="3.0800000000000005" ry="3.6344000000000003" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 115.694 L 280.34 115.694 L 280.34 122.039 Q 288.84 120.347 297.34 122.039 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 126.75032 Q 288.84 130.39352 292.69 126.75032" fill="none" stroke="#C2B5EB" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="122.47352" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="126.75032" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#royal_commanderR_ec_r)">
+      
+      <ellipse cx="325.32" cy="124.21592" rx="6.0200000000000005" ry="7.92" fill="url(#royal_commanderR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="125.21592" rx="2.6488" ry="3.125584" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 115.694 L 340.07 115.694 L 340.07 122.039 Q 325.32 120.347 310.57 122.039 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 126.75032 Q 325.32 130.39352 328.631 126.75032" fill="none" stroke="#C2B5EB" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="122.47352" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="126.75032" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+  </g>
+</svg>

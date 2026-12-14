@@ -1,0 +1,455 @@
+{
+  "project": "KAEL - Dark Fantasy Animated Series",
+  "phase": "Phase 0 - Reusable 2.5D Asset Library",
+  "version": "1.0.0",
+  "target_specs": {
+    "preview_resolution": "720x1280",
+    "final_resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "fps": 30
+  },
+  "characters": [
+    {
+      "id": "enemy_soldier",
+      "turnaround_svg": "assets/characters/enemy_soldier/turnaround_sheet.svg",
+      "expression_svg": "assets/characters/enemy_soldier/expression_sheet.svg",
+      "turnaround_preview": "previews/characters/enemy_soldier_turnaround.png",
+      "expression_preview": "previews/characters/enemy_soldier_expressions.png",
+      "views": [
+        "assets/characters/enemy_soldier/views/front.png",
+        "assets/characters/enemy_soldier/views/three_quarter.png",
+        "assets/characters/enemy_soldier/views/side.png",
+        "assets/characters/enemy_soldier/views/rear.png"
+      ],
+      "status": "completed_verified"
+    },
+    {
+      "id": "kael_baby",
+      "turnaround_svg": "assets/characters/kael_baby/turnaround_sheet.svg",
+      "expression_svg": "assets/characters/kael_baby/expression_sheet.svg",
+      "turnaround_preview": "previews/characters/kael_baby_turnaround.png",
+      "expression_preview": "previews/characters/kael_baby_expressions.png",
+      "views": [
+        "assets/characters/kael_baby/views/front.png",
+        "assets/characters/kael_baby/views/three_quarter.png",
+        "assets/characters/kael_baby/views/side.png",
+        "assets/characters/kael_baby/views/rear.png"
+      ],
+      "status": "completed_verified"
+    },
+    {
+      "id": "king",
+      "turnaround_svg": "assets/characters/king/turnaround_sheet.svg",
+      "expression_svg": "assets/characters/king/expression_sheet.svg",
+      "turnaround_preview": "previews/characters/king_turnaround.png",
+      "expression_preview": "previews/characters/king_expressions.png",
+      "views": [
+        "assets/characters/king/views/front.png",
+        "assets/characters/king/views/three_quarter.png",
+        "assets/characters/king/views/side.png",
+        "assets/characters/king/views/rear.png"
+      ],
+      "status": "completed_verified"
+    },
+    {
+      "id": "kingdom_citizen",
+      "turnaround_svg": "assets/characters/kingdom_citizen/turnaround_sheet.svg",
+      "expression_svg": "assets/characters/kingdom_citizen/expression_sheet.svg",
+      "turnaround_preview": "previews/characters/kingdom_citizen_turnaround.png",
+      "expression_preview": "previews/characters/kingdom_citizen_expressions.png",
+      "views": [
+        "assets/characters/kingdom_citizen/views/front.png",
+        "assets/characters/kingdom_citizen/views/three_quarter.png",
+        "assets/characters/kingdom_citizen/views/side.png",
+        "assets/characters/kingdom_citizen/views/rear.png"
+      ],
+      "status": "completed_verified"
+    },
+    {
+      "id": "maid_baby",
+      "turnaround_svg": "assets/characters/maid_baby/turnaround_sheet.svg",
+      "expression_svg": "assets/characters/maid_baby/expression_sheet.svg",
+      "turnaround_preview": "previews/characters/maid_baby_turnaround.png",
+      "expression_preview": "previews/characters/maid_baby_expressions.png",
+      "views": [
+        "assets/characters/maid_baby/views/front.png",
+        "assets/characters/maid_baby/views/three_quarter.png",
+        "assets/characters/maid_baby/views/side.png",
+        "assets/characters/maid_baby/views/rear.png"
+      ],
+      "status": "completed_verified"
+    },
+    {
+      "id": "queen",
+      "turnaround_svg": "assets/characters/queen/turnaround_sheet.svg",
+      "expression_svg": "assets/characters/queen/expression_sheet.svg",
+      "turnaround_preview": "previews/characters/queen_turnaround.png",
+      "expression_preview": "previews/characters/queen_expressions.png",
+      "views": [
+        "assets/characters/queen/views/front.png",
+        "assets/characters/queen/views/three_quarter.png",
+        "assets/characters/queen/views/side.png",
+        "assets/characters/queen/views/rear.png"
+      ],
+      "status": "completed_verified"
+    },
+    {
+      "id": "royal_commander",
+      "turnaround_svg": "assets/characters/royal_commander/turnaround_sheet.svg",
+      "expression_svg": "assets/characters/royal_commander/expression_sheet.svg",
+      "turnaround_preview": "previews/characters/royal_commander_turnaround.png",
+      "expression_preview": "previews/characters/royal_commander_expressions.png",
+      "views": [
+        "assets/characters/royal_commander/views/front.png",
+        "assets/characters/royal_commander/views/three_quarter.png",
+        "assets/characters/royal_commander/views/side.png",
+        "assets/characters/royal_commander/views/rear.png"
+      ],
+      "status": "completed_verified"
+    },
+    {
+      "id": "royal_guard",
+      "turnaround_svg": "assets/characters/royal_guard/turnaround_sheet.svg",
+      "expression_svg": "assets/characters/royal_guard/expression_sheet.svg",
+      "turnaround_preview": "previews/characters/royal_guard_turnaround.png",
+      "expression_preview": "previews/characters/royal_guard_expressions.png",
+      "views": [
+        "assets/characters/royal_guard/views/front.png",
+        "assets/characters/royal_guard/views/three_quarter.png",
+        "assets/characters/royal_guard/views/side.png",
+        "assets/characters/royal_guard/views/rear.png"
+      ],
+      "status": "completed_verified"
+    },
+    {
+      "id": "royal_maid",
+      "turnaround_svg": "assets/characters/royal_maid/turnaround_sheet.svg",
+      "expression_svg": "assets/characters/royal_maid/expression_sheet.svg",
+      "turnaround_preview": "previews/characters/royal_maid_turnaround.png",
+      "expression_preview": "previews/characters/royal_maid_expressions.png",
+      "views": [
+        "assets/characters/royal_maid/views/front.png",
+        "assets/characters/royal_maid/views/three_quarter.png",
+        "assets/characters/royal_maid/views/side.png",
+        "assets/characters/royal_maid/views/rear.png"
+      ],
+      "status": "completed_verified"
+    },
+    {
+      "id": "royal_messenger",
+      "turnaround_svg": "assets/characters/royal_messenger/turnaround_sheet.svg",
+      "expression_svg": "assets/characters/royal_messenger/expression_sheet.svg",
+      "turnaround_preview": "previews/characters/royal_messenger_turnaround.png",
+      "expression_preview": "previews/characters/royal_messenger_expressions.png",
+      "views": [
+        "assets/characters/royal_messenger/views/front.png",
+        "assets/characters/royal_messenger/views/three_quarter.png",
+        "assets/characters/royal_messenger/views/side.png",
+        "assets/characters/royal_messenger/views/rear.png"
+      ],
+      "status": "completed_verified"
+    }
+  ],
+  "environments": [
+    {
+      "id": "battlefield_forest",
+      "glb": "assets/environments/battlefield_forest.glb",
+      "size_kb": 446.7,
+      "preview": "previews/environments/battlefield_forest.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "celebration_courtyard",
+      "glb": "assets/environments/celebration_courtyard.glb",
+      "size_kb": 1022.1,
+      "preview": "previews/environments/celebration_courtyard.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "escape_road_skyline",
+      "glb": "assets/environments/escape_road_skyline.glb",
+      "size_kb": 448.2,
+      "preview": "previews/environments/escape_road_skyline.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "palace_balcony_stair",
+      "glb": "assets/environments/palace_balcony_stair.glb",
+      "size_kb": 410.1,
+      "preview": "previews/environments/palace_balcony_stair.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "palace_corridor",
+      "glb": "assets/environments/palace_corridor.glb",
+      "size_kb": 468.5,
+      "preview": "previews/environments/palace_corridor.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "royal_bedroom",
+      "glb": "assets/environments/royal_bedroom.glb",
+      "size_kb": 439.6,
+      "preview": "previews/environments/royal_bedroom.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "royal_nursery",
+      "glb": "assets/environments/royal_nursery.glb",
+      "size_kb": 1162.5,
+      "preview": "previews/environments/royal_nursery.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "secret_passage",
+      "glb": "assets/environments/secret_passage.glb",
+      "size_kb": 352.9,
+      "preview": "previews/environments/secret_passage.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "sun_kingdom_city",
+      "glb": "assets/environments/sun_kingdom_city.glb",
+      "size_kb": 1480.0,
+      "preview": "previews/environments/sun_kingdom_city.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "throne_room",
+      "glb": "assets/environments/throne_room.glb",
+      "size_kb": 651.7,
+      "preview": "previews/environments/throne_room.png",
+      "status": "completed_verified"
+    }
+  ],
+  "props": [
+    {
+      "id": "prop_book_stack",
+      "glb": "assets/props/prop_book_stack.glb",
+      "size_kb": 112.5,
+      "preview": "previews/props/prop_book_stack.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_candle_stand",
+      "glb": "assets/props/prop_candle_stand.glb",
+      "size_kb": 25.1,
+      "preview": "previews/props/prop_candle_stand.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_carpet_royal",
+      "glb": "assets/props/prop_carpet_royal.glb",
+      "size_kb": 110.5,
+      "preview": "previews/props/prop_carpet_royal.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_ceramic_cup",
+      "glb": "assets/props/prop_ceramic_cup.glb",
+      "size_kb": 20.8,
+      "preview": "previews/props/prop_ceramic_cup.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_chair_royal",
+      "glb": "assets/props/prop_chair_royal.glb",
+      "size_kb": 206.7,
+      "preview": "previews/props/prop_chair_royal.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_chandelier",
+      "glb": "assets/props/prop_chandelier.glb",
+      "size_kb": 83.8,
+      "preview": "previews/props/prop_chandelier.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_curtain_drape",
+      "glb": "assets/props/prop_curtain_drape.glb",
+      "size_kb": 122.4,
+      "preview": "previews/props/prop_curtain_drape.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_flower_vase",
+      "glb": "assets/props/prop_flower_vase.glb",
+      "size_kb": 24.0,
+      "preview": "previews/props/prop_flower_vase.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_horse",
+      "glb": "assets/props/prop_horse.glb",
+      "size_kb": 158.3,
+      "preview": "previews/props/prop_horse.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_medicine_bottle",
+      "glb": "assets/props/prop_medicine_bottle.glb",
+      "size_kb": 98.4,
+      "preview": "previews/props/prop_medicine_bottle.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_royal_blanket",
+      "glb": "assets/props/prop_royal_blanket.glb",
+      "size_kb": 110.5,
+      "preview": "previews/props/prop_royal_blanket.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_royal_carriage",
+      "glb": "assets/props/prop_royal_carriage.glb",
+      "size_kb": 239.5,
+      "preview": "previews/props/prop_royal_carriage.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_royal_cradle",
+      "glb": "assets/props/prop_royal_cradle.glb",
+      "size_kb": 292.0,
+      "preview": "previews/props/prop_royal_cradle.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_royal_crown",
+      "glb": "assets/props/prop_royal_crown.glb",
+      "size_kb": 159.9,
+      "preview": "previews/props/prop_royal_crown.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_royal_statue",
+      "glb": "assets/props/prop_royal_statue.glb",
+      "size_kb": 161.5,
+      "preview": "previews/props/prop_royal_statue.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_stone_fountain",
+      "glb": "assets/props/prop_stone_fountain.glb",
+      "size_kb": 155.4,
+      "preview": "previews/props/prop_stone_fountain.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_sun_banner",
+      "glb": "assets/props/prop_sun_banner.glb",
+      "size_kb": 171.5,
+      "preview": "previews/props/prop_sun_banner.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_table_royal",
+      "glb": "assets/props/prop_table_royal.glb",
+      "size_kb": 205.3,
+      "preview": "previews/props/prop_table_royal.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_throne",
+      "glb": "assets/props/prop_throne.glb",
+      "size_kb": 214.0,
+      "preview": "previews/props/prop_throne.png",
+      "status": "completed_verified"
+    },
+    {
+      "id": "prop_wooden_cart",
+      "glb": "assets/props/prop_wooden_cart.glb",
+      "size_kb": 110.2,
+      "preview": "previews/props/prop_wooden_cart.png",
+      "status": "completed_verified"
+    }
+  ],
+  "textures": [
+    {
+      "id": "battlefield_earth",
+      "file": "assets/textures/battlefield_earth.png",
+      "size_kb": 121.9
+    },
+    {
+      "id": "crimson_velvet",
+      "file": "assets/textures/crimson_velvet.png",
+      "size_kb": 106.7
+    },
+    {
+      "id": "dark_oak_wood",
+      "file": "assets/textures/dark_oak_wood.png",
+      "size_kb": 82.3
+    },
+    {
+      "id": "dark_oak_wood_normal",
+      "file": "assets/textures/dark_oak_wood_normal.png",
+      "size_kb": 90.9
+    },
+    {
+      "id": "forest_ground",
+      "file": "assets/textures/forest_ground.png",
+      "size_kb": 123.7
+    },
+    {
+      "id": "limestone_royal",
+      "file": "assets/textures/limestone_royal.png",
+      "size_kb": 130.4
+    },
+    {
+      "id": "limestone_royal_normal",
+      "file": "assets/textures/limestone_royal_normal.png",
+      "size_kb": 110.1
+    },
+    {
+      "id": "limestone_royal_rough",
+      "file": "assets/textures/limestone_royal_rough.png",
+      "size_kb": 44.8
+    },
+    {
+      "id": "marble_sun_floor",
+      "file": "assets/textures/marble_sun_floor.png",
+      "size_kb": 83.2
+    },
+    {
+      "id": "marble_sun_floor_normal",
+      "file": "assets/textures/marble_sun_floor_normal.png",
+      "size_kb": 47.3
+    },
+    {
+      "id": "medieval_cobble",
+      "file": "assets/textures/medieval_cobble.png",
+      "size_kb": 107.2
+    },
+    {
+      "id": "medieval_cobble_normal",
+      "file": "assets/textures/medieval_cobble_normal.png",
+      "size_kb": 94.0
+    },
+    {
+      "id": "plaster_town_wall",
+      "file": "assets/textures/plaster_town_wall.png",
+      "size_kb": 103.8
+    },
+    {
+      "id": "slate_roof_tiles",
+      "file": "assets/textures/slate_roof_tiles.png",
+      "size_kb": 65.8
+    },
+    {
+      "id": "sun_banner_cloth",
+      "file": "assets/textures/sun_banner_cloth.png",
+      "size_kb": 165.8
+    },
+    {
+      "id": "sun_mosaic_medallion",
+      "file": "assets/textures/sun_mosaic_medallion.png",
+      "size_kb": 323.9
+    }
+  ],
+  "qa_summary": {
+    "total_images_checked": 74,
+    "passed": 74,
+    "failed": 0,
+    "failures": []
+  }
+}

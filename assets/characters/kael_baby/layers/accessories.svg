@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  
+  <defs>
+    <linearGradient id="kael_baby_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FAE3D3"/>
+      <stop offset="70%" stop-color="#FAE3D3"/>
+      <stop offset="100%" stop-color="#DFB8A6"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#4D3B73"/>
+      <stop offset="30%" stop-color="#241B36"/>
+      <stop offset="86%" stop-color="#140E21"/>
+      <stop offset="100%" stop-color="#140E21"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF2CC"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#D8AE50"/>
+      <stop offset="78%" stop-color="#FFF4C2"/>
+      <stop offset="100%" stop-color="#D8AE50"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="kael_baby_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="kael_baby_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="isolated_accessories">
+    
+    <g class="sun-crest">
+      <line x1="206.6" y1="318.0" x2="217.4" y2="318.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="205.7" y1="321.3" x2="211.6" y2="324.7" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="203.3" y1="323.7" x2="208.7" y2="333.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="200.0" y1="324.6" x2="200.0" y2="331.4" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="196.7" y1="323.7" x2="191.3" y2="333.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="194.3" y1="321.3" x2="188.4" y2="324.7" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="193.4" y1="318.0" x2="182.6" y2="318.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="194.3" y1="314.7" x2="188.4" y2="311.3" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="196.7" y1="312.3" x2="191.3" y2="302.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="200.0" y1="311.4" x2="200.0" y2="304.6" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="203.3" y1="312.3" x2="208.7" y2="302.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="205.7" y1="314.7" x2="211.6" y2="311.3" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="200" cy="318" r="8.16" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="200" cy="318" r="6" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="200" cy="318" r="2.64" fill="#FFF4D1"/>
+    </g>
+  
+  </g>
+</svg>

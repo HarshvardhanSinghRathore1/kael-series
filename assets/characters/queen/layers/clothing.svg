@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
+  
+  <defs>
+    <linearGradient id="queen_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D7AC96"/>
+    </linearGradient>
+    <linearGradient id="queen_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFF9EE"/>
+      <stop offset="30%" stop-color="#EFE5D4"/>
+      <stop offset="86%" stop-color="#B6A8AE"/>
+      <stop offset="100%" stop-color="#B6A8AE"/>
+    </linearGradient>
+    <linearGradient id="queen_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#C5B296"/>
+    </linearGradient>
+    <linearGradient id="queen_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#C5B296"/>
+    </linearGradient>
+    <linearGradient id="queen_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF3CC"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#C5B296"/>
+    </linearGradient>
+    <linearGradient id="queen_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#D89B38"/>
+      <stop offset="78%" stop-color="#FFF3BE"/>
+      <stop offset="100%" stop-color="#D89B38"/>
+    </linearGradient>
+    <linearGradient id="queen_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="queen_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="queen_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g id="isolated_clothing">
+    
+      <g id="layer_clothing">
+        <path d="M 258.376 232 Q 300 270 341.624 232 L 319.448 392 L 280.552 392 Z"
+                     fill="url(#queen_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+               <path d="M 268.54 236 Q 300 266 331.46 236" fill="none" stroke="#D8AE50" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M 269.4816 392
+                 C 233.20800000000003 572, 204.872 800, 200.824 958
+                 Q 300 978 399.176 958
+                 C 395.128 800, 366.792 572, 330.5184 392 Z"
+              fill="url(#queen_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 280 392 L 256 964 L 344 964 L 320 392 Z"
+                     fill="url(#queen_cloth2)" stroke="#1E1626" stroke-width="2.3"/>
+               <path d="M 258 952 Q 300 964 342 952" fill="none" stroke="#D8AE50" stroke-width="4"/>
+        <path d="M 268.8832 386 Q 300 406 331.1168 386 L 331.7152 404 Q 300 424 268.2848 404 Z"
+              fill="url(#queen_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+  </g>
+</svg>

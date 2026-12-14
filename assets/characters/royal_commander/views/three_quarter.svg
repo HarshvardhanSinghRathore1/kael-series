@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
+  
+  <defs>
+    <linearGradient id="royal_commander_three_quarter_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#EED0B7"/>
+      <stop offset="70%" stop-color="#EED0B7"/>
+      <stop offset="100%" stop-color="#B89389"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_three_quarter_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#495275"/>
+      <stop offset="30%" stop-color="#1B1E2E"/>
+      <stop offset="86%" stop-color="#0F101A"/>
+      <stop offset="100%" stop-color="#0F101A"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_three_quarter_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#172139"/>
+      <stop offset="68%" stop-color="#172139"/>
+      <stop offset="100%" stop-color="#0E1424"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_three_quarter_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#481B29"/>
+      <stop offset="100%" stop-color="#0E1424"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_three_quarter_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8E9BB8"/>
+      <stop offset="45%" stop-color="#3D4559"/>
+      <stop offset="100%" stop-color="#0E1424"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_three_quarter_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6C5B9E"/>
+      <stop offset="78%" stop-color="#C2B5EB"/>
+      <stop offset="100%" stop-color="#6C5B9E"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_three_quarter_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="royal_commander_three_quarter_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="royal_commander_three_quarter_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 680, 176.1344 840
+                 Q 300 858 423.8656 840
+                 C 435.8656 680, 417.8656 412, 359.9104 224 Z"
+              fill="#121A2E"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 816" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 816" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 249.12 118 C 248.16 61.19999999999999, 351.84000000000003 61.19999999999999, 350.88 118
+               L 344.16 194 L 300 204 L 255.84 194 Z"
+            fill="url(#royal_commander_three_quarter_hair)" stroke="#1E1626" stroke-width="2.8"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#royal_commander_three_quarter_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#royal_commander_three_quarter_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#royal_commander_three_quarter_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#royal_commander_three_quarter_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#0E1424" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="url(#royal_commander_three_quarter_metal)" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="url(#royal_commander_three_quarter_metal)" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#0E1424" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="url(#royal_commander_three_quarter_metal)" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="url(#royal_commander_three_quarter_metal)" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#royal_commander_three_quarter_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#royal_commander_three_quarter_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#royal_commander_three_quarter_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#royal_commander_three_quarter_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#royal_commander_three_quarter_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B89389" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#royal_commander_three_quarter_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#royal_commander_three_quarter_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      
+      
+      <ellipse cx="285.96" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.05"/>
+         <ellipse cx="330.6" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.05"/>
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="royal_commander_three_quarterL_ec_l"><path d="M 301.34 126 C 296.34 116.0628, 279.465 118.0628, 276.34 124 C 280.09 131.5988, 296.34 131.5988, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 116.0628, 279.465 118.0628, 276.34 124 C 280.09 131.5988, 296.34 131.5988, 301.34 126 Z" fill="url(#royal_commander_three_quarterL_sclera)" stroke="none"/>
+  
+    <clipPath id="royal_commander_three_quarterR_ec_r"><path d="M 314.57 126 C 318.87 116.0628, 333.3825 118.0628, 336.07 124 C 332.84499999999997 131.5988, 318.87 131.5988, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 116.0628, 333.3825 118.0628, 336.07 124 C 332.84499999999997 131.5988, 318.87 131.5988, 314.57 126 Z" fill="url(#royal_commander_three_quarterR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#royal_commander_three_quarterL_ec_l)">
+      
+      <ellipse cx="288.84" cy="124.21592" rx="7.000000000000001" ry="7.92" fill="url(#royal_commander_three_quarterL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="125.21592" rx="3.0800000000000005" ry="3.6344000000000003" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 115.694 L 280.34 115.694 L 280.34 122.039 Q 288.84 120.347 297.34 122.039 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 126.75032 Q 288.84 130.39352 292.69 126.75032" fill="none" stroke="#C2B5EB" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="122.47352" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="126.75032" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#royal_commander_three_quarterR_ec_r)">
+      
+      <ellipse cx="325.32" cy="124.21592" rx="6.0200000000000005" ry="7.92" fill="url(#royal_commander_three_quarterR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="125.21592" rx="2.6488" ry="3.125584" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 115.694 L 340.07 115.694 L 340.07 122.039 Q 325.32 120.347 310.57 122.039 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 126.75032 Q 325.32 130.39352 328.631 126.75032" fill="none" stroke="#C2B5EB" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="122.47352" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="126.75032" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 113.5628 Q 288.84 110.0628 278.34 114.5628" fill="none" stroke="#B89389" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 116.0628, 279.465 118.0628, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 131.0988 Q 288.84 132.7988 278.84 130.5988" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 113.5628 Q 325.32 110.0628 334.07 114.5628" fill="none" stroke="#B89389" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 116.0628, 333.3825 118.0628, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 131.0988 Q 325.32 132.7988 333.92 130.5988" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 275.34 107.5 Q 288.84 105 302.34 106.5" fill="none" stroke="#0F101A" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 107.5 Q 325.32 105 336.93 106.5" fill="none" stroke="#0F101A" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 301.9 155.8 Q 309.9 157.60000000000002 317.9 155.8" fill="none" stroke="#1E1626" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M 306.4 159 Q 309.9 160 313.4 159" fill="none" stroke="#A8565E" stroke-width="1.3" opacity="0.58" stroke-linecap="round"/>
+      
+      <path d="M 249.6 114 C 249.6 60, 350.4 60, 350.4 114
+               L 334.56 100.8 L 314 116.4 L 304 99.6 L 276 111.6 L 265.44 99 Z"
+            fill="url(#royal_commander_three_quarter_hair)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M 308 87 Q 318 110 306 134" fill="none" stroke="#9AA8CC" stroke-width="3.0" stroke-linecap="round"/>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#royal_commander_three_quarter_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#royal_commander_three_quarter_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#royal_commander_three_quarter_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#royal_commander_three_quarter_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#royal_commander_three_quarter_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#royal_commander_three_quarter_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+</svg>

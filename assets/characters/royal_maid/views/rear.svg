@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
+  
+  <defs>
+    <linearGradient id="royal_maid_rear_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#EED0B7"/>
+      <stop offset="70%" stop-color="#EED0B7"/>
+      <stop offset="100%" stop-color="#C79C84"/>
+    </linearGradient>
+    <linearGradient id="royal_maid_rear_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#8D5E4C"/>
+      <stop offset="30%" stop-color="#5E3A2F"/>
+      <stop offset="86%" stop-color="#351E1B"/>
+      <stop offset="100%" stop-color="#351E1B"/>
+    </linearGradient>
+    <linearGradient id="royal_maid_rear_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#481B29"/>
+      <stop offset="68%" stop-color="#481B29"/>
+      <stop offset="100%" stop-color="#2B0F1A"/>
+    </linearGradient>
+    <linearGradient id="royal_maid_rear_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#2B0F1A"/>
+    </linearGradient>
+    <linearGradient id="royal_maid_rear_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E0C98F"/>
+      <stop offset="45%" stop-color="#A38A58"/>
+      <stop offset="100%" stop-color="#2B0F1A"/>
+    </linearGradient>
+    <linearGradient id="royal_maid_rear_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#87583A"/>
+      <stop offset="78%" stop-color="#D4A373"/>
+      <stop offset="100%" stop-color="#87583A"/>
+    </linearGradient>
+    <linearGradient id="royal_maid_rear_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="royal_maid_rear_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="royal_maid_rear_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+        <g transform="rotate(8 248.3 248)">
+          <circle cx="248.3" cy="250" r="12" fill="url(#royal_maid_rear_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 235.8 248 C 234.55 309, 237.675 370, 238.55 370
+                   L 258.05 370 C 258.925 370, 262.05 309, 260.8 248 Z"
+                fill="url(#royal_maid_rear_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 248.3 248) rotate(-10 248.3 370)">
+          <path d="M 238.55 366 L 240.175 482 L 256.425 482 L 258.05 366 Z"
+                fill="url(#royal_maid_rear_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 248.3 248) rotate(-10 248.3 370)">
+          <path d="M 240.3 480 C 236.3 496, 241.3 508, 248.3 508
+                   C 255.3 508, 260.3 496, 256.3 480 Z"
+                fill="url(#royal_maid_rear_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-8 351.7 248)">
+          <circle cx="351.7" cy="250" r="12" fill="url(#royal_maid_rear_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 339.2 248 C 337.95 309, 341.075 370, 341.95 370
+                   L 361.45 370 C 362.325 370, 365.45 309, 364.2 248 Z"
+                fill="url(#royal_maid_rear_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 351.7 248) rotate(10 351.7 370)">
+          <path d="M 341.95 366 L 343.575 482 L 359.825 482 L 361.45 366 Z"
+                fill="url(#royal_maid_rear_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 351.7 248) rotate(10 351.7 370)">
+          <path d="M 343.7 480 C 339.7 496, 344.7 508, 351.7 508
+                   C 358.7 508, 363.7 496, 359.7 480 Z"
+                fill="url(#royal_maid_rear_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.76 468) rotate(3 279.76 678)">
+          <path d="M 270.985 889
+                   L 249.76 905
+                   Q 247.76 918 293.76 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.24 468) rotate(2 320.24 678)">
+          <path d="M 311.46500000000003 889
+                   L 350.24 905
+                   Q 352.24 918 306.24 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 245 232
+               C 249.4 287, 266 357, 266 392
+               L 254 468 L 346 468
+               L 334 392
+               C 334 357, 350.6 287, 355 232
+               Q 300 216 245 232 Z"
+            fill="url(#royal_maid_rear_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        
+        <path d="M 264.3 392
+                 C 228.7 552, 210.3 740, 205.7 905
+                 Q 300 922 394.3 905
+                 C 389.7 740, 371.3 552, 335.7 392 Z"
+              fill="url(#royal_maid_rear_cloth1)" stroke="#1E1626" stroke-width="2.9"/>
+        <!-- Rear tied apron bow & sashes -->
+               <path d="M 282 400 Q 266 462 278 537" fill="none" stroke="#F1E5CB" stroke-width="11" stroke-linecap="round"/>
+               <path d="M 318 400 Q 334 462 322 537" fill="none" stroke="#F1E5CB" stroke-width="11" stroke-linecap="round"/>
+               <ellipse cx="300" cy="404" rx="18" ry="12" fill="#F1E5CB" stroke="#1E1626" stroke-width="2.2"/>
+        <rect x="263.96" y="386" width="72.08" height="15" rx="4" fill="#20212A" stroke="#1E1626" stroke-width="2.1"/>
+      </g>
+    <g id="layer_neck"><path d="M 285 174 L 315 174 L 319 238 L 281 238 Z" fill="url(#royal_maid_rear_skin)" stroke="#1E1626" stroke-width="2.4"/></g>
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      
+      <path d="<ellipse cx="300" cy="122" rx="42.239999999999995" ry="56.4" fill="url(#royal_maid_rear_skin)" stroke="#1E1626" stroke-width="2.8"/>" fill="url(#royal_maid_rear_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      
+      
+      
+      
+      
+    </g>
+  
+      <path d="M 255.12 116 C 253.8 63.599999999999994, 346.2 63.599999999999994, 344.88 116 C 341.36 198, 258.64 198, 255.12 116 Z" fill="url(#royal_maid_rear_hair)" stroke="#1E1626" stroke-width="2.8"/>
+      <circle cx="300" cy="136" r="26" fill="url(#royal_maid_rear_hair)" stroke="#1E1626" stroke-width="2.8"/>
+    
+      <path d="M 256.88 100.8
+               C 266.56 62.4, 333.44 62.4, 343.12 100.8
+               C 330.8 78, 269.2 78, 256.88 100.8 Z"
+            fill="#F1E5CB" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 271.4 74.4 Q 300 68.4 328.6 74.4" fill="none" stroke="#1E1626" stroke-width="1.2" opacity="0.55" stroke-dasharray="4 4"/>
+    </g>
+        
+        
+      
+  </g>
+</svg>

@@ -1,0 +1,634 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <rect width="1920" height="1080" fill="#20212A"/>
+  <rect x="28" y="24" width="1864" height="1032" rx="18" fill="none" stroke="#D8AE50" stroke-width="2.5" stroke-opacity="0.6"/>
+  <text x="95" y="76" fill="#D8AE50" font-family="Georgia, serif" font-size="34" font-weight="bold" letter-spacing="3">KAEL-CH-001 — PRINCE KAEL (NEWBORN)</text>
+  <text x="95" y="112" fill="#F1E5CB" font-family="sans-serif" font-size="18" opacity="0.88">Height: 0.54m (3.4 head-heights)  |  Heir to the Sun Kingdom; bearer of a dormant solar-shadow lineage</text>
+  
+      <g>
+        <rect x="95" y="145" width="430" height="820" rx="14" fill="#172139" fill-opacity="0.55" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <text x="310" y="182" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="2">FRONT VIEW</text>
+        <svg x="40" y="260" width="540" height="675" viewBox="0 0 400 500">
+          
+  
+  <defs>
+    <linearGradient id="kael_baby_front_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FAE3D3"/>
+      <stop offset="70%" stop-color="#FAE3D3"/>
+      <stop offset="100%" stop-color="#DFB8A6"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_front_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#4D3B73"/>
+      <stop offset="30%" stop-color="#241B36"/>
+      <stop offset="86%" stop-color="#140E21"/>
+      <stop offset="100%" stop-color="#140E21"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_front_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_front_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_front_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF2CC"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_front_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#D8AE50"/>
+      <stop offset="78%" stop-color="#FFF4C2"/>
+      <stop offset="100%" stop-color="#D8AE50"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_front_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="kael_baby_front_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="kael_baby_front_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#kael_baby_front_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#kael_baby_front_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#kael_baby_front_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#kael_baby_front_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        <path d="M 151.04 242 Q 200 258 248.96 242" fill="none" stroke="#D8AE50" stroke-width="3.0" stroke-linecap="round"/>
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 133.36 170 C 119.76 160, 121.12 192, 137.44 192" fill="url(#kael_baby_front_skin)" stroke="#1E1626" stroke-width="2.2"/>
+             <path d="M 266.64 170 C 280.24 160, 278.88 192, 262.56 192" fill="url(#kael_baby_front_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 200 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#kael_baby_front_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      
+      
+      <ellipse cx="167.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="230.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 200 172 L 201.8 182 L 198.5 183.5" fill="none" stroke="#DFB8A6" stroke-width="1.9" stroke-linecap="round"/>
+      
+    </g>
+  
+    <clipPath id="kael_baby_frontL_ec_l"><path d="M 184.57999999999998 173 C 178.77999999999997 158.485, 159.20499999999998 160.485, 155.57999999999998 171 C 159.92999999999998 183.28, 178.77999999999997 183.28, 184.57999999999998 173 Z"/></clipPath>
+    <path d="M 184.57999999999998 173 C 178.77999999999997 158.485, 159.20499999999998 160.485, 155.57999999999998 171 C 159.92999999999998 183.28, 178.77999999999997 183.28, 184.57999999999998 173 Z" fill="url(#kael_baby_frontL_sclera)" stroke="none"/>
+  
+    <clipPath id="kael_baby_frontR_ec_r"><path d="M 215.42000000000002 173 C 221.22000000000003 158.485, 240.79500000000002 160.485, 244.42000000000002 171 C 240.07000000000002 183.28, 221.22000000000003 183.28, 215.42000000000002 173 Z"/></clipPath>
+    <path d="M 215.42000000000002 173 C 221.22000000000003 158.485, 240.79500000000002 160.485, 244.42000000000002 171 C 240.07000000000002 183.28, 221.22000000000003 183.28, 215.42000000000002 173 Z" fill="url(#kael_baby_frontR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#kael_baby_frontL_ec_l)">
+      
+      <ellipse cx="170.07999999999998" cy="170.93575" rx="8.99" ry="10.75" fill="url(#kael_baby_frontL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="170.07999999999998" cy="171.93575" rx="3.9556" ry="4.6676079999999995" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 180.57999999999998 159.075 L 159.57999999999998 159.075 L 159.57999999999998 167.8875 Q 170.07999999999998 165.5375 180.57999999999998 167.8875 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 165.13549999999998 174.37575 Q 170.07999999999998 179.32075 175.0245 174.37575" fill="none" stroke="#FFF4C2" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="166.84359999999998" cy="168.57075" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="172.9568" cy="174.37575" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#kael_baby_frontR_ec_r)">
+      
+      <ellipse cx="229.92000000000002" cy="170.93575" rx="8.99" ry="10.75" fill="url(#kael_baby_frontR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="229.92000000000002" cy="171.93575" rx="3.9556" ry="4.6676079999999995" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 211.42000000000002 159.075 L 248.42000000000002 159.075 L 248.42000000000002 167.8875 Q 229.92000000000002 165.5375 211.42000000000002 167.8875 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 224.9755 174.37575 Q 229.92000000000002 179.32075 234.86450000000002 174.37575" fill="none" stroke="#FFF4C2" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="226.6836" cy="168.57075" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="232.79680000000002" cy="174.37575" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 182.57999999999998 155.985 Q 170.07999999999998 152.485 157.57999999999998 156.985" fill="none" stroke="#DFB8A6" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 184.57999999999998 173 C 178.77999999999997 158.485, 159.20499999999998 160.485, 151.57999999999998 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 180.95499999999998 182.78 Q 170.07999999999998 184.48 158.48 182.28" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 217.42000000000002 155.985 Q 229.92000000000002 152.485 242.42000000000002 156.985" fill="none" stroke="#DFB8A6" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 215.42000000000002 173 C 221.22000000000003 158.485, 240.79500000000002 160.485, 248.42000000000002 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 219.04500000000002 182.78 Q 229.92000000000002 184.48 241.52 182.28" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 156.57999999999998 151 Q 170.07999999999998 148.5 183.57999999999998 150" fill="none" stroke="#140E21" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 216.42000000000002 151 Q 229.92000000000002 148.5 243.42000000000002 150" fill="none" stroke="#140E21" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 193.92 198.7 Q 200 200.5 206.08 198.7" fill="none" stroke="#1E1626" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M 197.34 201.89999999999998 Q 200 202.89999999999998 202.66 201.89999999999998" fill="none" stroke="#D48486" stroke-width="1.3" opacity="0.58" stroke-linecap="round"/>
+      
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#kael_baby_front_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#kael_baby_front_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+    <g class="sun-crest">
+      <line x1="206.6" y1="318.0" x2="217.4" y2="318.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="205.7" y1="321.3" x2="211.6" y2="324.7" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="203.3" y1="323.7" x2="208.7" y2="333.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="200.0" y1="324.6" x2="200.0" y2="331.4" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="196.7" y1="323.7" x2="191.3" y2="333.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="194.3" y1="321.3" x2="188.4" y2="324.7" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="193.4" y1="318.0" x2="182.6" y2="318.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="194.3" y1="314.7" x2="188.4" y2="311.3" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="196.7" y1="312.3" x2="191.3" y2="302.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="200.0" y1="311.4" x2="200.0" y2="304.6" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="203.3" y1="312.3" x2="208.7" y2="302.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="205.7" y1="314.7" x2="211.6" y2="311.3" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="200" cy="318" r="8.16" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="200" cy="318" r="6" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="200" cy="318" r="2.64" fill="#FFF4D1"/>
+    </g>
+  
+      
+  </g>
+
+        </svg>
+      </g>
+    
+
+      <g>
+        <rect x="535" y="145" width="430" height="820" rx="14" fill="#172139" fill-opacity="0.55" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <text x="750" y="182" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="2">3/4 VIEW</text>
+        <svg x="480" y="260" width="540" height="675" viewBox="0 0 400 500">
+          
+  
+  <defs>
+    <linearGradient id="kael_baby_three_quarter_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FAE3D3"/>
+      <stop offset="70%" stop-color="#FAE3D3"/>
+      <stop offset="100%" stop-color="#DFB8A6"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_three_quarter_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#4D3B73"/>
+      <stop offset="30%" stop-color="#241B36"/>
+      <stop offset="86%" stop-color="#140E21"/>
+      <stop offset="100%" stop-color="#140E21"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_three_quarter_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_three_quarter_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_three_quarter_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF2CC"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_three_quarter_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#D8AE50"/>
+      <stop offset="78%" stop-color="#FFF4C2"/>
+      <stop offset="100%" stop-color="#D8AE50"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_three_quarter_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="kael_baby_three_quarter_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="kael_baby_three_quarter_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#kael_baby_three_quarter_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#kael_baby_three_quarter_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#kael_baby_three_quarter_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#kael_baby_three_quarter_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        <path d="M 151.04 242 Q 200 258 248.96 242" fill="none" stroke="#D8AE50" stroke-width="3.0" stroke-linecap="round"/>
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#kael_baby_three_quarter_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#kael_baby_three_quarter_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="kael_baby_three_quarterL_ec_l"><path d="M 194.94 173 C 189.14 158.485, 169.565 160.485, 165.94 171 C 170.29 183.28, 189.14 183.28, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 158.485, 169.565 160.485, 165.94 171 C 170.29 183.28, 189.14 183.28, 194.94 173 Z" fill="url(#kael_baby_three_quarterL_sclera)" stroke="none"/>
+  
+    <clipPath id="kael_baby_three_quarterR_ec_r"><path d="M 219.65 173 C 224.638 158.485, 241.4725 160.485, 244.59 171 C 240.849 183.28, 224.638 183.28, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 158.485, 241.4725 160.485, 244.59 171 C 240.849 183.28, 224.638 183.28, 219.65 173 Z" fill="url(#kael_baby_three_quarterR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#kael_baby_three_quarterL_ec_l)">
+      
+      <ellipse cx="180.44" cy="170.93575" rx="8.99" ry="10.75" fill="url(#kael_baby_three_quarterL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="171.93575" rx="3.9556" ry="4.6676079999999995" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 159.075 L 169.94 159.075 L 169.94 167.8875 Q 180.44 165.5375 190.94 167.8875 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 174.37575 Q 180.44 179.32075 185.3845 174.37575" fill="none" stroke="#FFF4C2" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="168.57075" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="174.37575" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#kael_baby_three_quarterR_ec_r)">
+      
+      <ellipse cx="232.12" cy="170.93575" rx="7.731400000000001" ry="10.75" fill="url(#kael_baby_three_quarterR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="171.93575" rx="3.401816" ry="4.01414288" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 159.075 L 248.59 159.075 L 248.59 167.8875 Q 232.12 165.5375 215.65 167.8875 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 174.37575 Q 232.12 179.32075 236.37227000000001 174.37575" fill="none" stroke="#FFF4C2" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="168.57075" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="174.37575" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 155.985 Q 180.44 152.485 167.94 156.985" fill="none" stroke="#DFB8A6" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 158.485, 169.565 160.485, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 182.78 Q 180.44 184.48 168.84 182.28" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 155.985 Q 232.12 152.485 242.59 156.985" fill="none" stroke="#DFB8A6" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 158.485, 241.4725 160.485, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 182.78 Q 232.12 184.48 242.096 182.28" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 166.94 151 Q 180.44 148.5 193.94 150" fill="none" stroke="#140E21" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 151 Q 232.12 148.5 243.73000000000002 150" fill="none" stroke="#140E21" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 203.82 198.7 Q 209.9 200.5 215.98000000000002 198.7" fill="none" stroke="#1E1626" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M 207.24 201.89999999999998 Q 209.9 202.89999999999998 212.56 201.89999999999998" fill="none" stroke="#D48486" stroke-width="1.3" opacity="0.58" stroke-linecap="round"/>
+      
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#kael_baby_three_quarter_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#kael_baby_three_quarter_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+    <g class="sun-crest">
+      <line x1="206.6" y1="318.0" x2="217.4" y2="318.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="205.7" y1="321.3" x2="211.6" y2="324.7" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="203.3" y1="323.7" x2="208.7" y2="333.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="200.0" y1="324.6" x2="200.0" y2="331.4" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="196.7" y1="323.7" x2="191.3" y2="333.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="194.3" y1="321.3" x2="188.4" y2="324.7" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="193.4" y1="318.0" x2="182.6" y2="318.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="194.3" y1="314.7" x2="188.4" y2="311.3" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="196.7" y1="312.3" x2="191.3" y2="302.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="200.0" y1="311.4" x2="200.0" y2="304.6" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="203.3" y1="312.3" x2="208.7" y2="302.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="205.7" y1="314.7" x2="211.6" y2="311.3" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="200" cy="318" r="8.16" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="200" cy="318" r="6" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="200" cy="318" r="2.64" fill="#FFF4D1"/>
+    </g>
+  
+      
+  </g>
+
+        </svg>
+      </g>
+    
+
+      <g>
+        <rect x="975" y="145" width="430" height="820" rx="14" fill="#172139" fill-opacity="0.55" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <text x="1190" y="182" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="2">SIDE PROFILE</text>
+        <svg x="920" y="260" width="540" height="675" viewBox="0 0 400 500">
+          
+  
+  <defs>
+    <linearGradient id="kael_baby_side_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FAE3D3"/>
+      <stop offset="70%" stop-color="#FAE3D3"/>
+      <stop offset="100%" stop-color="#DFB8A6"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_side_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#4D3B73"/>
+      <stop offset="30%" stop-color="#241B36"/>
+      <stop offset="86%" stop-color="#140E21"/>
+      <stop offset="100%" stop-color="#140E21"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_side_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_side_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_side_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF2CC"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_side_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#D8AE50"/>
+      <stop offset="78%" stop-color="#FFF4C2"/>
+      <stop offset="100%" stop-color="#D8AE50"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_side_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="kael_baby_side_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="kael_baby_side_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#kael_baby_side_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="47.6" ry="20" fill="url(#kael_baby_side_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 152.96 232 C 135.60000000000002 284, 141.2 379, 166 410
+               Q 200 424 234 410
+               C 258.8 379, 264.4 284, 247.04 232
+               Q 200 248 152.96 232 Z"
+            fill="url(#kael_baby_side_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 154.08 252 Q 208 290 249.28 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 245.92 248 Q 192 304 150.72 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 148.48 304 Q 200 324 251.52 304 L 249.28 332 Q 200 350 150.72 332 Z"
+              fill="url(#kael_baby_side_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        <path d="M 159.68 242 Q 200 258 240.32 242" fill="none" stroke="#D8AE50" stroke-width="3.0" stroke-linecap="round"/>
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 175.52 172 C 157.84 160, 156.48 192, 178.24 192" fill="url(#kael_baby_side_skin)" stroke="#1E1626" stroke-width="2.4"/>
+      <path d="M 144.24 154.8 C 142.2 98.7, 255.76 98.7, 259.84000000000003 158
+                     L 265.28 174 L 259.84000000000003 184
+                     C 259.84000000000003 222.12, 217 231.36, 183 224.76
+                     C 146.96 210.9, 144.24 186, 144.24 154.8 Z" fill="url(#kael_baby_side_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      
+      
+      <ellipse cx="185.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="248.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      
+      
+    </g>
+  
+    <clipPath id="kael_baby_side_ec_r"><path d="M 214.06 173 C 219.86 158.485, 239.435 160.485, 243.06 171 C 238.71 183.28, 219.86 183.28, 214.06 173 Z"/></clipPath>
+    <path d="M 214.06 173 C 219.86 158.485, 239.435 160.485, 243.06 171 C 238.71 183.28, 219.86 183.28, 214.06 173 Z" fill="url(#kael_baby_side_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#kael_baby_side_ec_r)">
+      
+      <ellipse cx="228.56" cy="170.93575" rx="8.99" ry="10.75" fill="url(#kael_baby_side_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="228.56" cy="171.93575" rx="3.9556" ry="4.6676079999999995" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 210.06 159.075 L 247.06 159.075 L 247.06 167.8875 Q 228.56 165.5375 210.06 167.8875 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 223.6155 174.37575 Q 228.56 179.32075 233.5045 174.37575" fill="none" stroke="#FFF4C2" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="225.3236" cy="168.57075" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="231.4368" cy="174.37575" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 216.06 155.985 Q 228.56 152.485 241.06 156.985" fill="none" stroke="#DFB8A6" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 214.06 173 C 219.86 158.485, 239.435 160.485, 247.06 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 217.685 182.78 Q 228.56 184.48 240.16 182.28" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  <path d="M 218.56 150.5 Q 228.56 146.5 240.56 150.5" fill="none" stroke="#140E21" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 238.2 198.04 Q 244.2 199.84 250.2 198.04" fill="none" stroke="#1E1626" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M 241.575 201.23999999999998 Q 244.2 202.23999999999998 246.825 201.23999999999998" fill="none" stroke="#D48486" stroke-width="1.3" opacity="0.58" stroke-linecap="round"/>
+      
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#kael_baby_side_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="228" cy="265.1649613942396" r="10.5" fill="url(#kael_baby_side_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 224 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+    <g class="sun-crest">
+      <line x1="224.6" y1="318.0" x2="235.4" y2="318.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="223.7" y1="321.3" x2="229.6" y2="324.7" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="221.3" y1="323.7" x2="226.7" y2="333.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="218.0" y1="324.6" x2="218.0" y2="331.4" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="214.7" y1="323.7" x2="209.3" y2="333.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="212.3" y1="321.3" x2="206.4" y2="324.7" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="211.4" y1="318.0" x2="200.6" y2="318.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="212.3" y1="314.7" x2="206.4" y2="311.3" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="214.7" y1="312.3" x2="209.3" y2="302.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="218.0" y1="311.4" x2="218.0" y2="304.6" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="221.3" y1="312.3" x2="226.7" y2="302.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="223.7" y1="314.7" x2="229.6" y2="311.3" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="218" cy="318" r="8.16" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="218" cy="318" r="6" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="218" cy="318" r="2.64" fill="#FFF4D1"/>
+    </g>
+  
+      
+  </g>
+
+        </svg>
+      </g>
+    
+
+      <g>
+        <rect x="1415" y="145" width="430" height="820" rx="14" fill="#172139" fill-opacity="0.55" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <text x="1630" y="182" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="2">REAR VIEW</text>
+        <svg x="1360" y="260" width="540" height="675" viewBox="0 0 400 500">
+          
+  
+  <defs>
+    <linearGradient id="kael_baby_rear_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FAE3D3"/>
+      <stop offset="70%" stop-color="#FAE3D3"/>
+      <stop offset="100%" stop-color="#DFB8A6"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_rear_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#4D3B73"/>
+      <stop offset="30%" stop-color="#241B36"/>
+      <stop offset="86%" stop-color="#140E21"/>
+      <stop offset="100%" stop-color="#140E21"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_rear_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_rear_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_rear_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF2CC"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#C9B79A"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_rear_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#D8AE50"/>
+      <stop offset="78%" stop-color="#FFF4C2"/>
+      <stop offset="100%" stop-color="#D8AE50"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_rear_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="kael_baby_rear_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="kael_baby_rear_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#kael_baby_rear_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#kael_baby_rear_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_back">
+        <path d="M 137.44 306 Q 200 318 262.56 306 L 259.84000000000003 334 Q 200 344 140.16 334 Z"
+              fill="url(#kael_baby_rear_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        <path d="M 176 252 Q 200 276 224 252" fill="none" stroke="#1E1626" stroke-width="2.0" opacity="0.5"/>
+      </g>
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      
+      <path d="<ellipse cx="200" cy="164" rx="65.28" ry="62.04" fill="url(#kael_baby_rear_skin)" stroke="#1E1626" stroke-width="2.8"/>" fill="url(#kael_baby_rear_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      
+      
+      
+      
+      
+    </g>
+  <ellipse cx="200" cy="164" rx="69.36" ry="64.67999999999999" fill="url(#kael_baby_rear_hair)" stroke="#1E1626" stroke-width="2.8"/></g>
+        
+        
+      
+  </g>
+
+        </svg>
+      </g>
+    
+  
+        <g>
+          <rect x="95" y="988" width="42" height="42" rx="6" fill="#FAE3D3" stroke="#F1E5CB" stroke-width="1.5"/>
+          <text x="147" y="1006" fill="#F1E5CB" font-family="monospace" font-size="13">skinBase</text>
+          <text x="147" y="1024" fill="#D8AE50" font-family="monospace" font-size="13">#FAE3D3</text>
+        </g>
+      
+        <g>
+          <rect x="310" y="988" width="42" height="42" rx="6" fill="#DFB8A6" stroke="#F1E5CB" stroke-width="1.5"/>
+          <text x="362" y="1006" fill="#F1E5CB" font-family="monospace" font-size="13">skinShadow</text>
+          <text x="362" y="1024" fill="#D8AE50" font-family="monospace" font-size="13">#DFB8A6</text>
+        </g>
+      
+        <g>
+          <rect x="525" y="988" width="42" height="42" rx="6" fill="#241B36" stroke="#F1E5CB" stroke-width="1.5"/>
+          <text x="577" y="1006" fill="#F1E5CB" font-family="monospace" font-size="13">hairBase</text>
+          <text x="577" y="1024" fill="#D8AE50" font-family="monospace" font-size="13">#241B36</text>
+        </g>
+      
+        <g>
+          <rect x="740" y="988" width="42" height="42" rx="6" fill="#4D3B73" stroke="#F1E5CB" stroke-width="1.5"/>
+          <text x="792" y="1006" fill="#F1E5CB" font-family="monospace" font-size="13">hairHighlight</text>
+          <text x="792" y="1024" fill="#D8AE50" font-family="monospace" font-size="13">#4D3B73</text>
+        </g>
+      
+        <g>
+          <rect x="955" y="988" width="42" height="42" rx="6" fill="#140E21" stroke="#F1E5CB" stroke-width="1.5"/>
+          <text x="1007" y="1006" fill="#F1E5CB" font-family="monospace" font-size="13">hairShadow</text>
+          <text x="1007" y="1024" fill="#D8AE50" font-family="monospace" font-size="13">#140E21</text>
+        </g>
+      
+        <g>
+          <rect x="1170" y="988" width="42" height="42" rx="6" fill="#D8AE50" stroke="#F1E5CB" stroke-width="1.5"/>
+          <text x="1222" y="1006" fill="#F1E5CB" font-family="monospace" font-size="13">eyeIris</text>
+          <text x="1222" y="1024" fill="#D8AE50" font-family="monospace" font-size="13">#D8AE50</text>
+        </g>
+      
+        <g>
+          <rect x="1385" y="988" width="42" height="42" rx="6" fill="#FFF4C2" stroke="#F1E5CB" stroke-width="1.5"/>
+          <text x="1437" y="1006" fill="#F1E5CB" font-family="monospace" font-size="13">eyeAccent</text>
+          <text x="1437" y="1024" fill="#D8AE50" font-family="monospace" font-size="13">#FFF4C2</text>
+        </g>
+      
+        <g>
+          <rect x="1600" y="988" width="42" height="42" rx="6" fill="#F1E5CB" stroke="#F1E5CB" stroke-width="1.5"/>
+          <text x="1652" y="1006" fill="#F1E5CB" font-family="monospace" font-size="13">primaryCloth</text>
+          <text x="1652" y="1024" fill="#D8AE50" font-family="monospace" font-size="13">#F1E5CB</text>
+        </g>
+      
+</svg>
