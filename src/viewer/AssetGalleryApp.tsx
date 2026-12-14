@@ -151,11 +151,11 @@ export const AssetGalleryApp: React.FC = () => {
         main,
         {
           id: "kael_baby",
-          position: [0.02, 0.14, 0.08],
+          position: [0, 0, 0],
           action: "idle_breathing",
           expression: "happiness",
           attachToActorIndex: 0,
-          poseOverrides: { torsoTiltDeg: -38, view: "three_quarter" },
+          poseOverrides: { view: "three_quarter" },
         },
       ];
     }

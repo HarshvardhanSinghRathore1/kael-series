@@ -1,0 +1,44 @@
+[
+  {
+    "id": "TechTest1-QueenHoldingKael",
+    "out": "previews/tests/test1_queen_holding_kael.mp4",
+    "frames": 150,
+    "elapsedSec": 210.8,
+    "effectiveFps": 0.71
+  },
+  {
+    "id": "TechTest2-MaidHappinessToFear",
+    "out": "previews/tests/test2_maid_happiness_to_fear.mp4",
+    "frames": 150,
+    "elapsedSec": 187,
+    "effectiveFps": 0.8
+  },
+  {
+    "id": "TechTest3-CommanderCorridor",
+    "out": "previews/tests/test3_commander_corridor.mp4",
+    "frames": 150,
+    "elapsedSec": 211.33,
+    "effectiveFps": 0.71
+  },
+  {
+    "id": "TechTest4-SunKingdomFlythrough",
+    "out": "previews/tests/test4_sun_kingdom_flythrough.mp4",
+    "frames": 240,
+    "elapsedSec": 334.38,
+    "effectiveFps": 0.72
+  },
+  {
+    "id": "TechTest5-LightingComparison",
+    "out": "previews/tests/test5_eight_lighting_presets.mp4",
+    "frames": 240,
+    "elapsedSec": 322.82,
+    "effectiveFps": 0.74
+  },
+  {
+    "id": "TechTest6-KaelSupernaturalShadow",
+    "out": "previews/tests/test6_kael_supernatural_shadow.mp4",
+    "frames": 150,
+    "elapsedSec": 222.5,
+    "effectiveFps": 0.67
+  }
+]

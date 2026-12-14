@@ -1,40 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="royal_maid_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="royal_maid_skin" x1="0.18" y1="0" x2="0.82" y2="1">
       <stop offset="0%" stop-color="#EED0B7"/>
-      <stop offset="70%" stop-color="#EED0B7"/>
+      <stop offset="62%" stop-color="#EED0B7"/>
       <stop offset="100%" stop-color="#C79C84"/>
     </linearGradient>
-    <linearGradient id="royal_maid_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+    <linearGradient id="royal_maid_skinDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C79C84"/>
+      <stop offset="100%" stop-color="#9B6E5E"/>
+    </linearGradient>
+    <linearGradient id="royal_maid_hair" x1="0.15" y1="0" x2="0.85" y2="1">
       <stop offset="0%" stop-color="#8D5E4C"/>
-      <stop offset="30%" stop-color="#5E3A2F"/>
-      <stop offset="86%" stop-color="#351E1B"/>
+      <stop offset="26%" stop-color="#5E3A2F"/>
+      <stop offset="80%" stop-color="#351E1B"/>
       <stop offset="100%" stop-color="#351E1B"/>
     </linearGradient>
     <linearGradient id="royal_maid_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#481B29"/>
-      <stop offset="68%" stop-color="#481B29"/>
+      <stop offset="60%" stop-color="#481B29"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
     <linearGradient id="royal_maid_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
-    <linearGradient id="royal_maid_metal" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="royal_maid_metal" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#E0C98F"/>
-      <stop offset="45%" stop-color="#A38A58"/>
+      <stop offset="38%" stop-color="#A38A58"/>
+      <stop offset="78%" stop-color="#A38A58"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
     <linearGradient id="royal_maid_iris" x1="0.5" y1="0" x2="0.5" y2="1">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="22%" stop-color="#87583A"/>
+      <stop offset="26%" stop-color="#87583A"/>
       <stop offset="78%" stop-color="#D4A373"/>
       <stop offset="100%" stop-color="#87583A"/>
     </linearGradient>
     <linearGradient id="royal_maid_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8CBE0"/>
-      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="0%" stop-color="#CFD3E2"/>
+      <stop offset="30%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
     <radialGradient id="royal_maid_glow" cx="50%" cy="50%" r="50%">
@@ -42,22 +48,35 @@
       <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="royal_maid_stress" cx="50%" cy="15%" r="85%">
-      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
-      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="royal_maid_stress" cx="50%" cy="10%" r="82%">
+      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_head">
     
     <g id="layer_head">
-      <path d="M 258.64 126 C 249.84 116, 250.72 148, 260.4 148" fill="url(#royal_maid_skin)" stroke="#1E1626" stroke-width="2.3"/>
-      <path d="M 258.2 112.8 C 256.88 63, 344.88 63, 341.8 114 C 340.48 151.2, 324.64 174, 308 184.8 C 284.6 175.2, 262.16 154.8, 258.2 112.8 Z" fill="url(#royal_maid_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 262.4 115 C 255.2 106, 256 134, 264.8 134" fill="url(#royal_maid_skin)" stroke="#1E1626" stroke-width="1.9"/>
+      
+      <path d="M 261.6 102.8 C 260.8 56.879999999999995, 340 56.879999999999995, 337.6 105.03999999999999 C 336.8 137.52, 327.2 157.68, 316 164.4 Q 307 166.64 296 164.4 C 280.8 157.68, 264.8 139.76, 261.6 102.8 Z" fill="url(#royal_maid_skin)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+      
+    <clipPath id="royal_maid_hclip"><path d="M 261.6 102.8 C 260.8 56.879999999999995, 340 56.879999999999995, 337.6 105.03999999999999 C 336.8 137.52, 327.2 157.68, 316 164.4 Q 307 166.64 296 164.4 C 280.8 157.68, 264.8 139.76, 261.6 102.8 Z"/></clipPath>
+    <g clip-path="url(#royal_maid_hclip)">
+      <!-- Side cheek & jaw cel shadow band (3-level shading) -->
+      <path d="M 258 58 L 277.6 91.6 C 274 132, 290 161.6, 306 170 L 256 170 Z"
+            fill="#C79C84" opacity="0.46"/>
+      <!-- Bangs cast shadow across upper forehead -->
+      <path d="M 260 58 L 340 58 L 340 100.56 Q 300 90.48 260 101.68 Z"
+            fill="#C79C84" opacity="0.34"/>
+    </g>
+  
       
       
-      <ellipse cx="287.88" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.05"/>
-         <ellipse cx="328.8" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.05"/>
-      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <ellipse cx="289.6" cy="130" rx="9.5" ry="4.5" fill="#E88B84" opacity="0.06"/>
+         <ellipse cx="325.6" cy="130" rx="9.5" ry="4.5" fill="#E88B84" opacity="0.06"/>
+      <path d="M 309.5 112 L 313.5 126 L 309.5 128.5" fill="none" stroke="#1E1626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+         <path d="M 308.5 116 L 312.5 126 L 309 127.5 Z" fill="#C79C84" opacity="0.32"/>
       
     </g>
   

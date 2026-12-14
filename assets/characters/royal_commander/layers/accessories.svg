@@ -1,40 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="royal_commander_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="royal_commander_skin" x1="0.18" y1="0" x2="0.82" y2="1">
       <stop offset="0%" stop-color="#EED0B7"/>
-      <stop offset="70%" stop-color="#EED0B7"/>
+      <stop offset="62%" stop-color="#EED0B7"/>
       <stop offset="100%" stop-color="#B89389"/>
     </linearGradient>
-    <linearGradient id="royal_commander_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+    <linearGradient id="royal_commander_skinDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B89389"/>
+      <stop offset="100%" stop-color="#9B6E5E"/>
+    </linearGradient>
+    <linearGradient id="royal_commander_hair" x1="0.15" y1="0" x2="0.85" y2="1">
       <stop offset="0%" stop-color="#495275"/>
-      <stop offset="30%" stop-color="#1B1E2E"/>
-      <stop offset="86%" stop-color="#0F101A"/>
+      <stop offset="26%" stop-color="#1B1E2E"/>
+      <stop offset="80%" stop-color="#0F101A"/>
       <stop offset="100%" stop-color="#0F101A"/>
     </linearGradient>
     <linearGradient id="royal_commander_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#172139"/>
-      <stop offset="68%" stop-color="#172139"/>
+      <stop offset="60%" stop-color="#172139"/>
       <stop offset="100%" stop-color="#0E1424"/>
     </linearGradient>
     <linearGradient id="royal_commander_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#481B29"/>
+      <stop offset="68%" stop-color="#481B29"/>
       <stop offset="100%" stop-color="#0E1424"/>
     </linearGradient>
-    <linearGradient id="royal_commander_metal" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="royal_commander_metal" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#8E9BB8"/>
-      <stop offset="45%" stop-color="#3D4559"/>
+      <stop offset="38%" stop-color="#3D4559"/>
+      <stop offset="78%" stop-color="#3D4559"/>
       <stop offset="100%" stop-color="#0E1424"/>
     </linearGradient>
     <linearGradient id="royal_commander_iris" x1="0.5" y1="0" x2="0.5" y2="1">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="22%" stop-color="#6C5B9E"/>
+      <stop offset="26%" stop-color="#6C5B9E"/>
       <stop offset="78%" stop-color="#C2B5EB"/>
       <stop offset="100%" stop-color="#6C5B9E"/>
     </linearGradient>
     <linearGradient id="royal_commander_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8CBE0"/>
-      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="0%" stop-color="#CFD3E2"/>
+      <stop offset="30%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
     <radialGradient id="royal_commander_glow" cx="50%" cy="50%" r="50%">
@@ -42,27 +48,27 @@
       <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="royal_commander_stress" cx="50%" cy="15%" r="85%">
-      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
-      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="royal_commander_stress" cx="50%" cy="10%" r="82%">
+      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_accessories">
     
     <g class="sun-crest">
-      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
-      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
-      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
-      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+      <line x1="307.8" y1="280.0" x2="321.8" y2="280.0" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="306.8" y1="283.9" x2="314.5" y2="288.4" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/><line x1="303.9" y1="286.8" x2="310.9" y2="298.8" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="300.0" y1="287.8" x2="300.0" y2="296.8" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/><line x1="296.1" y1="286.8" x2="289.1" y2="298.8" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="293.2" y1="283.9" x2="285.5" y2="288.4" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/><line x1="292.2" y1="280.0" x2="278.3" y2="280.0" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="293.2" y1="276.1" x2="285.5" y2="271.6" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/><line x1="296.1" y1="273.2" x2="289.1" y2="261.2" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="300.0" y1="272.2" x2="300.0" y2="263.2" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/><line x1="303.9" y1="273.2" x2="310.9" y2="261.2" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="306.8" y1="276.1" x2="314.5" y2="271.6" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="300" cy="280" r="9.9" fill="#481B29" stroke="#1E1626" stroke-width="1.5"/>
+      <circle cx="300" cy="280" r="7.199999999999999" fill="#D8AE50" stroke="#922D39" stroke-width="1.1"/>
+      <circle cx="300" cy="280" r="3" fill="#FFF4D1"/>
     </g>
   
-      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#royal_commander_metal)" stroke="#1E1626" stroke-width="2.5"/>
-      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#royal_commander_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 212.952 232 Q 235.416 190 269.112 214 Z" fill="url(#royal_commander_metal)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 387.048 232 Q 364.584 190 330.888 214 Z" fill="url(#royal_commander_metal)" stroke="#1E1626" stroke-width="2.2"/>
     
-      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
-      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
-      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+      <line x1="252.12" y1="386" x2="206.76" y2="651" stroke="#2A2636" stroke-width="8" stroke-linecap="round"/>
+      <line x1="252.12" y1="386" x2="206.76" y2="651" stroke="#D8AE50" stroke-width="2.0" stroke-linecap="round"/>
+      <line x1="239.52" y1="378" x2="264.72" y2="396" stroke="#D8AE50" stroke-width="4.5" stroke-linecap="round"/>
     
   </g>
 </svg>

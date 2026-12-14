@@ -46,18 +46,24 @@ const PROPS = [
   "prop_royal_statue",
 ];
 
-// Launch vite preview on port 4176
-const server = spawn("npx.cmd", ["vite", "preview", "--port", "4176", "--strictPort"], {
+// Launch vite preview directly via Node on port 4176 and poll until ready
+const viteBin = path.join(ROOT, "node_modules/vite/bin/vite.js");
+const server = spawn(process.execPath, [viteBin, "preview", "--port", "4176", "--strictPort", "--host", "127.0.0.1"], {
   cwd: ROOT,
   stdio: "ignore",
-  shell: true,
 });
 
-await new Promise((r) => setTimeout(r, 2500));
+for (let i = 0; i < 40; i++) {
+  try {
+    const r = await fetch("http://127.0.0.1:4176/");
+    if (r.ok) break;
+  } catch {}
+  await new Promise((r) => setTimeout(r, 400));
+}
 
 const browser = await chromium.launch({
   executablePath: CHROME,
-  args: ["--no-sandbox", "--use-gl=angle", "--use-angle=swiftshader-webgl", "--enable-webgl"],
+  args: ["--no-sandbox", "--use-gl=angle", "--use-angle=d3d11", "--enable-webgl"],
 });
 const page = await browser.newPage({ viewport: { width: 760, height: 1000 } });
 
@@ -69,7 +75,7 @@ page.on("console", (msg) => {
 
 // 1. Capture full interactive gallery UI screenshot first
 await page.setViewportSize({ width: 1440, height: 900 });
-await page.goto("http://localhost:4176/?mode=environment&env=royal_nursery", { waitUntil: "networkidle" });
+await page.goto("http://127.0.0.1:4176/?mode=environment&env=royal_nursery", { waitUntil: "networkidle" });
 await page.waitForTimeout(3200);
 await page.screenshot({ path: path.join(ROOT, "previews", "interactive_gallery_ui.png") });
 console.log("Captured interactive_gallery_ui.png");
@@ -77,7 +83,7 @@ console.log("Captured interactive_gallery_ui.png");
 // 2. Capture each Environment (stageOnly 9:16)
 await page.setViewportSize({ width: 540, height: 960 });
 for (const env of ENVS) {
-  await page.goto(`http://localhost:4176/?mode=environment&env=${env}&stageOnly=1`, { waitUntil: "networkidle" });
+  await page.goto(`http://127.0.0.1:4176/?mode=environment&env=${env}&stageOnly=1`, { waitUntil: "networkidle" });
   await page.waitForTimeout(1900);
   const out = path.join(ROOT, "previews", "environments", `${env}.png`);
   await page.screenshot({ path: out });
@@ -88,7 +94,7 @@ for (const env of ENVS) {
 await page.setViewportSize({ width: 540, height: 720 });
 for (const prop of PROPS) {
   const url = encodeURIComponent(`/assets/props/${prop}.glb`);
-  await page.goto(`http://localhost:4176/?mode=prop&prop=${url}&preset=royal_golden_morning&stageOnly=1`, { waitUntil: "networkidle" });
+  await page.goto(`http://127.0.0.1:4176/?mode=prop&prop=${url}&preset=royal_golden_morning&stageOnly=1`, { waitUntil: "networkidle" });
   await page.waitForTimeout(1800);
   const out = path.join(ROOT, "previews", "props", `${prop}.png`);
   await page.screenshot({ path: out });

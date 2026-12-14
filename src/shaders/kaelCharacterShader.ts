@@ -1,24 +1,24 @@
 /**
- * Custom 2.5D Character Cel-Lighting & Rim-Shadow Shader for KAEL.
- * Combines:
- *  - Directional key-light side gradient (with optional normal/shading mask)
- *  - Chromatic shadow tinting (never grey/black crush)
- *  - Cast shadow reception with readability floor (faces remain clear in night/dark scenes)
- *  - Crisp inner-edge silhouette rim light (detects alpha boundary inward, zero outer box halo)
- *  - Gold metallic highlight lift & supernatural eye/aura glow support
+ * Custom 2.5D Character Cel-Lighting & Rim-Shadow Shader for KAEL (Phase 0.5).
+ * Upgrades:
+ *  - Natural skin-tone protection (prevents purple/grey mud in shadows)
+ *  - Smooth 3-band anime cel shading (lit -> mid -> shadow) aligned with key light
+ *  - Crisp metallic gold specular response & material-specific cloth contrast
+ *  - Clean inner silhouette rim light (zero outer card halo)
+ *  - Supernatural glow hook reserved for Kael magic moments
  */
 import * as THREE from "three";
 import { LFB_SHADOW_CAPTURE } from "./kaelWorldShader";
 
 export const KAEL_CHAR_GLOBAL_UNIFORMS = {
-  uCharTint: { value: new THREE.Vector3(1.0, 0.97, 0.94) },
-  uCharShadowTint: { value: new THREE.Vector3(0.68, 0.66, 0.86) },
-  uCharShadeFloor: { value: 0.78 },
-  uCharHeadGrad: { value: 0.22 },
-  uCharBodyGrad: { value: 0.28 },
-  uCharRimCol: { value: new THREE.Vector3(1.15, 0.88, 0.42) },
-  uCharRimStrength: { value: 0.45 },
-  uCharRimPower: { value: 2.5 },
+  uCharTint: { value: new THREE.Vector3(1.0, 0.98, 0.95) },
+  uCharShadowTint: { value: new THREE.Vector3(0.84, 0.85, 0.92) },
+  uCharShadeFloor: { value: 0.84 },
+  uCharHeadGrad: { value: 0.16 },
+  uCharBodyGrad: { value: 0.22 },
+  uCharRimCol: { value: new THREE.Vector3(1.05, 0.90, 0.62) },
+  uCharRimStrength: { value: 0.34 },
+  uCharRimPower: { value: 2.6 },
   uCharPx: { value: 1.0 },
 };
 
@@ -41,62 +41,72 @@ uniform float uFlipFacing;
 
 const CHAR_LIGHT_FRAG = /* glsl */ `
 vec3 baseCol = diffuseColor.rgb;
-// Normalize tint brightness slightly so skin/ivory stay readable across light presets
-float tintLum = max( dot( uCharTint, vec3( 0.2126, 0.7152, 0.0722 ) ), 0.25 );
-vec3 normTint = mix( uCharTint, uCharTint / pow( tintLum, 0.55 ), 0.65 );
-vec3 outgoingLight = baseCol * normTint;
+
+// White-balance-safe tint normalization so skin and Warm Ivory stay natural
+float tintLum = max( dot( uCharTint, vec3( 0.2126, 0.7152, 0.0722 ) ), 0.35 );
+vec3 normTint = mix( uCharTint, uCharTint / pow( tintLum, 0.65 ), 0.72 );
+
+// Detect warm skin & pale porcelain pixels to prevent muddy purple/grey contamination
+float skinMask = smoothstep( 0.04, 0.18, baseCol.r - baseCol.b )
+               * smoothstep( 0.01, 0.10, baseCol.r - baseCol.g )
+               * smoothstep( 0.22, 0.45, baseCol.r );
+vec3 safeTint = mix( normTint, mix( vec3( 1.0 ), normTint, 0.48 ), skinMask );
+vec3 outgoingLight = baseCol * safeTint;
 
 #if NUM_DIR_LIGHTS > 0
 {
   vec3 sunV = normalize( directionalLights[ 0 ].direction );
-  // Horizontal light alignment on the 2D card (+1 = sun on screen right, -1 = left)
   float side = sign( sunV.x ) * smoothstep( 0.0, 0.35, abs( sunV.x ) );
-  // Vertical zone split: head (~upper 36% of character card) vs body
-  float headZone = smoothstep( 0.60, 0.68, vMapUv.y );
-  float halfW = mix( 0.22, 0.18, headZone );
+  float headZone = smoothstep( 0.62, 0.72, vMapUv.y );
+  float halfW = mix( 0.22, 0.16, headZone );
   float cardX = clamp( ( vMapUv.x - 0.5 ) / halfW, -1.0, 1.0 ) * ( uFlipFacing < 0.0 ? -1.0 : 1.0 );
-  float lightAlign = cardX * side; // +1 on sun-facing side, -1 on shadow side
+  float lightAlign = cardX * side;
 
   float gradAmt = mix( uCharBodyGrad, uCharHeadGrad, headZone );
-  float farMask = smoothstep( -0.18, 0.88, -lightAlign );
-  float celStep = smoothstep( -0.25, 0.15, -lightAlign ) * 0.45 + farMask * 0.55;
+  // 3-level cel shading step: crisp highlight, clean midtone, soft shadow edge
+  float midStep = smoothstep( -0.10, 0.18, -lightAlign );
+  float deepStep = smoothstep( 0.32, 0.72, -lightAlign );
+  float celFactor = midStep * 0.42 + deepStep * 0.58;
 
-  // Apply chromatic shadow tint rather than desaturating
-  vec3 formTint = mix( vec3( 1.0 ), uCharShadowTint, celStep * gradAmt * 1.45 );
-  float shadeDarken = 1.0 - gradAmt * 0.58 * celStep;
+  // Skin shadows shift subtly warm-peach/rose instead of purple/grey
+  vec3 skinShadowCol = vec3( 0.94, 0.82, 0.80 );
+  vec3 effectiveShadowTint = mix( uCharShadowTint, mix( skinShadowCol, uCharShadowTint, 0.28 ), skinMask );
 
-  // Gold metallic warmth preservation (detect warm high-chroma gold hues)
-  float goldness = smoothstep( 0.12, 0.35, baseCol.r - baseCol.b ) * smoothstep( 0.18, 0.45, baseCol.g );
-  float goldSpec = goldness * uGoldLift * smoothstep( 0.05, 0.85, lightAlign );
+  vec3 formTint = mix( vec3( 1.0 ), effectiveShadowTint, celFactor * gradAmt * 1.2 );
+  float shadeDarken = 1.0 - gradAmt * 0.42 * celFactor;
 
-  // Cast shadow reception with readability floor
-  float shadowFactor = mix( uCharShadeFloor, 1.0, sunVis );
-  vec3 castTint = mix( uCharShadowTint * 0.92, vec3( 1.0 ), sunVis );
+  // Material-specific metallic gold highlight response
+  float goldness = smoothstep( 0.14, 0.36, baseCol.r - baseCol.b ) * smoothstep( 0.20, 0.48, baseCol.g ) * ( 1.0 - skinMask );
+  float goldSpec = goldness * uGoldLift * smoothstep( 0.0, 0.82, lightAlign );
 
-  outgoingLight *= formTint * shadeDarken * shadowFactor * castTint;
-  outgoingLight += baseCol * vec3( 1.25, 1.05, 0.55 ) * goldSpec;
+  // Cast shadow reception with readability floor (single clean blend, never double-multiplied)
+  float effFloor = mix( uCharShadeFloor, max( uCharShadeFloor, 0.82 ), skinMask );
+  float shadowFactor = mix( effFloor, 1.0, sunVis );
 
-  // Top-of-head & shoulder subtle zenith catchlight
-  float topBoost = 1.0 + 0.06 * smoothstep( 0.55, 0.95, vMapUv.y ) * max( sunV.y, 0.0 );
+  outgoingLight *= formTint * shadeDarken * shadowFactor;
+  outgoingLight += baseCol * vec3( 1.25, 1.05, 0.52 ) * goldSpec;
+
+  // Subtle zenith key catchlight on hair crown & shoulders
+  float topBoost = 1.0 + 0.05 * smoothstep( 0.62, 0.95, vMapUv.y ) * max( sunV.y, 0.0 );
   outgoingLight *= topBoost;
 
   #ifdef USE_MAP
   {
-    // Crisp INNER silhouette rim light toward key/rim direction (zero outer halo)
+    // Crisp INNER silhouette rim light (never leaks outside alpha boundary)
     float sl = length( sunV.xy );
     vec2 dir2 = sl > 1e-4 ? sunV.xy / sl : vec2( 0.7, 0.7 );
-    vec2 stepUv = ( 2.4 * uCharPx ) * ( dir2.x * dFdx( vMapUv ) + dir2.y * dFdy( vMapUv ) );
+    vec2 stepUv = ( 2.0 * uCharPx ) * ( dir2.x * dFdx( vMapUv ) + dir2.y * dFdy( vMapUv ) );
     float outsideAlpha = texture2D( map, clamp( vMapUv + stepUv, 0.0, 1.0 ) ).a;
     float innerEdge = smoothstep( 0.65, 0.15, outsideAlpha );
     float rimMask = pow( innerEdge, max( 0.5, 3.0 - uCharRimPower ) ) * smoothstep( 0.05, 0.45, sl + 0.25 );
     float rimVis = mix( 0.45, 1.0, sunVis );
-    outgoingLight += uCharRimCol * uCharRimStrength * rimMask * rimVis;
+    outgoingLight += uCharRimCol * uCharRimStrength * rimMask * rimVis * ( 1.0 - skinMask * 0.35 );
   }
   #endif
 }
 #endif
 
-// Optional supernatural eye/aura glow (triggers HDR bloom when > 1.0)
+// Supernatural eye/aura glow (triggers HDR bloom when > 1.0)
 outgoingLight += uGlowColor * uGlowStrength;
 `;
 
@@ -119,7 +129,7 @@ export function createKaelCharacterMaterial(opts: KaelCharMaterialOptions): THRE
   const perMatUniforms = {
     uGlowColor: { value: new THREE.Color(opts.glowColor ?? "#D8AE50") },
     uGlowStrength: { value: opts.glowStrength ?? 0.0 },
-    uGoldLift: { value: opts.goldLift ?? 0.35 },
+    uGoldLift: { value: opts.goldLift ?? 0.38 },
     uFlipFacing: { value: 1.0 },
   };
   mat.userData.kaelUniforms = perMatUniforms;
@@ -134,6 +144,6 @@ export function createKaelCharacterMaterial(opts: KaelCharMaterialOptions): THRE
         CHAR_LIGHT_FRAG
       );
   };
-  mat.customProgramCacheKey = () => "kaelCharShader_v1";
+  mat.customProgramCacheKey = () => "kaelCharShader_v2";
   return mat;
 }

@@ -1,10 +1,9 @@
 /**
- * Unified 3D Lighting Rig & Sky Dome Controller for KAEL.
- * Applies any of the 8 lighting presets consistently to:
- *  - Three.js directional key + fill + rim + hemisphere lights
- *  - Sky gradient dome & horizon fog
- *  - KAEL_WORLD_UNIFORMS (world two-tone shader)
- *  - KAEL_CHAR_GLOBAL_UNIFORMS (character 2.5D shader)
+ * Unified 3D Lighting Rig & Sky Dome Controller for KAEL (Phase 0.5).
+ * Features:
+ *  - Tightened directional shadow frustum for crisp character silhouette & furniture shadows
+ *  - Calibrated shadow bias to prevent shadow acne and peter-panning
+ *  - Clean camera-relative or scene-coherent sun placement
  */
 import * as THREE from "three";
 import { LIGHTING_PRESETS, type LightingPresetId, type KaelLightingPreset } from "./presets";
@@ -48,31 +47,31 @@ export class KaelLightingRig {
   constructor(shadowMapSize = 2048) {
     this.group.name = "KaelLightingRig";
 
-    this.keyLight = new THREE.DirectionalLight("#FFD796", 3.2);
+    this.keyLight = new THREE.DirectionalLight("#FFE2AE", 3.1);
     this.keyLight.castShadow = true;
     this.keyLight.shadow.mapSize.set(shadowMapSize, shadowMapSize);
     this.keyLight.shadow.camera.near = 0.5;
-    this.keyLight.shadow.camera.far = 80;
-    const d = 14;
+    this.keyLight.shadow.camera.far = 65;
+    const d = 8.5;
     this.keyLight.shadow.camera.left = -d;
     this.keyLight.shadow.camera.right = d;
     this.keyLight.shadow.camera.top = d;
     this.keyLight.shadow.camera.bottom = -d;
-    this.keyLight.shadow.bias = -0.0004;
-    this.keyLight.shadow.normalBias = 0.025;
+    this.keyLight.shadow.bias = -0.00022;
+    this.keyLight.shadow.normalBias = 0.014;
+    this.keyLight.shadow.radius = 2.2;
     this.group.add(this.keyLight);
     this.group.add(this.keyLight.target);
 
-    this.fillLight = new THREE.DirectionalLight("#B7C9EE", 0.75);
+    this.fillLight = new THREE.DirectionalLight("#C5D7F2", 0.9);
     this.group.add(this.fillLight);
 
-    this.rimLight = new THREE.DirectionalLight("#FFE29A", 1.2);
+    this.rimLight = new THREE.DirectionalLight("#FFE5AD", 1.0);
     this.group.add(this.rimLight);
 
-    this.hemiLight = new THREE.HemisphereLight("#D9E4F7", "#8E7255", 0.65);
+    this.hemiLight = new THREE.HemisphereLight("#E3ECFA", "#A68E72", 0.72);
     this.group.add(this.hemiLight);
 
-    // Optional warm interior/candle accent light (modulated deterministically in candlelit/burning presets)
     this.candlePoint = new THREE.PointLight("#FFAE52", 0, 12, 1.6);
     this.candlePoint.position.set(1.8, 1.4, -1.6);
     this.group.add(this.candlePoint);
@@ -98,18 +97,31 @@ export class KaelLightingRig {
     this.group.add(this.skyMesh);
   }
 
+  /** Dynamically adjust shadow frustum size for tight interiors vs wide exterior cityscapes. */
+  setShadowFrustumHalfSize(halfSize: number) {
+    const cam = this.keyLight.shadow.camera;
+    if (Math.abs(cam.right - halfSize) > 0.1) {
+      cam.left = -halfSize;
+      cam.right = halfSize;
+      cam.top = halfSize;
+      cam.bottom = -halfSize;
+      cam.updateProjectionMatrix();
+    }
+  }
+
   applyPreset(
     presetId: LightingPresetId,
     scene: THREE.Scene,
     cameraPos: THREE.Vector3,
     focusTarget: THREE.Vector3 = new THREE.Vector3(0, 1.0, 0),
     timeSec = 0,
-    shadowIntensity = 1.0
+    shadowIntensity = 1.0,
+    frustumHalfSize = 8.5
   ): KaelLightingPreset {
     const p = LIGHTING_PRESETS[presetId];
     this.currentPreset = p;
+    this.setShadowFrustumHalfSize(frustumHalfSize);
 
-    // Position sun relative to camera view direction for consistent readable key/rim separation
     const fwd = new THREE.Vector3().subVectors(focusTarget, cameraPos).setY(0);
     if (fwd.lengthSq() < 1e-4) fwd.set(0, 0, -1);
     fwd.normalize();
@@ -124,17 +136,17 @@ export class KaelLightingRig {
       .addScaledVector(new THREE.Vector3(0, 1, 0), Math.sin(el))
       .normalize();
 
-    this.keyLight.position.copy(focusTarget).addScaledVector(this.sunDir, 28);
+    this.keyLight.position.copy(focusTarget).addScaledVector(this.sunDir, 22);
     this.keyLight.target.position.copy(focusTarget);
     this.keyLight.color.set(p.sunColor);
     this.keyLight.intensity = p.sunIntensity;
     this.keyLight.castShadow = shadowIntensity > 0.05;
 
-    this.fillLight.position.copy(focusTarget).addScaledVector(right, -14).add(new THREE.Vector3(0, 9, 8));
+    this.fillLight.position.copy(focusTarget).addScaledVector(right, -12).add(new THREE.Vector3(0, 8, 7));
     this.fillLight.color.set(p.fillColor);
     this.fillLight.intensity = p.fillIntensity;
 
-    this.rimLight.position.copy(focusTarget).addScaledVector(fwd, 12).add(new THREE.Vector3(0, 6, 0));
+    this.rimLight.position.copy(focusTarget).addScaledVector(fwd, 10).add(new THREE.Vector3(0, 5.5, 0));
     this.rimLight.color.set(p.rimLightColor);
     this.rimLight.intensity = p.rimLightIntensity;
 
@@ -142,16 +154,14 @@ export class KaelLightingRig {
     this.hemiLight.groundColor.set(p.hemiGround);
     this.hemiLight.intensity = p.hemiIntensity;
 
-    // Deterministic candle flicker for candlelit_bedroom & burning_kingdom
     if (presetId === "candlelit_bedroom" || presetId === "burning_kingdom") {
-      const flicker = 1.0 + 0.12 * Math.sin(timeSec * 9.3) + 0.07 * Math.cos(timeSec * 17.1);
-      this.candlePoint.intensity = (presetId === "burning_kingdom" ? 5.5 : 2.8) * flicker;
-      this.candlePoint.color.set(presetId === "burning_kingdom" ? "#FF5C24" : "#FFB252");
+      const flicker = 1.0 + 0.11 * Math.sin(timeSec * 9.3) + 0.06 * Math.cos(timeSec * 17.1);
+      this.candlePoint.intensity = (presetId === "burning_kingdom" ? 4.8 : 2.6) * flicker;
+      this.candlePoint.color.set(presetId === "burning_kingdom" ? "#FF5C24" : "#FFB459");
     } else {
       this.candlePoint.intensity = 0;
     }
 
-    // Update sky gradient stops
     const stops = p.skyStops;
     untoneColor(stops[0], this.skyMat.uniforms.c0.value);
     untoneColor(stops[1], this.skyMat.uniforms.c1.value);
@@ -161,10 +171,8 @@ export class KaelLightingRig {
     this.skyMat.uniforms.el.value.set(p.skyElevations[0], p.skyElevations[1], p.skyElevations[2], p.skyElevations[3]);
     this.skyMesh.position.copy(cameraPos);
 
-    // Update fog
     scene.fog = new THREE.Fog(untoneColor(p.fogColor), p.fogNear, p.fogFar);
 
-    // Update world two-tone shader uniforms
     KAEL_WORLD_UNIFORMS.uLitCol.value.set(...p.litCol);
     KAEL_WORLD_UNIFORMS.uShadeCol.value.set(...p.shadeCol);
     KAEL_WORLD_UNIFORMS.uShadeLift.value.set(...p.shadeLift);
@@ -174,7 +182,6 @@ export class KaelLightingRig {
     KAEL_WORLD_UNIFORMS.uBounce.value.set(...p.bounce);
     KAEL_WORLD_UNIFORMS.uSat.value = p.worldSat;
 
-    // Update character shader uniforms
     KAEL_CHAR_GLOBAL_UNIFORMS.uCharTint.value.set(...p.charTint);
     KAEL_CHAR_GLOBAL_UNIFORMS.uCharShadowTint.value.set(...p.charShadowTint);
     KAEL_CHAR_GLOBAL_UNIFORMS.uCharShadeFloor.value = THREE.MathUtils.lerp(1.0, p.charShadeFloor, shadowIntensity);

@@ -1,40 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="royal_maid_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="royal_maid_skin" x1="0.18" y1="0" x2="0.82" y2="1">
       <stop offset="0%" stop-color="#EED0B7"/>
-      <stop offset="70%" stop-color="#EED0B7"/>
+      <stop offset="62%" stop-color="#EED0B7"/>
       <stop offset="100%" stop-color="#C79C84"/>
     </linearGradient>
-    <linearGradient id="royal_maid_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+    <linearGradient id="royal_maid_skinDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C79C84"/>
+      <stop offset="100%" stop-color="#9B6E5E"/>
+    </linearGradient>
+    <linearGradient id="royal_maid_hair" x1="0.15" y1="0" x2="0.85" y2="1">
       <stop offset="0%" stop-color="#8D5E4C"/>
-      <stop offset="30%" stop-color="#5E3A2F"/>
-      <stop offset="86%" stop-color="#351E1B"/>
+      <stop offset="26%" stop-color="#5E3A2F"/>
+      <stop offset="80%" stop-color="#351E1B"/>
       <stop offset="100%" stop-color="#351E1B"/>
     </linearGradient>
     <linearGradient id="royal_maid_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#481B29"/>
-      <stop offset="68%" stop-color="#481B29"/>
+      <stop offset="60%" stop-color="#481B29"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
     <linearGradient id="royal_maid_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
-    <linearGradient id="royal_maid_metal" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="royal_maid_metal" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#E0C98F"/>
-      <stop offset="45%" stop-color="#A38A58"/>
+      <stop offset="38%" stop-color="#A38A58"/>
+      <stop offset="78%" stop-color="#A38A58"/>
       <stop offset="100%" stop-color="#2B0F1A"/>
     </linearGradient>
     <linearGradient id="royal_maid_iris" x1="0.5" y1="0" x2="0.5" y2="1">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="22%" stop-color="#87583A"/>
+      <stop offset="26%" stop-color="#87583A"/>
       <stop offset="78%" stop-color="#D4A373"/>
       <stop offset="100%" stop-color="#87583A"/>
     </linearGradient>
     <linearGradient id="royal_maid_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8CBE0"/>
-      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="0%" stop-color="#CFD3E2"/>
+      <stop offset="30%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
     <radialGradient id="royal_maid_glow" cx="50%" cy="50%" r="50%">
@@ -42,27 +48,36 @@
       <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="royal_maid_stress" cx="50%" cy="15%" r="85%">
-      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
-      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="royal_maid_stress" cx="50%" cy="10%" r="82%">
+      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_clothing">
     
       <g id="layer_clothing">
-        <path d="M 274 228 Q 300 276 326 228 Z" fill="#F1E5CB" stroke="#1E1626" stroke-width="2.2"/>
-        <path d="M 268.584 392
-                 C 237.256 552, 221.06400000000002 740, 217.01600000000002 905
-                 Q 300 922 382.984 905
-                 C 378.936 740, 362.744 552, 331.416 392 Z"
-              fill="url(#royal_maid_cloth1)" stroke="#1E1626" stroke-width="2.9"/>
-        <path d="M 273.072 398
-                        C 253.448 572, 246.5664 680, 244.13760000000002 848
-                        Q 300 862 355.8624 848
-                        C 353.4336 680, 346.552 572, 326.928 398 Z"
-                     fill="#F1E5CB" stroke="#1E1626" stroke-width="2.5"/>
-        <rect x="268.2848" y="386" width="63.430400000000006" height="15" rx="4" fill="#20212A" stroke="#1E1626" stroke-width="2.1"/>
+        <!-- Warm ivory linen collar & laced servant corset bodice -->
+               <path d="M 270 204 Q 300 250 330 204 L 322 234 Q 300 254 278 234 Z"
+                     fill="#F1E5CB" stroke="#1E1626" stroke-width="1.9"/>
+               <path d="M 288 264 l 24 14 M 312 264 l -24 14 M 288 292 l 24 14 M 312 292 l -24 14"
+                     stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round" opacity="0.72"/>
+        <!-- Pleated burgundy wool skirt with shadow fold -->
+        <path d="M 265.03499999999997 374
+                 C 233.4 534, 216.75 740, 212.25 908
+                 Q 300 924 387.75 908
+                 C 383.25 740, 366.6 534, 334.96500000000003 374 Z"
+              fill="url(#royal_maid_cloth1)" stroke="#1E1626" stroke-width="2.5"/>
+        <path d="M 265.03499999999997 374 C 234.75 554, 219 740, 214.5 906 L 248.25 914 C 259.5 720, 280.02 534, 281.685 374 Z"
+              fill="#2B0F1A" opacity="0.45"/>
+        <path d="M 270.03 380
+                        C 249.6 554, 242.4 680, 239.7 852
+                        Q 300 868 360.3 852
+                        C 357.6 680, 350.4 554, 329.97 380 Z"
+                     fill="#F1E5CB" stroke="#1E1626" stroke-width="2.2"/>
+               <path d="M 278 484 Q 272 660 266 845" fill="none" stroke="#C9B79A" stroke-width="1.6" opacity="0.65"/>
+               <path d="M 322 484 Q 328 660 334 845" fill="none" stroke="#C9B79A" stroke-width="1.6" opacity="0.65"/>
+        <rect x="264.702" y="368" width="70.59600000000002" height="15" rx="4" fill="#20212A" stroke="#1E1626" stroke-width="1.9"/>
       </g>
     
   </g>

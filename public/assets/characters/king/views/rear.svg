@@ -1,0 +1,245 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
+  
+  <defs>
+    <linearGradient id="king_rear_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="62%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_rear_skinDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B37E5F"/>
+      <stop offset="100%" stop-color="#9B6E5E"/>
+    </linearGradient>
+    <linearGradient id="king_rear_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="26%" stop-color="#D4A64A"/>
+      <stop offset="80%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_rear_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="60%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_rear_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_rear_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="38%" stop-color="#D8AE50"/>
+      <stop offset="78%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_rear_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="26%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_rear_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CFD3E2"/>
+      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_rear_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_rear_stress" cx="50%" cy="10%" r="82%">
+      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+        <g transform="rotate(8 232.14 221)">
+          <path d="M 216.14 225 Q 232.14 206.6 248.14 225
+                   C 248.94 276.8, 244.89 337, 244.64 349
+                   Q 232.14 353.75 219.64 349
+                   C 219.39 337, 215.33999999999997 276.8, 216.14 225 Z"
+                fill="url(#king_rear_cloth1)" stroke="none"/>
+          <path d="M 216.14 225 C 215.33999999999997 276.8, 219.39 337, 219.64 345"
+                fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M 248.14 225 C 248.94 276.8, 244.89 337, 244.64 345"
+                fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <g transform="rotate(8 232.14 221) rotate(-10 232.14 345)">
+          <circle cx="232.14" cy="345" r="11.75" fill="url(#king_rear_cloth1)"/>
+          <path d="M 219.64 345 C 220.64 393.6, 221.94 453, 222.14 453
+                   L 242.14 453 C 242.33999999999997 453, 243.64 393.6, 244.64 345 Z"
+                fill="url(#king_rear_cloth1)" stroke="none"/>
+          <path d="M 219.64 345 C 220.64 393.6, 221.94 453, 222.14 453
+                   L 242.14 453 C 242.33999999999997 453, 243.64 393.6, 244.64 345"
+                fill="none" stroke="#1E1626" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+          
+        </g>
+        <g transform="rotate(8 232.14 221) rotate(-10 232.14 345)">
+          
+    <g>
+      <path d="M 225.14 450
+               C 222.14 460, 220.14 472, 227.14 479
+               Q 231.14 482 235.14 478
+               C 241.14 474, 242.14 461, 239.14 450 Z"
+            fill="url(#king_rear_skin)" stroke="#1E1626" stroke-width="1.7" stroke-linejoin="round"/>
+      <!-- Thumb & finger crease ticks -->
+      <path d="M 239.14 457 q 5 6 2 11" fill="none" stroke="#1E1626" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M 230.14 468 l 0 9 M 234.14 468 l 1 8" stroke="#1E1626" stroke-width="1.0" opacity="0.6" stroke-linecap="round"/>
+    </g>
+  
+        </g>
+        
+        <g transform="rotate(-8 367.86 221)">
+          <path d="M 351.86 225 Q 367.86 206.6 383.86 225
+                   C 384.66 276.8, 380.61 337, 380.36 349
+                   Q 367.86 353.75 355.36 349
+                   C 355.11 337, 351.06 276.8, 351.86 225 Z"
+                fill="url(#king_rear_cloth1)" stroke="none"/>
+          <path d="M 351.86 225 C 351.06 276.8, 355.11 337, 355.36 345"
+                fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M 383.86 225 C 384.66 276.8, 380.61 337, 380.36 345"
+                fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <g transform="rotate(-8 367.86 221) rotate(10 367.86 345)">
+          <circle cx="367.86" cy="345" r="11.75" fill="url(#king_rear_cloth1)"/>
+          <path d="M 355.36 345 C 356.36 393.6, 357.66 453, 357.86 453
+                   L 377.86 453 C 378.06 453, 379.36 393.6, 380.36 345 Z"
+                fill="url(#king_rear_cloth1)" stroke="none"/>
+          <path d="M 355.36 345 C 356.36 393.6, 357.66 453, 357.86 453
+                   L 377.86 453 C 378.06 453, 379.36 393.6, 380.36 345"
+                fill="none" stroke="#1E1626" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+          
+        </g>
+        <g transform="rotate(-8 367.86 221) rotate(10 367.86 345)">
+          
+    <g>
+      <path d="M 360.86 450
+               C 357.86 460, 355.86 472, 362.86 479
+               Q 366.86 482 370.86 478
+               C 376.86 474, 377.86 461, 374.86 450 Z"
+            fill="url(#king_rear_skin)" stroke="#1E1626" stroke-width="1.7" stroke-linejoin="round"/>
+      <!-- Thumb & finger crease ticks -->
+      <path d="M 360.86 457 q -5 6 -2 11" fill="none" stroke="#1E1626" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M 365.86 468 l 0 9 M 369.86 468 l 1 8" stroke="#1E1626" stroke-width="1.0" opacity="0.6" stroke-linecap="round"/>
+    </g>
+  
+        </g>
+        
+        <g transform="rotate(-3 276.48 456)">
+          <path d="M 252.48000000000002 456 C 249.60000000000002 553.2, 256.68 672, 258.48 672
+                   L 294.48 672 C 296.28000000000003 672, 303.36 553.2, 300.48 456 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 276.48 456) rotate(3 276.48 672)">
+          <path d="M 258.48 666 C 255.24 750.48, 263.52000000000004 890, 264.78000000000003 890
+                   L 288.18 890 C 289.44 890, 297.72 750.48, 294.48 666 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+          <!-- Knee guard / boot cuff line -->
+          <path d="M 259.38 686 Q 276.48 692 293.58000000000004 686" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.65"/>
+        </g>
+        <g transform="rotate(-3 276.48 456) rotate(3 276.48 672)">
+          <path d="M 264.78000000000003 886
+                   L 247.48000000000002 901
+                   Q 244.48000000000002 914 290.48 912
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 323.52 456)">
+          <path d="M 299.52 456 C 296.64 553.2, 303.71999999999997 672, 305.52 672
+                   L 341.52 672 C 343.32 672, 350.4 553.2, 347.52 456 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 323.52 456) rotate(2 323.52 672)">
+          <path d="M 305.52 666 C 302.28 750.48, 310.56 890, 311.82 890
+                   L 335.21999999999997 890 C 336.47999999999996 890, 344.76 750.48, 341.52 666 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+          <!-- Knee guard / boot cuff line -->
+          <path d="M 306.41999999999996 686 Q 323.52 692 340.62 686" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.65"/>
+        </g>
+        <g transform="rotate(3 323.52 456) rotate(2 323.52 672)">
+          <path d="M 311.82 886
+                   L 352.52 901
+                   Q 355.52 914 309.52 912
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        <g id="layer_neck"><path d="M 283.5 148 L 316.5 148 L 321.45 218 L 278.55 218 Z" fill="url(#king_rear_skin)" stroke="#1E1626" stroke-width="2.0"/></g>
+    <g id="layer_torso">
+      <path d="M 274 196
+               Q 243.84 200 222 216
+               C 225.12 266, 250.07999999999998 338, 252 374
+               C 246.8 409, 244 441, 244 456
+               L 356 456
+               C 356 441, 353.2 409, 348 374
+               C 349.92 338, 374.88 266, 378 216
+               Q 356.15999999999997 200 326 196 Z"
+            fill="url(#king_rear_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <!-- Sculpted breastplate with beveled chest planes -->
+               <path d="M 228.24 212 L 371.76 212
+                        C 365.52 276, 346.08 374, 346.08 374
+                        L 253.92000000000002 374
+                        C 253.92000000000002 374, 234.48000000000002 276, 228.24 212 Z"
+                     fill="url(#king_rear_metal)" stroke="#1E1626" stroke-width="2.4"/>
+               <path d="M 300 220 L 300 368" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+               <path d="M 255.84 382 L 237.28 591 Q 300 606 362.72 591 L 344.16 382 Z"
+                     fill="url(#king_rear_cloth2)" stroke="#1E1626" stroke-width="2.4"/>
+        <rect x="250.07999999999998" y="366" width="99.84" height="17" rx="4" fill="url(#king_rear_metal)" stroke="#1E1626" stroke-width="2.1"/>
+      </g>
+    
+        <g transform="rotate(0 300 156)">
+    <g id="layer_head">
+      
+      
+      <path d="<ellipse cx="300" cy="110" rx="42.239999999999995" ry="52.64" fill="url(#king_rear_skin)" stroke="#1E1626" stroke-width="2.4"/>" fill="url(#king_rear_skin)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+      
+      
+      
+      
+      
+      
+    </g>
+  
+      <path d="M 245.44 98 C 238.4 166, 248.08 229, 263.92 256
+               L 282 242 L 300 262 L 318 242 L 336.08 256
+               C 351.92 229, 361.6 166, 354.56 98
+               C 344 51.279999999999994, 256 51.279999999999994, 245.44 98 Z"
+            fill="url(#king_rear_hair)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <g id="layer_crown">
+        <path d="M 260 69.19999999999999 L 266 42.31999999999999 L 284 59.120000000000005 L 300 34.480000000000004 L 316 59.120000000000005 L 334 42.31999999999999 L 340 69.19999999999999 Z"
+              fill="url(#king_rear_metal)" stroke="#1E1626" stroke-width="2.3" stroke-linejoin="round"/>
+        <circle cx="300" cy="56.879999999999995" r="5.5" fill="#922D39" stroke="#1E1626" stroke-width="1.6"/>
+      </g>
+    </g>
+        
+      <g id="layer_cape">
+        <path d="M 226.68 198
+                 C 166.36 388, 150.36 784, 162.36 944
+                 Q 300 962 437.64 944
+                 C 449.64 784, 433.64 388, 373.32 198 Z"
+              fill="#842230" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <!-- Drapery fold shading lines -->
+        <path d="M 272 268 Q 258 548 248 920" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.45"/>
+        <path d="M 328 268 Q 342 548 352 920" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.45"/>
+        <path d="M 166.36 932 Q 300 950 433.64 932" fill="none" stroke="#D8AE50" stroke-width="3.5" opacity="0.88"/>
+      </g>
+    
+        
+      <path d="M 203.28 232 Q 228.24 190 265.68 214 Z" fill="url(#king_rear_metal)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 396.72 232 Q 371.76 190 334.32 214 Z" fill="url(#king_rear_metal)" stroke="#1E1626" stroke-width="2.2"/>
+    
+      <line x1="246.8" y1="386" x2="196.39999999999998" y2="651" stroke="#2A2636" stroke-width="8" stroke-linecap="round"/>
+      <line x1="246.8" y1="386" x2="196.39999999999998" y2="651" stroke="#D8AE50" stroke-width="2.0" stroke-linecap="round"/>
+      <line x1="232.8" y1="378" x2="260.8" y2="396" stroke="#D8AE50" stroke-width="4.5" stroke-linecap="round"/>
+    
+      
+  </g>
+</svg>

@@ -278,7 +278,8 @@ export const StageInner: React.FC<Omit<KaelStageProps, "width" | "height" | "can
 
     const effPresetId = sceneVariant ? VARIANT_TO_LIGHTING[sceneVariant] : lightingPreset;
     const lookTarget = new THREE.Vector3(0, 1.0, 0);
-    const preset = rig.applyPreset(effPresetId, scene, cam.position, lookTarget, tSec, shadowIntensity);
+    const frustumHalf = mode === "environment" && (environmentId === "sun_kingdom_city" || environmentId === "battlefield_forest" || environmentId === "escape_road_skyline") ? 20 : 8.5;
+    const preset = rig.applyPreset(effPresetId, scene, cam.position, lookTarget, tSec, shadowIntensity, frustumHalf);
 
     if (transparentBg) {
       rig.skyMesh.visible = false;
@@ -307,12 +308,13 @@ export const StageInner: React.FC<Omit<KaelStageProps, "width" | "height" | "can
       );
       if (a.attachToActorIndex !== undefined && actorRigsRef.current[a.attachToActorIndex]) {
         const holder = actorRigsRef.current[a.attachToActorIndex];
-        const anchor = holder.getCradleAnchorPosition(cam.position);
+        const attach = holder.getCradleAttachment(cam.position);
         charRig.root.position.set(
-          anchor.x + a.position[0],
-          anchor.y + a.position[1] + evaluated.rootOffset[1],
-          anchor.z + a.position[2]
+          attach.position.x + a.position[0],
+          attach.position.y + a.position[1] + evaluated.rootOffset[1],
+          attach.position.z + a.position[2]
         );
+        evaluated.pose.torsoTiltDeg = attach.infantTiltDeg;
       } else {
         charRig.root.position.set(
           a.position[0] + evaluated.rootOffset[0],

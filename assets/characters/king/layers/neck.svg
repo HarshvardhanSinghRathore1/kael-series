@@ -1,40 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
   
   <defs>
-    <linearGradient id="king_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="king_skin" x1="0.18" y1="0" x2="0.82" y2="1">
       <stop offset="0%" stop-color="#DFB08C"/>
-      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="62%" stop-color="#DFB08C"/>
       <stop offset="100%" stop-color="#B37E5F"/>
     </linearGradient>
-    <linearGradient id="king_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+    <linearGradient id="king_skinDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B37E5F"/>
+      <stop offset="100%" stop-color="#9B6E5E"/>
+    </linearGradient>
+    <linearGradient id="king_hair" x1="0.15" y1="0" x2="0.85" y2="1">
       <stop offset="0%" stop-color="#F7DC8C"/>
-      <stop offset="30%" stop-color="#D4A64A"/>
-      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="26%" stop-color="#D4A64A"/>
+      <stop offset="80%" stop-color="#8A611C"/>
       <stop offset="100%" stop-color="#8A611C"/>
     </linearGradient>
     <linearGradient id="king_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#922D39"/>
-      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="60%" stop-color="#922D39"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
     <linearGradient id="king_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
-    <linearGradient id="king_metal" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="king_metal" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#FFF1C1"/>
-      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="38%" stop-color="#D8AE50"/>
+      <stop offset="78%" stop-color="#D8AE50"/>
       <stop offset="100%" stop-color="#481B29"/>
     </linearGradient>
     <linearGradient id="king_iris" x1="0.5" y1="0" x2="0.5" y2="1">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="26%" stop-color="#E0A832"/>
       <stop offset="78%" stop-color="#FFF6D1"/>
       <stop offset="100%" stop-color="#E0A832"/>
     </linearGradient>
     <linearGradient id="king_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8CBE0"/>
-      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="0%" stop-color="#CFD3E2"/>
+      <stop offset="30%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
     <radialGradient id="king_glow" cx="50%" cy="50%" r="50%">
@@ -42,18 +48,27 @@
       <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="king_stress" cx="50%" cy="15%" r="85%">
-      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
-      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="king_stress" cx="50%" cy="10%" r="82%">
+      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_neck">
     
     <g id="layer_neck">
-      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
-            fill="url(#king_skin)" stroke="#1E1626" stroke-width="2.5"/>
-      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+      <path d="M 283.5 148
+               C 283.83 178, 276.075 202, 262.875 218
+               Q 300 232 337.125 218
+               C 323.925 202, 316.17 178, 316.5 148 Z"
+            fill="url(#king_skin)" stroke="none"/>
+      <path d="M 283.5 160 C 283.83 178, 276.075 202, 262.875 218" fill="none" stroke="#1E1626" stroke-width="2.0" stroke-linecap="round"/>
+      <path d="M 316.5 160 C 316.17 178, 323.925 202, 337.125 218" fill="none" stroke="#1E1626" stroke-width="2.0" stroke-linecap="round"/>
+      <!-- Chin cast shadow crescent across upper neck -->
+      <path d="M 283.5 158 Q 300 184 316.5 158 L 316.5 182 Q 300 195 283.5 182 Z" fill="#B37E5F" opacity="0.54"/>
+      <!-- Subtle collarbone hints -->
+      <path d="M 279 210 Q 292 215 298 213" fill="none" stroke="#B37E5F" stroke-width="1.35" opacity="0.72" stroke-linecap="round"/>
+      <path d="M 321 210 Q 308 215 302 213" fill="none" stroke="#B37E5F" stroke-width="1.35" opacity="0.72" stroke-linecap="round"/>
     </g>
   
   </g>

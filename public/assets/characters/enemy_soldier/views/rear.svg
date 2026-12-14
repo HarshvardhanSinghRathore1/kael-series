@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
+  
+  <defs>
+    <linearGradient id="enemy_soldier_rear_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+      <stop offset="0%" stop-color="#BA8765"/>
+      <stop offset="62%" stop-color="#BA8765"/>
+      <stop offset="100%" stop-color="#825743"/>
+    </linearGradient>
+    <linearGradient id="enemy_soldier_rear_skinDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#825743"/>
+      <stop offset="100%" stop-color="#9B6E5E"/>
+    </linearGradient>
+    <linearGradient id="enemy_soldier_rear_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#3C4052"/>
+      <stop offset="26%" stop-color="#20212A"/>
+      <stop offset="80%" stop-color="#121318"/>
+      <stop offset="100%" stop-color="#121318"/>
+    </linearGradient>
+    <linearGradient id="enemy_soldier_rear_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#20212A"/>
+      <stop offset="60%" stop-color="#20212A"/>
+      <stop offset="100%" stop-color="#12131A"/>
+    </linearGradient>
+    <linearGradient id="enemy_soldier_rear_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#30234D"/>
+      <stop offset="68%" stop-color="#30234D"/>
+      <stop offset="100%" stop-color="#12131A"/>
+    </linearGradient>
+    <linearGradient id="enemy_soldier_rear_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#70778C"/>
+      <stop offset="38%" stop-color="#3B3F4D"/>
+      <stop offset="78%" stop-color="#3B3F4D"/>
+      <stop offset="100%" stop-color="#12131A"/>
+    </linearGradient>
+    <linearGradient id="enemy_soldier_rear_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#16121C"/>
+      <stop offset="26%" stop-color="#B8353F"/>
+      <stop offset="78%" stop-color="#FF8070"/>
+      <stop offset="100%" stop-color="#B8353F"/>
+    </linearGradient>
+    <linearGradient id="enemy_soldier_rear_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CFD3E2"/>
+      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="enemy_soldier_rear_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="enemy_soldier_rear_stress" cx="50%" cy="10%" r="82%">
+      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+        <g transform="rotate(8 232.14 221)">
+          <path d="M 216.14 225 Q 232.14 206.6 248.14 225
+                   C 248.94 276.8, 244.89 337, 244.64 349
+                   Q 232.14 353.75 219.64 349
+                   C 219.39 337, 215.33999999999997 276.8, 216.14 225 Z"
+                fill="url(#enemy_soldier_rear_metal)" stroke="none"/>
+          <path d="M 216.14 225 C 215.33999999999997 276.8, 219.39 337, 219.64 345"
+                fill="none" stroke="#16121C" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M 248.14 225 C 248.94 276.8, 244.89 337, 244.64 345"
+                fill="none" stroke="#16121C" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <g transform="rotate(8 232.14 221) rotate(-10 232.14 345)">
+          <circle cx="232.14" cy="345" r="11.75" fill="url(#enemy_soldier_rear_metal)"/>
+          <path d="M 219.64 345 C 220.64 393.6, 221.94 453, 222.14 453
+                   L 242.14 453 C 242.33999999999997 453, 243.64 393.6, 244.64 345 Z"
+                fill="url(#enemy_soldier_rear_metal)" stroke="none"/>
+          <path d="M 219.64 345 C 220.64 393.6, 221.94 453, 222.14 453
+                   L 242.14 453 C 242.33999999999997 453, 243.64 393.6, 244.64 345"
+                fill="none" stroke="#16121C" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+          
+        </g>
+        <g transform="rotate(8 232.14 221) rotate(-10 232.14 345)">
+          
+      <path d="M 224.14 451 C 221.14 462, 225.14 472, 232.14 472
+               C 240.14 472, 243.14 462, 240.14 451 Z"
+            fill="url(#enemy_soldier_rear_skin)" stroke="#16121C" stroke-width="1.8"/>
+      <path d="M 228.14 462 l 8 0" stroke="#16121C" stroke-width="1.2" opacity="0.65"/>
+    
+        </g>
+        
+        <g transform="rotate(-8 367.86 221)">
+          <path d="M 351.86 225 Q 367.86 206.6 383.86 225
+                   C 384.66 276.8, 380.61 337, 380.36 349
+                   Q 367.86 353.75 355.36 349
+                   C 355.11 337, 351.06 276.8, 351.86 225 Z"
+                fill="url(#enemy_soldier_rear_metal)" stroke="none"/>
+          <path d="M 351.86 225 C 351.06 276.8, 355.11 337, 355.36 345"
+                fill="none" stroke="#16121C" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M 383.86 225 C 384.66 276.8, 380.61 337, 380.36 345"
+                fill="none" stroke="#16121C" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <g transform="rotate(-8 367.86 221) rotate(10 367.86 345)">
+          <circle cx="367.86" cy="345" r="11.75" fill="url(#enemy_soldier_rear_metal)"/>
+          <path d="M 355.36 345 C 356.36 393.6, 357.66 453, 357.86 453
+                   L 377.86 453 C 378.06 453, 379.36 393.6, 380.36 345 Z"
+                fill="url(#enemy_soldier_rear_metal)" stroke="none"/>
+          <path d="M 355.36 345 C 356.36 393.6, 357.66 453, 357.86 453
+                   L 377.86 453 C 378.06 453, 379.36 393.6, 380.36 345"
+                fill="none" stroke="#16121C" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+          
+        </g>
+        <g transform="rotate(-8 367.86 221) rotate(10 367.86 345)">
+          
+      <path d="M 359.86 451 C 356.86 462, 360.86 472, 367.86 472
+               C 375.86 472, 378.86 462, 375.86 451 Z"
+            fill="url(#enemy_soldier_rear_skin)" stroke="#16121C" stroke-width="1.8"/>
+      <path d="M 363.86 462 l 8 0" stroke="#16121C" stroke-width="1.2" opacity="0.65"/>
+    
+        </g>
+        
+        <g transform="rotate(-3 276.48 456)">
+          <path d="M 252.48000000000002 456 C 249.60000000000002 553.2, 256.68 672, 258.48 672
+                   L 294.48 672 C 296.28000000000003 672, 303.36 553.2, 300.48 456 Z"
+                fill="url(#enemy_soldier_rear_metal)" stroke="#16121C" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 276.48 456) rotate(3 276.48 672)">
+          <path d="M 258.48 666 C 255.24 750.48, 263.52000000000004 890, 264.78000000000003 890
+                   L 288.18 890 C 289.44 890, 297.72 750.48, 294.48 666 Z"
+                fill="url(#enemy_soldier_rear_metal)" stroke="#16121C" stroke-width="2.4" stroke-linejoin="round"/>
+          <!-- Knee guard / boot cuff line -->
+          <path d="M 259.38 686 Q 276.48 692 293.58000000000004 686" fill="none" stroke="#16121C" stroke-width="1.5" opacity="0.65"/>
+        </g>
+        <g transform="rotate(-3 276.48 456) rotate(3 276.48 672)">
+          <path d="M 264.78000000000003 886
+                   L 247.48000000000002 901
+                   Q 244.48000000000002 914 290.48 912
+                   Z"
+                fill="url(#enemy_soldier_rear_metal)" stroke="#16121C" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 323.52 456)">
+          <path d="M 299.52 456 C 296.64 553.2, 303.71999999999997 672, 305.52 672
+                   L 341.52 672 C 343.32 672, 350.4 553.2, 347.52 456 Z"
+                fill="url(#enemy_soldier_rear_metal)" stroke="#16121C" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 323.52 456) rotate(2 323.52 672)">
+          <path d="M 305.52 666 C 302.28 750.48, 310.56 890, 311.82 890
+                   L 335.21999999999997 890 C 336.47999999999996 890, 344.76 750.48, 341.52 666 Z"
+                fill="url(#enemy_soldier_rear_metal)" stroke="#16121C" stroke-width="2.4" stroke-linejoin="round"/>
+          <!-- Knee guard / boot cuff line -->
+          <path d="M 306.41999999999996 686 Q 323.52 692 340.62 686" fill="none" stroke="#16121C" stroke-width="1.5" opacity="0.65"/>
+        </g>
+        <g transform="rotate(3 323.52 456) rotate(2 323.52 672)">
+          <path d="M 311.82 886
+                   L 352.52 901
+                   Q 355.52 914 309.52 912
+                   Z"
+                fill="url(#enemy_soldier_rear_metal)" stroke="#16121C" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        <g id="layer_neck"><path d="M 283.5 148 L 316.5 148 L 321.45 218 L 278.55 218 Z" fill="url(#enemy_soldier_rear_skin)" stroke="#16121C" stroke-width="2.0"/></g>
+    <g id="layer_torso">
+      <path d="M 274 196
+               Q 243.84 200 222 216
+               C 225.12 266, 250.07999999999998 338, 252 374
+               C 246.8 409, 244 441, 244 456
+               L 356 456
+               C 356 441, 353.2 409, 348 374
+               C 349.92 338, 374.88 266, 378 216
+               Q 356.15999999999997 200 326 196 Z"
+            fill="url(#enemy_soldier_rear_cloth1)" stroke="#16121C" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <!-- Sculpted breastplate with beveled chest planes -->
+               <path d="M 228.24 212 L 371.76 212
+                        C 365.52 276, 346.08 374, 346.08 374
+                        L 253.92000000000002 374
+                        C 253.92000000000002 374, 234.48000000000002 276, 228.24 212 Z"
+                     fill="url(#enemy_soldier_rear_metal)" stroke="#16121C" stroke-width="2.4"/>
+               <path d="M 300 220 L 300 368" stroke="#16121C" stroke-width="1.6" opacity="0.45"/>
+               <path d="M 255.84 382 L 237.28 591 Q 300 606 362.72 591 L 344.16 382 Z"
+                     fill="url(#enemy_soldier_rear_cloth2)" stroke="#16121C" stroke-width="2.4"/>
+        <rect x="250.07999999999998" y="366" width="99.84" height="17" rx="4" fill="url(#enemy_soldier_rear_metal)" stroke="#16121C" stroke-width="2.1"/>
+      </g>
+    
+        <g transform="rotate(0 300 156)">
+    <g id="layer_head">
+      
+      
+      <path d="<ellipse cx="300" cy="110" rx="42.239999999999995" ry="52.64" fill="url(#enemy_soldier_rear_skin)" stroke="#16121C" stroke-width="2.4"/>" fill="url(#enemy_soldier_rear_skin)" stroke="#16121C" stroke-width="2.5" stroke-linejoin="round"/>
+      
+      
+      
+      
+      
+      
+    </g>
+  
+      <path d="M 253.36 106 C 252.48 53.519999999999996, 347.52 53.519999999999996, 346.64 106
+               L 339.6 176 L 316 168 L 300 188 L 284 168 L 260.4 176 Z"
+            fill="url(#enemy_soldier_rear_hair)" stroke="#16121C" stroke-width="2.4"/>
+    
+      <g id="layer_helm">
+        <path d="M 249.84 120 C 248.08 43.44, 351.92 43.44, 350.15999999999997 120
+                 L 314 100 L 300 128 L 286 100 Z"
+              fill="url(#enemy_soldier_rear_metal)" stroke="#16121C" stroke-width="2.6"/>
+        <polygon points="258.2,74 237.52,26 271.4,60" fill="#20212A" stroke="#16121C" stroke-width="2.2"/>
+        <polygon points="341.8,74 362.48,26 328.6,60" fill="#20212A" stroke="#16121C" stroke-width="2.2"/>
+      </g>
+    </g>
+        
+      <g id="layer_cape">
+        <path d="M 226.68 198
+                 C 166.36 388, 150.36 696, 162.36 856
+                 Q 300 874 437.64 856
+                 C 449.64 696, 433.64 388, 373.32 198 Z"
+              fill="#231D30" stroke="#16121C" stroke-width="2.6" stroke-linejoin="round"/>
+        <!-- Drapery fold shading lines -->
+        <path d="M 272 268 Q 258 548 248 832" fill="none" stroke="#16121C" stroke-width="1.5" opacity="0.45"/>
+        <path d="M 328 268 Q 342 548 352 832" fill="none" stroke="#16121C" stroke-width="1.5" opacity="0.45"/>
+        
+      </g>
+    
+        
+      <path d="M 203.28 232 Q 228.24 190 265.68 214 Z" fill="url(#enemy_soldier_rear_metal)" stroke="#16121C" stroke-width="2.2"/>
+      <path d="M 396.72 232 Q 371.76 190 334.32 214 Z" fill="url(#enemy_soldier_rear_metal)" stroke="#16121C" stroke-width="2.2"/>
+    
+      <line x1="246.8" y1="386" x2="196.39999999999998" y2="651" stroke="#2A2636" stroke-width="8" stroke-linecap="round"/>
+      <line x1="246.8" y1="386" x2="196.39999999999998" y2="651" stroke="#D8AE50" stroke-width="2.0" stroke-linecap="round"/>
+      <line x1="232.8" y1="378" x2="260.8" y2="396" stroke="#D8AE50" stroke-width="4.5" stroke-linecap="round"/>
+    
+      
+  </g>
+</svg>

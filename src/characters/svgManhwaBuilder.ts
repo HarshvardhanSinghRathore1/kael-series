@@ -1,15 +1,9 @@
 /**
- * Unified Korean Manhwa Layered SVG Builder for KAEL.
- * Produces:
- *  - Complete articulated character SVGs (with named <g id="layer_*"> groups)
- *  - Individual isolated layer SVGs (for all 19+ layers)
- *  - Multi-view character turnaround sheets (Front, 3/4, Side, Rear)
- *  - 11-Expression facial close-up sheets
- *  - Colour palette reference sheets
+ * Unified Korean Manhwa Layered SVG Builder for KAEL (Phase 0.5).
  */
 import { CHARACTER_SPECS } from "./bible";
 import { buildCharacterHeadLayers, buildCharacterDefs } from "./svgFace";
-import { buildAdultBodyLayers, buildNewbornBodyLayers } from "./svgBody";
+import { buildAdultBodyLayers, buildNewbornBodyLayers, buildCradleHandsOverlayMarkup } from "./svgBody";
 import { DEFAULT_POSE, mergePose, type CharacterPoseState } from "./poseTypes";
 import { ALL_EXPRESSIONS, ALL_VIEWS, type CharacterId, type ExpressionId, type ViewAngle } from "./types";
 
@@ -33,7 +27,7 @@ export function buildCharacterSVG(
   const defs = buildCharacterDefs(spec, prefix);
 
   const headCx = spec.isInfant ? 200 : 300;
-  const headCy = spec.isInfant ? 168 : 126;
+  const headCy = spec.isInfant ? 168 : 114; // Adjusted upward to match anatomically realistic neck!
 
   const face = buildCharacterHeadLayers(spec, pose, headCx, headCy, prefix);
   const body = spec.isInfant
@@ -45,7 +39,7 @@ export function buildCharacterSVG(
 
   const rearOverlay =
     pose.view === "rear"
-      ? `${headGroup(face.head + face.backHair + face.headAccessories)}`
+      ? `${headGroup(face.head + face.backHair + face.frontHair + face.headAccessories)}`
       : `${headGroup(face.backHair + face.head + face.eyes + face.pupils + face.eyelids + face.eyebrows + face.mouth + face.frontHair + face.headAccessories)}`;
 
   const layers: Record<string, string> = {
@@ -83,7 +77,7 @@ export function buildCharacterSVG(
         ${body.upperArmR}${body.forearmR}${body.handR}
         ${body.upperLegL}${body.lowerLegL}${body.footL}
         ${body.upperLegR}${body.lowerLegR}${body.footR}
-        ${body.torso}${body.clothing}${body.neck}
+        ${body.neck}${body.torso}${body.clothing}
         ${rearOverlay}
         ${body.cape}
         ${body.accessories}
@@ -103,11 +97,13 @@ export function buildCharacterSVG(
   const tx = pose.trembleOffset[0];
   const ty = pose.bobY + pose.trembleOffset[1];
   const rootPivotX = w / 2;
-  const rootPivotY = spec.isInfant ? 380 : 965;
+  const rootPivotY = spec.isInfant ? 260 : 965;
+  // Infants receive world-space Z rotation on KaelCharacterRig3D.cardMesh; avoid double-rotating inside SVG
+  const svgTiltDeg = spec.isInfant ? 0 : pose.torsoTiltDeg;
 
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">
   ${defs}
-  <g transform="translate(${tx.toFixed(1)} ${ty.toFixed(1)}) rotate(${pose.torsoTiltDeg.toFixed(2)} ${rootPivotX} ${rootPivotY})">
+  <g transform="translate(${tx.toFixed(1)} ${ty.toFixed(1)}) rotate(${svgTiltDeg.toFixed(2)} ${rootPivotX} ${rootPivotY})">
     ${bodyOrdered}
   </g>
 </svg>`;
@@ -115,7 +111,28 @@ export function buildCharacterSVG(
   return { svg, width: w, height: h, layers };
 }
 
-/** Wrap a single isolated layer snippet into a standalone transparent SVG on the character's design canvas. */
+/** Standalone foreground hand/forearm SVG rendered in front of cradled newborn swaddles. */
+export function buildForegroundCradleHandsSVG(
+  characterId: CharacterId,
+  poseInput?: Partial<CharacterPoseState>,
+  prefix: string = `${characterId}_ov`
+): string {
+  const spec = CHARACTER_SPECS[characterId];
+  const pose = mergePose(poseInput);
+  const w = 600;
+  const h = 1000;
+  const defs = buildCharacterDefs(spec, prefix);
+  const markup = buildCradleHandsOverlayMarkup(spec, pose, prefix);
+  const tx = pose.trembleOffset[0];
+  const ty = pose.bobY + pose.trembleOffset[1];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">
+  ${defs}
+  <g transform="translate(${tx.toFixed(1)} ${ty.toFixed(1)}) rotate(${pose.torsoTiltDeg.toFixed(2)} 300 965)">
+    ${markup}
+  </g>
+</svg>`;
+}
+
 export function wrapSingleLayerSVG(
   characterId: CharacterId,
   layerId: string,
@@ -133,7 +150,6 @@ export function wrapSingleLayerSVG(
 </svg>`;
 }
 
-/** Generate a 4-view Character Turnaround Reference Sheet SVG (Front, 3/4, Side, Rear + specs). */
 export function buildTurnaroundSheetSVG(characterId: CharacterId): string {
   const spec = CHARACTER_SPECS[characterId];
   const sheetW = 1920;
@@ -154,10 +170,7 @@ export function buildTurnaroundSheetSVG(characterId: CharacterId): string {
     const drawH = built.height * scale;
     const drawX = x + (panelW - drawW) / 2;
     const drawY = spec.isInfant ? 260 : 185;
-    // Embed inner content safely with unique prefix
-    const inner = built.svg
-      .replace(/^<svg[^>]*>/, "")
-      .replace(/<\/svg>$/, "");
+    const inner = built.svg.replace(/^<svg[^>]*>/, "").replace(/<\/svg>$/, "");
     return `
       <g>
         <rect x="${x}" y="145" width="${panelW}" height="820" rx="14" fill="#172139" fill-opacity="0.55" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
@@ -193,7 +206,6 @@ export function buildTurnaroundSheetSVG(characterId: CharacterId): string {
 </svg>`;
 }
 
-/** Generate an 11-Expression Facial Close-Up Reference Sheet SVG for a character. */
 export function buildExpressionSheetSVG(characterId: CharacterId): string {
   const spec = CHARACTER_SPECS[characterId];
   const sheetW = 1920;
@@ -201,10 +213,10 @@ export function buildExpressionSheetSVG(characterId: CharacterId): string {
   const cols = 4;
   const cellW = 435;
   const cellH = 285;
-  const vbY = spec.isInfant ? 45 : 10;
-  const vbH = spec.isInfant ? 250 : 230;
+  const vbY = spec.isInfant ? 45 : 8;
+  const vbH = spec.isInfant ? 250 : 225;
   const vbX = spec.isInfant ? 70 : 170;
-  const vbW = spec.isInfant ? 260 : 260;
+  const vbW = 260;
 
   const cards = ALL_EXPRESSIONS.map((expr: ExpressionId, idx: number) => {
     const col = idx % cols;

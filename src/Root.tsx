@@ -15,7 +15,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="TechTest1-QueenHoldingKael"
         component={TechTest1_QueenHoldingKael}
-        durationInFrames={90}
+        durationInFrames={150}
         fps={30}
         width={720}
         height={1280}
@@ -23,7 +23,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="TechTest2-MaidHappinessToFear"
         component={TechTest2_MaidHappinessToFear}
-        durationInFrames={90}
+        durationInFrames={150}
         fps={30}
         width={720}
         height={1280}
@@ -31,7 +31,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="TechTest3-CommanderCorridor"
         component={TechTest3_CommanderCorridor}
-        durationInFrames={90}
+        durationInFrames={150}
         fps={30}
         width={720}
         height={1280}
@@ -39,7 +39,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="TechTest4-SunKingdomFlythrough"
         component={TechTest4_SunKingdomFlythrough}
-        durationInFrames={90}
+        durationInFrames={240}
         fps={30}
         width={720}
         height={1280}
@@ -47,7 +47,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="TechTest5-LightingComparison"
         component={TechTest5_LightingComparison}
-        durationInFrames={120}
+        durationInFrames={240}
         fps={30}
         width={720}
         height={1280}
@@ -55,7 +55,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="TechTest6-KaelSupernaturalShadow"
         component={TechTest6_KaelSupernaturalShadow}
-        durationInFrames={90}
+        durationInFrames={150}
         fps={30}
         width={720}
         height={1280}

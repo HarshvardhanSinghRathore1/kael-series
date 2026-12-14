@@ -84,11 +84,15 @@ for (const charId of argList) {
   fs.writeFileSync(path.join(baseDir, "expression_sheet.svg"), exprSvg, "utf8");
   await renderSvgToPng(exprSvg, path.join(ROOT, "previews/characters", `${charId}_expressions.png`), 1920, 1080, false);
 
-  // 3. Individual views (front, three_quarter, side, rear) as editable SVGs + transparent PNGs
+  // 3. Individual views (front, three_quarter, side, rear) as editable SVGs + transparent PNGs (and sync to public/assets)
+  const pubViewsDir = path.join(ROOT, "public/assets/characters", charId, "views");
+  fs.mkdirSync(pubViewsDir, { recursive: true });
   for (const view of ["front", "three_quarter", "side", "rear"]) {
     const built = buildCharacterSVG(charId, { view, expression: "neutral", cradleMode: false }, `${charId}_${view}`);
     fs.writeFileSync(path.join(baseDir, "views", `${view}.svg`), built.svg, "utf8");
+    fs.writeFileSync(path.join(pubViewsDir, `${view}.svg`), built.svg, "utf8");
     await renderSvgToPng(built.svg, path.join(baseDir, "views", `${view}.png`), built.width, built.height, true);
+    fs.copyFileSync(path.join(baseDir, "views", `${view}.png`), path.join(pubViewsDir, `${view}.png`));
   }
 
   // 4. Separate layers for 3/4 default pose (for major characters)

@@ -1,0 +1,283 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" width="600" height="1000">
+  
+  <defs>
+    <linearGradient id="royal_guard_side_skin" x1="0.18" y1="0" x2="0.82" y2="1">
+      <stop offset="0%" stop-color="#EED0B7"/>
+      <stop offset="62%" stop-color="#EED0B7"/>
+      <stop offset="100%" stop-color="#C29682"/>
+    </linearGradient>
+    <linearGradient id="royal_guard_side_skinDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C29682"/>
+      <stop offset="100%" stop-color="#9B6E5E"/>
+    </linearGradient>
+    <linearGradient id="royal_guard_side_hair" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#5E433A"/>
+      <stop offset="26%" stop-color="#3A2822"/>
+      <stop offset="80%" stop-color="#211512"/>
+      <stop offset="100%" stop-color="#211512"/>
+    </linearGradient>
+    <linearGradient id="royal_guard_side_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="60%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="royal_guard_side_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="royal_guard_side_metal" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#DCE3F2"/>
+      <stop offset="38%" stop-color="#9BA3B5"/>
+      <stop offset="78%" stop-color="#9BA3B5"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="royal_guard_side_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="26%" stop-color="#7A5234"/>
+      <stop offset="78%" stop-color="#C28E62"/>
+      <stop offset="100%" stop-color="#7A5234"/>
+    </linearGradient>
+    <linearGradient id="royal_guard_side_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CFD3E2"/>
+      <stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="royal_guard_side_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="royal_guard_side_stress" cx="50%" cy="10%" r="82%">
+      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+        <g transform="rotate(0 300 156)">
+      <path d="M 253.36 106 C 252.48 53.519999999999996, 347.52 53.519999999999996, 346.64 106
+               L 339.6 176 L 316 168 L 300 188 L 284 168 L 260.4 176 Z"
+            fill="url(#royal_guard_side_hair)" stroke="#1E1626" stroke-width="2.4"/>
+    </g>
+        
+        <g transform="rotate(8 256.5696 221)">
+          <path d="M 240.56959999999998 225 Q 256.5696 206.6 272.5696 225
+                   C 273.3696 276.8, 269.3196 337, 269.0696 349
+                   Q 256.5696 353.75 244.06959999999998 349
+                   C 243.81959999999998 337, 239.76959999999997 276.8, 240.56959999999998 225 Z"
+                fill="url(#royal_guard_side_metal)" stroke="none"/>
+          <path d="M 240.56959999999998 225 C 239.76959999999997 276.8, 243.81959999999998 337, 244.06959999999998 345"
+                fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M 272.5696 225 C 273.3696 276.8, 269.3196 337, 269.0696 345"
+                fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <g transform="rotate(8 256.5696 221) rotate(-10 256.5696 345)">
+          <circle cx="256.5696" cy="345" r="11.75" fill="url(#royal_guard_side_metal)"/>
+          <path d="M 244.06959999999998 345 C 245.06959999999998 393.6, 246.3696 453, 246.56959999999998 453
+                   L 266.5696 453 C 266.76959999999997 453, 268.0696 393.6, 269.0696 345 Z"
+                fill="url(#royal_guard_side_metal)" stroke="none"/>
+          <path d="M 244.06959999999998 345 C 245.06959999999998 393.6, 246.3696 453, 246.56959999999998 453
+                   L 266.5696 453 C 266.76959999999997 453, 268.0696 393.6, 269.0696 345"
+                fill="none" stroke="#1E1626" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+          
+        </g>
+        <g transform="rotate(8 256.5696 221) rotate(-10 256.5696 345)">
+          
+      <path d="M 248.56959999999998 451 C 245.56959999999998 462, 249.56959999999998 472, 256.5696 472
+               C 264.5696 472, 267.5696 462, 264.5696 451 Z"
+            fill="url(#royal_guard_side_skin)" stroke="#1E1626" stroke-width="1.8"/>
+      <path d="M 252.56959999999998 462 l 8 0" stroke="#1E1626" stroke-width="1.2" opacity="0.65"/>
+    
+        </g>
+        
+        <g transform="rotate(-3 296 456)">
+          <path d="M 272 456 C 269.12 553.2, 276.2 672, 278 672
+                   L 314 672 C 315.8 672, 322.88 553.2, 320 456 Z"
+                fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 296 456) rotate(3 296 672)">
+          <path d="M 278 666 C 274.76 750.48, 283.04 890, 284.3 890
+                   L 307.7 890 C 308.96 890, 317.24 750.48, 314 666 Z"
+                fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+          <!-- Knee guard / boot cuff line -->
+          <path d="M 278.9 686 Q 296 692 313.1 686" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.65"/>
+        </g>
+        <g transform="rotate(-3 296 456) rotate(3 296 672)">
+          <path d="M 284.3 886
+                   L 325 901
+                   Q 328 914 282 912
+                   Z"
+                fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 304 456)">
+          <path d="M 280 456 C 277.12 553.2, 284.2 672, 286 672
+                   L 322 672 C 323.8 672, 330.88 553.2, 328 456 Z"
+                fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 304 456) rotate(2 304 672)">
+          <path d="M 286 666 C 282.76 750.48, 291.04 890, 292.3 890
+                   L 315.7 890 C 316.96 890, 325.24 750.48, 322 666 Z"
+                fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+          <!-- Knee guard / boot cuff line -->
+          <path d="M 286.9 686 Q 304 692 321.1 686" fill="none" stroke="#1E1626" stroke-width="1.5" opacity="0.65"/>
+        </g>
+        <g transform="rotate(3 304 456) rotate(2 304 672)">
+          <path d="M 292.3 886
+                   L 333 901
+                   Q 336 914 290 912
+                   Z"
+                fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 274 196
+               Q 264.0576 200 250.07999999999998 216
+               C 252.0768 266, 268.0512 338, 269.28 374
+               C 265.952 409, 264.15999999999997 441, 264.15999999999997 456
+               L 335.84000000000003 456
+               C 335.84000000000003 441, 334.048 409, 330.72 374
+               C 331.9488 338, 347.9232 266, 349.92 216
+               Q 335.9424 200 326 196 Z"
+            fill="url(#royal_guard_side_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <!-- Sculpted breastplate with beveled chest planes -->
+               <path d="M 254.0736 212 L 345.9264 212
+                        C 341.9328 276, 329.4912 374, 329.4912 374
+                        L 270.5088 374
+                        C 270.5088 374, 258.0672 276, 254.0736 212 Z"
+                     fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.4"/>
+               <path d="M 300 220 L 300 368" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+               <path d="M 271.7376 382 L 259.8592 591 Q 300 606 340.1408 591 L 328.2624 382 Z"
+                     fill="url(#royal_guard_side_cloth2)" stroke="#1E1626" stroke-width="2.4"/>
+        <rect x="268.0512" y="366" width="63.8976" height="17" rx="4" fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.1"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 283.5 148
+               C 283.83 178, 276.075 202, 262.875 218
+               Q 300 232 337.125 218
+               C 323.925 202, 316.17 178, 316.5 148 Z"
+            fill="url(#royal_guard_side_skin)" stroke="none"/>
+      <path d="M 283.5 160 C 283.83 178, 276.075 202, 262.875 218" fill="none" stroke="#1E1626" stroke-width="2.0" stroke-linecap="round"/>
+      <path d="M 316.5 160 C 316.17 178, 323.925 202, 337.125 218" fill="none" stroke="#1E1626" stroke-width="2.0" stroke-linecap="round"/>
+      <!-- Chin cast shadow crescent across upper neck -->
+      <path d="M 283.5 158 Q 300 184 316.5 158 L 316.5 182 Q 300 195 283.5 182 Z" fill="#C29682" opacity="0.54"/>
+      <!-- Subtle collarbone hints -->
+      <path d="M 279 210 Q 292 215 298 213" fill="none" stroke="#C29682" stroke-width="1.35" opacity="0.72" stroke-linecap="round"/>
+      <path d="M 321 210 Q 308 215 302 213" fill="none" stroke="#C29682" stroke-width="1.35" opacity="0.72" stroke-linecap="round"/>
+    </g>
+  
+        <g transform="rotate(0 300 156)">
+    <g id="layer_head">
+      <path d="M 284.16 116 C 274.48 107, 274.48 134, 285.92 134" fill="url(#royal_guard_side_skin)" stroke="#1E1626" stroke-width="2.0"/>
+      
+      <path d="M 265.68 94.4 C 264.8 56.879999999999995, 334.32 55.76, 337.4 100 L 340.48 111 L 346.2 123 L 337.84 129 L 336.08 146 C 328.6 164.4, 304.4 167.76, 284.6 156.56 C 268.32 144.8, 265.68 119.6, 265.68 94.4 Z" fill="url(#royal_guard_side_skin)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+      
+    <clipPath id="royal_guard_side_hclip"><path d="M 265.68 94.4 C 264.8 56.879999999999995, 334.32 55.76, 337.4 100 L 340.48 111 L 346.2 123 L 337.84 129 L 336.08 146 C 328.6 164.4, 304.4 167.76, 284.6 156.56 C 268.32 144.8, 265.68 119.6, 265.68 94.4 Z"/></clipPath>
+    <g clip-path="url(#royal_guard_side_hclip)">
+      <!-- Side cheek & jaw cel shadow band (3-level shading) -->
+      <path d="M 253.8 58 L 275.36 91.6 C 271.4 132, 289 161.6, 306 170 L 251.6 170 Z"
+            fill="#C29682" opacity="0.46"/>
+      <!-- Bangs cast shadow across upper forehead -->
+      <path d="M 256 58 L 344 58 L 344 100.56 Q 300 90.48 256 101.68 Z"
+            fill="#C29682" opacity="0.34"/>
+    </g>
+  
+      
+      
+      <ellipse cx="295.76" cy="130" rx="9.5" ry="4.5" fill="#E88B84" opacity="0.06"/>
+         <ellipse cx="335.36" cy="130" rx="9.5" ry="4.5" fill="#E88B84" opacity="0.06"/>
+      
+      
+    </g>
+  
+    <clipPath id="royal_guard_side_ec_r"><path d="M 309.86 113 C 313.66 102.8332, 326.485 104.8332, 328.86 111 C 326.01 117.58256, 313.66 117.58256, 309.86 113 Z"/></clipPath>
+    <path d="M 309.86 113 C 313.66 102.8332, 326.485 104.8332, 328.86 111 C 326.01 117.58256, 313.66 117.58256, 309.86 113 Z" fill="url(#royal_guard_side_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#royal_guard_side_ec_r)">
+      
+      <ellipse cx="319.36" cy="111.2379904" rx="5.32" ry="7.215999999999999" fill="url(#royal_guard_side_iris)" stroke="#1E1626" stroke-width="1.4"/>
+      <ellipse cx="319.36" cy="112.2379904" rx="2.2344" ry="2.636592" fill="#1E1626"/>
+      <!-- Upper lid cast shadow across sclera and iris -->
+      <path d="M 305.86 103.3244 L 332.86 103.3244 L 332.86 109.7368 Q 319.36 108.07712 305.86 109.7368 Z" fill="#20212A" opacity="0.22"/>
+      <path d="M 316.434 113.5471104 Q 319.36 116.8664704 322.286 113.5471104" fill="none" stroke="#C28E62" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+      <ellipse cx="317.5512" cy="109.6504704" rx="1.3832000000000002" ry="1.064" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="320.956" cy="113.4027904" r="0.5852" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 311.86 100.8332 Q 319.36 97.3332 326.86 101.8332" fill="none" stroke="#C29682" stroke-width="1.15" opacity="0.78" stroke-linecap="round"/>
+    <path d="M 309.86 113 C 313.47 102.03320000000001, 326.77000000000004 103.6332, 332.86 108.5
+             C 326.485 106.6332, 313.66 105.6332, 309.86 113 Z"
+          fill="#1E1626"/>
+    <path d="M 327.36 110 l 3.5 -3.5" stroke="#1E1626" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 312.52000000000004 117.08256 Q 319.36 118.58256 326.96000000000004 116.58256" fill="none" stroke="#1E1626" stroke-width="1.15" opacity="0.58" stroke-linecap="round"/>
+  <path d="M 310.36 95.8 Q 319.36 92.3 330.36 95.8" fill="none" stroke="#211512" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M 323.05 139.64 Q 328.6 141.04 334.15000000000003 139.64" fill="none" stroke="#1E1626" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M 326.01000000000005 142.44 Q 328.6 143.44 331.19 142.44" fill="none" stroke="#AD5B63" stroke-width="1.2" opacity="0.6" stroke-linecap="round"/>
+      
+      <path d="M 254.24 102 C 254.24 53.519999999999996, 345.76 53.519999999999996, 345.76 102
+               L 330.8 90.48 L 314 105.03999999999999 L 304 89.36 L 278 100.56 L 269.2 88.8 Z"
+            fill="url(#royal_guard_side_hair)" stroke="#1E1626" stroke-width="2.2" stroke-linejoin="round"/>
+      
+      <path d="M 280 72 Q 300 66.96000000000001 320 72" fill="none" stroke="#5E433A" stroke-width="3.2" stroke-linecap="round" opacity="0.58"/>
+    
+      <g id="layer_helm">
+        <path d="M 250.72 106 C 248.96 45.68000000000001, 351.04 45.68000000000001, 349.28 106
+                 L 331.68 94 L 300 110 L 268.32 94 Z"
+              fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.5"/>
+        <path d="M 292 49.040000000000006 Q 300 31.120000000000005 310 49.60000000000001" fill="#922D39" stroke="#1E1626" stroke-width="2.1"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 343.4304 221)">
+          <path d="M 327.4304 225 Q 343.4304 206.6 359.4304 225
+                   C 360.23040000000003 276.8, 356.1804 337, 355.9304 349
+                   Q 343.4304 353.75 330.9304 349
+                   C 330.6804 337, 326.6304 276.8, 327.4304 225 Z"
+                fill="url(#royal_guard_side_metal)" stroke="none"/>
+          <path d="M 327.4304 225 C 326.6304 276.8, 330.6804 337, 330.9304 345"
+                fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M 359.4304 225 C 360.23040000000003 276.8, 356.1804 337, 355.9304 345"
+                fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <g transform="rotate(-8 343.4304 221) rotate(10 343.4304 345)">
+          <circle cx="343.4304" cy="345" r="11.75" fill="url(#royal_guard_side_metal)"/>
+          <path d="M 330.9304 345 C 331.9304 393.6, 333.23040000000003 453, 333.4304 453
+                   L 353.4304 453 C 353.6304 453, 354.9304 393.6, 355.9304 345 Z"
+                fill="url(#royal_guard_side_metal)" stroke="none"/>
+          <path d="M 330.9304 345 C 331.9304 393.6, 333.23040000000003 453, 333.4304 453
+                   L 353.4304 453 C 353.6304 453, 354.9304 393.6, 355.9304 345"
+                fill="none" stroke="#1E1626" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/>
+          
+        </g>
+        <g transform="rotate(-8 343.4304 221) rotate(10 343.4304 345)">
+          
+      <path d="M 335.4304 451 C 332.4304 462, 336.4304 472, 343.4304 472
+               C 351.4304 472, 354.4304 462, 351.4304 451 Z"
+            fill="url(#royal_guard_side_skin)" stroke="#1E1626" stroke-width="1.8"/>
+      <path d="M 339.4304 462 l 8 0" stroke="#1E1626" stroke-width="1.2" opacity="0.65"/>
+    
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="307.8" y1="280.0" x2="321.8" y2="280.0" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="306.8" y1="283.9" x2="314.5" y2="288.4" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/><line x1="303.9" y1="286.8" x2="310.9" y2="298.8" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="300.0" y1="287.8" x2="300.0" y2="296.8" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/><line x1="296.1" y1="286.8" x2="289.1" y2="298.8" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="293.2" y1="283.9" x2="285.5" y2="288.4" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/><line x1="292.2" y1="280.0" x2="278.3" y2="280.0" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="293.2" y1="276.1" x2="285.5" y2="271.6" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/><line x1="296.1" y1="273.2" x2="289.1" y2="261.2" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="300.0" y1="272.2" x2="300.0" y2="263.2" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/><line x1="303.9" y1="273.2" x2="310.9" y2="261.2" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/><line x1="306.8" y1="276.1" x2="314.5" y2="271.6" stroke="#D8AE50" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="300" cy="280" r="9.9" fill="#481B29" stroke="#1E1626" stroke-width="1.5"/>
+      <circle cx="300" cy="280" r="7.199999999999999" fill="#D8AE50" stroke="#922D39" stroke-width="1.1"/>
+      <circle cx="300" cy="280" r="3" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 238.0992 232 Q 254.0736 190 278.0352 214 Z" fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 361.9008 232 Q 345.9264 190 321.9648 214 Z" fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.2"/>
+    
+      <line x1="373.8816" y1="955" x2="373.8816" y2="130" stroke="#4E3427" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M 373.8816 70 L 382.8672 145 L 373.8816 165 L 364.896 145 Z" fill="url(#royal_guard_side_metal)" stroke="#1E1626" stroke-width="2.1"/>
+    
+      
+  </g>
+</svg>

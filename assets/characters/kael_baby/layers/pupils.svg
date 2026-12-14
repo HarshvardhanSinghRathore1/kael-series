@@ -1,40 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
   
   <defs>
-    <linearGradient id="kael_baby_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="kael_baby_skin" x1="0.18" y1="0" x2="0.82" y2="1">
       <stop offset="0%" stop-color="#FAE3D3"/>
-      <stop offset="70%" stop-color="#FAE3D3"/>
+      <stop offset="62%" stop-color="#FAE3D3"/>
       <stop offset="100%" stop-color="#DFB8A6"/>
     </linearGradient>
-    <linearGradient id="kael_baby_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+    <linearGradient id="kael_baby_skinDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFB8A6"/>
+      <stop offset="100%" stop-color="#9B6E5E"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_hair" x1="0.15" y1="0" x2="0.85" y2="1">
       <stop offset="0%" stop-color="#4D3B73"/>
-      <stop offset="30%" stop-color="#241B36"/>
-      <stop offset="86%" stop-color="#140E21"/>
+      <stop offset="26%" stop-color="#241B36"/>
+      <stop offset="80%" stop-color="#140E21"/>
       <stop offset="100%" stop-color="#140E21"/>
     </linearGradient>
     <linearGradient id="kael_baby_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="60%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
     <linearGradient id="kael_baby_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
-    <linearGradient id="kael_baby_metal" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="kael_baby_metal" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#FFF2CC"/>
-      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="38%" stop-color="#D8AE50"/>
+      <stop offset="78%" stop-color="#D8AE50"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
     <linearGradient id="kael_baby_iris" x1="0.5" y1="0" x2="0.5" y2="1">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="22%" stop-color="#D8AE50"/>
+      <stop offset="26%" stop-color="#D8AE50"/>
       <stop offset="78%" stop-color="#FFF4C2"/>
       <stop offset="100%" stop-color="#D8AE50"/>
     </linearGradient>
     <linearGradient id="kael_baby_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8CBE0"/>
-      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="0%" stop-color="#CFD3E2"/>
+      <stop offset="30%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
     <radialGradient id="kael_baby_glow" cx="50%" cy="50%" r="50%">
@@ -42,38 +48,34 @@
       <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="kael_baby_stress" cx="50%" cy="15%" r="85%">
-      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
-      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="kael_baby_stress" cx="50%" cy="10%" r="82%">
+      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_pupils">
     
     <g clip-path="url(#kael_babyL_ec_l)">
       
-      <ellipse cx="180.44" cy="170.93575" rx="8.99" ry="10.75" fill="url(#kael_babyL_iris)" stroke="#1E1626" stroke-width="1.5"/>
-      <ellipse cx="180.44" cy="171.93575" rx="3.9556" ry="4.6676079999999995" fill="#1E1626"/>
-      <!-- Upper eyelid shadow band across sclera & iris -->
-      <path d="M 190.94 159.075 L 169.94 159.075 L 169.94 167.8875 Q 180.44 165.5375 190.94 167.8875 Z" fill="#2A223D" opacity="0.22"/>
-      <!-- Lower luminous iris reflection -->
-      <path d="M 175.4955 174.37575 Q 180.44 179.32075 185.3845 174.37575" fill="none" stroke="#FFF4C2" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
-      <!-- Crisp manhwa catchlights -->
-      <ellipse cx="177.2036" cy="168.57075" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
-      <circle cx="183.3168" cy="174.37575" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+      <ellipse cx="184.9744" cy="171.001024" rx="7.319999999999999" ry="9.459999999999999" fill="url(#kael_babyL_iris)" stroke="#1E1626" stroke-width="1.4"/>
+      <ellipse cx="184.9744" cy="172.001024" rx="3.0744" ry="3.6277919999999995" fill="#1E1626"/>
+      <!-- Upper lid cast shadow across sclera and iris -->
+      <path d="M 193.1744 160.362 L 176.7744 160.362 L 176.7744 168.964 Q 184.9744 166.7376 193.1744 168.964 Z" fill="#20212A" opacity="0.22"/>
+      <path d="M 180.9484 174.028224 Q 184.9744 178.379824 189.0004 174.028224" fill="none" stroke="#FFF4C2" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+      <ellipse cx="182.4856" cy="168.919824" rx="1.9032" ry="1.464" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="187.1704" cy="173.839024" r="0.8051999999999999" fill="#FFFFFF" opacity="0.86"/>
     </g>
   
     <g clip-path="url(#kael_babyR_ec_r)">
       
-      <ellipse cx="232.12" cy="170.93575" rx="7.731400000000001" ry="10.75" fill="url(#kael_babyR_iris)" stroke="#1E1626" stroke-width="1.5"/>
-      <ellipse cx="232.12" cy="171.93575" rx="3.401816" ry="4.01414288" fill="#1E1626"/>
-      <!-- Upper eyelid shadow band across sclera & iris -->
-      <path d="M 215.65 159.075 L 248.59 159.075 L 248.59 167.8875 Q 232.12 165.5375 215.65 167.8875 Z" fill="#2A223D" opacity="0.22"/>
-      <!-- Lower luminous iris reflection -->
-      <path d="M 227.86773 174.37575 Q 232.12 179.32075 236.37227000000001 174.37575" fill="none" stroke="#FFF4C2" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
-      <!-- Crisp manhwa catchlights -->
-      <ellipse cx="229.33669600000002" cy="168.57075" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
-      <circle cx="234.59404800000002" cy="174.37575" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+      <ellipse cx="226.5976" cy="171.001024" rx="6.2951999999999995" ry="9.459999999999999" fill="url(#kael_babyR_iris)" stroke="#1E1626" stroke-width="1.4"/>
+      <ellipse cx="226.5976" cy="172.001024" rx="2.6439839999999997" ry="3.1199011199999993" fill="#1E1626"/>
+      <!-- Upper lid cast shadow across sclera and iris -->
+      <path d="M 212.1056 160.362 L 241.0896 160.362 L 241.0896 168.964 Q 226.5976 166.7376 212.1056 168.964 Z" fill="#20212A" opacity="0.22"/>
+      <path d="M 223.13524 174.028224 Q 226.5976 178.379824 230.05996 174.028224" fill="none" stroke="#FFF4C2" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+      <ellipse cx="224.457232" cy="168.919824" rx="1.636752" ry="1.25904" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="228.48616" cy="173.839024" r="0.692472" fill="#FFFFFF" opacity="0.86"/>
     </g>
   
   </g>

@@ -1,40 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
   
   <defs>
-    <linearGradient id="kael_baby_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="kael_baby_skin" x1="0.18" y1="0" x2="0.82" y2="1">
       <stop offset="0%" stop-color="#FAE3D3"/>
-      <stop offset="70%" stop-color="#FAE3D3"/>
+      <stop offset="62%" stop-color="#FAE3D3"/>
       <stop offset="100%" stop-color="#DFB8A6"/>
     </linearGradient>
-    <linearGradient id="kael_baby_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+    <linearGradient id="kael_baby_skinDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFB8A6"/>
+      <stop offset="100%" stop-color="#9B6E5E"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_hair" x1="0.15" y1="0" x2="0.85" y2="1">
       <stop offset="0%" stop-color="#4D3B73"/>
-      <stop offset="30%" stop-color="#241B36"/>
-      <stop offset="86%" stop-color="#140E21"/>
+      <stop offset="26%" stop-color="#241B36"/>
+      <stop offset="80%" stop-color="#140E21"/>
       <stop offset="100%" stop-color="#140E21"/>
     </linearGradient>
     <linearGradient id="kael_baby_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="60%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
     <linearGradient id="kael_baby_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
-    <linearGradient id="kael_baby_metal" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="kael_baby_metal" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#FFF2CC"/>
-      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="38%" stop-color="#D8AE50"/>
+      <stop offset="78%" stop-color="#D8AE50"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
     <linearGradient id="kael_baby_iris" x1="0.5" y1="0" x2="0.5" y2="1">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="22%" stop-color="#D8AE50"/>
+      <stop offset="26%" stop-color="#D8AE50"/>
       <stop offset="78%" stop-color="#FFF4C2"/>
       <stop offset="100%" stop-color="#D8AE50"/>
     </linearGradient>
     <linearGradient id="kael_baby_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8CBE0"/>
-      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="0%" stop-color="#CFD3E2"/>
+      <stop offset="30%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
     <radialGradient id="kael_baby_glow" cx="50%" cy="50%" r="50%">
@@ -42,25 +48,41 @@
       <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="kael_baby_stress" cx="50%" cy="15%" r="85%">
-      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
-      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="kael_baby_stress" cx="50%" cy="10%" r="82%">
+      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <g id="isolated_head">
     
     <g id="layer_head">
-      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#kael_baby_skin)" stroke="#1E1626" stroke-width="2.2"/>
-      <path d="M 132 158.76
-                     C 129.28 99.36, 270.72 99.36, 268 158.76
-                     C 272.08 204.96, 242.16 230.7, 207 231.36
-                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#kael_baby_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 150.32 170 C 138.44 162, 140.6 188, 153.56 188" fill="url(#kael_baby_skin)" stroke="#1E1626" stroke-width="1.9"/>
+      
+      <path d="M 146 160.16
+                     C 144.92000000000002 110.88, 255.07999999999998 110.88, 254 160.16
+                     C 256.16 198.24, 230.24 219.52, 206 220.64
+                     C 169.76 219.52, 143.84 198.24, 146 160.16 Z" fill="url(#kael_baby_skin)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+      
+    <clipPath id="kael_baby_hclip"><path d="M 146 160.16
+                     C 144.92000000000002 110.88, 255.07999999999998 110.88, 254 160.16
+                     C 256.16 198.24, 230.24 219.52, 206 220.64
+                     C 169.76 219.52, 143.84 198.24, 146 160.16 Z"/></clipPath>
+    <g clip-path="url(#kael_baby_hclip)">
+      <!-- Side cheek & jaw cel shadow band (3-level shading) -->
+      <path d="M 143.3 112 L 169.76 145.6 C 164.9 186, 186.5 215.6, 206 224 L 140.6 224 Z"
+            fill="#DFB8A6" opacity="0.46"/>
+      <!-- Bangs cast shadow across upper forehead -->
+      <path d="M 146 112 L 254 112 L 254 154.56 Q 200 144.48 146 155.68 Z"
+            fill="#DFB8A6" opacity="0.34"/>
+    </g>
+  
       
       
-      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
-         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
-      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <ellipse cx="183.16" cy="184" rx="9.5" ry="4.5" fill="#E88B84" opacity="0.22"/>
+         <ellipse cx="231.76" cy="184" rx="9.5" ry="4.5" fill="#E88B84" opacity="0.22"/>
+      <path d="M 209.5 166 L 213.5 180 L 209.5 182.5" fill="none" stroke="#1E1626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+         <path d="M 208.5 170 L 212.5 180 L 209 181.5 Z" fill="#DFB8A6" opacity="0.32"/>
       
     </g>
   

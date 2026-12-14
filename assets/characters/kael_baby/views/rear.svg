@@ -1,40 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
   
   <defs>
-    <linearGradient id="kael_baby_rear_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+    <linearGradient id="kael_baby_rear_skin" x1="0.18" y1="0" x2="0.82" y2="1">
       <stop offset="0%" stop-color="#FAE3D3"/>
-      <stop offset="70%" stop-color="#FAE3D3"/>
+      <stop offset="62%" stop-color="#FAE3D3"/>
       <stop offset="100%" stop-color="#DFB8A6"/>
     </linearGradient>
-    <linearGradient id="kael_baby_rear_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+    <linearGradient id="kael_baby_rear_skinDeep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFB8A6"/>
+      <stop offset="100%" stop-color="#9B6E5E"/>
+    </linearGradient>
+    <linearGradient id="kael_baby_rear_hair" x1="0.15" y1="0" x2="0.85" y2="1">
       <stop offset="0%" stop-color="#4D3B73"/>
-      <stop offset="30%" stop-color="#241B36"/>
-      <stop offset="86%" stop-color="#140E21"/>
+      <stop offset="26%" stop-color="#241B36"/>
+      <stop offset="80%" stop-color="#140E21"/>
       <stop offset="100%" stop-color="#140E21"/>
     </linearGradient>
     <linearGradient id="kael_baby_rear_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#F1E5CB"/>
-      <stop offset="68%" stop-color="#F1E5CB"/>
+      <stop offset="60%" stop-color="#F1E5CB"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
     <linearGradient id="kael_baby_rear_cloth2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
-    <linearGradient id="kael_baby_rear_metal" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="kael_baby_rear_metal" x1="0.1" y1="0" x2="0.9" y2="1">
       <stop offset="0%" stop-color="#FFF2CC"/>
-      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="38%" stop-color="#D8AE50"/>
+      <stop offset="78%" stop-color="#D8AE50"/>
       <stop offset="100%" stop-color="#C9B79A"/>
     </linearGradient>
     <linearGradient id="kael_baby_rear_iris" x1="0.5" y1="0" x2="0.5" y2="1">
       <stop offset="0%" stop-color="#1E1626"/>
-      <stop offset="22%" stop-color="#D8AE50"/>
+      <stop offset="26%" stop-color="#D8AE50"/>
       <stop offset="78%" stop-color="#FFF4C2"/>
       <stop offset="100%" stop-color="#D8AE50"/>
     </linearGradient>
     <linearGradient id="kael_baby_rear_sclera" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8CBE0"/>
-      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="0%" stop-color="#CFD3E2"/>
+      <stop offset="30%" stop-color="#FAF7F2"/>
       <stop offset="100%" stop-color="#FFFDFB"/>
     </linearGradient>
     <radialGradient id="kael_baby_rear_glow" cx="50%" cy="50%" r="50%">
@@ -42,13 +48,13 @@
       <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="kael_baby_rear_stress" cx="50%" cy="15%" r="85%">
-      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
-      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    <radialGradient id="kael_baby_rear_stress" cx="50%" cy="10%" r="82%">
+      <stop offset="0%" stop-color="#20212A" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#20212A" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#20212A" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+  <g transform="translate(0.0 0.0) rotate(0.00 200 260)">
     
         
         
@@ -57,31 +63,37 @@
         
     
     <g id="layer_swaddle_torso">
-      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
-      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#kael_baby_rear_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
-      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
-               Q 200 424 234 410
-               C 271.4 379, 278.2 284, 257.12 232
-               Q 200 248 142.88 232 Z"
-            fill="url(#kael_baby_rear_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <!-- Plush quilted collar nestling softly under infant chin -->
+      <ellipse cx="200" cy="226" rx="52.8" ry="18" fill="url(#kael_baby_rear_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+      <path d="M 149.6 226
+               C 131.60000000000002 278, 136.4 378, 170 414
+               Q 200 428 230 414
+               C 263.6 378, 268.4 278, 250.4 226
+               Q 200 242 149.6 226 Z"
+            fill="url(#kael_baby_rear_cloth1)" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+      <!-- Cel-shaded left fold shadow -->
+      <path d="M 149.6 230 C 136.4 294, 142.4 374, 176 412 L 196 420 C 156 362, 150 292, 158 236 Z"
+            fill="#C9B79A" opacity="0.48"/>
     </g>
   
       <g id="layer_swaddle_back">
-        <path d="M 137.44 306 Q 200 318 262.56 306 L 259.84000000000003 334 Q 200 344 140.16 334 Z"
-              fill="url(#kael_baby_rear_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
-        <path d="M 176 252 Q 200 276 224 252" fill="none" stroke="#1E1626" stroke-width="2.0" opacity="0.5"/>
+        <path d="M 144.8 298 Q 200 310 255.2 298 L 252.8 326 Q 200 336 147.2 326 Z"
+              fill="url(#kael_baby_rear_cloth2)" stroke="#1E1626" stroke-width="2.2"/>
+        <path d="M 178 244 Q 200 268 222 244" fill="none" stroke="#1E1626" stroke-width="1.8" opacity="0.48"/>
       </g>
         <g transform="rotate(0 200 210)">
     <g id="layer_head">
       
-      <path d="<ellipse cx="200" cy="164" rx="65.28" ry="62.04" fill="url(#kael_baby_rear_skin)" stroke="#1E1626" stroke-width="2.8"/>" fill="url(#kael_baby_rear_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      
+      <path d="<ellipse cx="200" cy="164" rx="51.839999999999996" ry="52.64" fill="url(#kael_baby_rear_skin)" stroke="#1E1626" stroke-width="2.4"/>" fill="url(#kael_baby_rear_skin)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+      
       
       
       
       
       
     </g>
-  <ellipse cx="200" cy="164" rx="69.36" ry="64.67999999999999" fill="url(#kael_baby_rear_hair)" stroke="#1E1626" stroke-width="2.8"/></g>
+  <ellipse cx="200" cy="164" rx="55.08" ry="54.879999999999995" fill="url(#kael_baby_rear_hair)" stroke="#1E1626" stroke-width="2.4"/></g>
         
         
       
