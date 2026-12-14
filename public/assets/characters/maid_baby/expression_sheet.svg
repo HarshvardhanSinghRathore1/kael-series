@@ -1,0 +1,1803 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <rect width="1920" height="1080" fill="#20212A"/>
+  <rect x="24" y="22" width="1872" height="1036" rx="16" fill="none" stroke="#D8AE50" stroke-width="2.5" stroke-opacity="0.6"/>
+  <text x="85" y="72" fill="#D8AE50" font-family="Georgia, serif" font-size="32" font-weight="bold" letter-spacing="2.5">KAEL-CH-006 — MAID'S NEWBORN SON — 11 EXPRESSION SHEET</text>
+  <text x="85" y="106" fill="#F1E5CB" font-family="sans-serif" font-size="17" opacity="0.85">Eye colour: Soft Warm Brown  |  Skin: Warm Peach (#F7DEC9)</text>
+  
+      <g>
+        <rect x="85" y="135" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="180" y="147" width="245" height="225" viewBox="70 45 260 250">
+          
+  
+  <defs>
+    <linearGradient id="maid_baby_ex_neutral_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D4A894"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_neutral_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#966552"/>
+      <stop offset="30%" stop-color="#6A4335"/>
+      <stop offset="86%" stop-color="#3B221B"/>
+      <stop offset="100%" stop-color="#3B221B"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_neutral_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#D9CCB6"/>
+      <stop offset="68%" stop-color="#D9CCB6"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_neutral_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D3B47"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_neutral_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8926E"/>
+      <stop offset="45%" stop-color="#8C6548"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_neutral_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6E4730"/>
+      <stop offset="78%" stop-color="#B88462"/>
+      <stop offset="100%" stop-color="#6E4730"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_neutral_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="maid_baby_ex_neutral_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="maid_baby_ex_neutral_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#maid_baby_ex_neutral_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#maid_baby_ex_neutral_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#maid_baby_ex_neutral_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#maid_baby_ex_neutral_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#maid_baby_ex_neutral_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_neutral_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="maid_baby_ex_neutralL_ec_l"><path d="M 194.94 173 C 189.14 158.485, 169.565 160.485, 165.94 171 C 170.29 183.28, 189.14 183.28, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 158.485, 169.565 160.485, 165.94 171 C 170.29 183.28, 189.14 183.28, 194.94 173 Z" fill="url(#maid_baby_ex_neutralL_sclera)" stroke="none"/>
+  
+    <clipPath id="maid_baby_ex_neutralR_ec_r"><path d="M 219.65 173 C 224.638 158.485, 241.4725 160.485, 244.59 171 C 240.849 183.28, 224.638 183.28, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 158.485, 241.4725 160.485, 244.59 171 C 240.849 183.28, 224.638 183.28, 219.65 173 Z" fill="url(#maid_baby_ex_neutralR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#maid_baby_ex_neutralL_ec_l)">
+      
+      <ellipse cx="180.44" cy="170.93575" rx="8.99" ry="10.75" fill="url(#maid_baby_ex_neutralL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="171.93575" rx="3.9556" ry="4.6676079999999995" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 159.075 L 169.94 159.075 L 169.94 167.8875 Q 180.44 165.5375 190.94 167.8875 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 174.37575 Q 180.44 179.32075 185.3845 174.37575" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="168.57075" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="174.37575" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#maid_baby_ex_neutralR_ec_r)">
+      
+      <ellipse cx="232.12" cy="170.93575" rx="7.731400000000001" ry="10.75" fill="url(#maid_baby_ex_neutralR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="171.93575" rx="3.401816" ry="4.01414288" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 159.075 L 248.59 159.075 L 248.59 167.8875 Q 232.12 165.5375 215.65 167.8875 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 174.37575 Q 232.12 179.32075 236.37227000000001 174.37575" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="168.57075" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="174.37575" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 155.985 Q 180.44 152.485 167.94 156.985" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 158.485, 169.565 160.485, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 182.78 Q 180.44 184.48 168.84 182.28" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 155.985 Q 232.12 152.485 242.59 156.985" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 158.485, 241.4725 160.485, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 182.78 Q 232.12 184.48 242.096 182.28" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 166.94 151 Q 180.44 148.5 193.94 150" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 151 Q 232.12 148.5 243.73000000000002 150" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 203.82 198.7 Q 209.9 200.5 215.98000000000002 198.7" fill="none" stroke="#1E1626" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M 207.24 201.89999999999998 Q 209.9 202.89999999999998 212.56 201.89999999999998" fill="none" stroke="#D48486" stroke-width="1.3" opacity="0.58" stroke-linecap="round"/>
+      
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#maid_baby_ex_neutral_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#maid_baby_ex_neutral_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+      
+  </g>
+
+        </svg>
+        <text x="302.5" y="402" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">NEUTRAL</text>
+      </g>
+    
+
+      <g>
+        <rect x="535" y="135" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="630" y="147" width="245" height="225" viewBox="70 45 260 250">
+          
+  
+  <defs>
+    <linearGradient id="maid_baby_ex_happiness_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D4A894"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_happiness_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#966552"/>
+      <stop offset="30%" stop-color="#6A4335"/>
+      <stop offset="86%" stop-color="#3B221B"/>
+      <stop offset="100%" stop-color="#3B221B"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_happiness_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#D9CCB6"/>
+      <stop offset="68%" stop-color="#D9CCB6"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_happiness_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D3B47"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_happiness_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8926E"/>
+      <stop offset="45%" stop-color="#8C6548"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_happiness_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6E4730"/>
+      <stop offset="78%" stop-color="#B88462"/>
+      <stop offset="100%" stop-color="#6E4730"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_happiness_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="maid_baby_ex_happiness_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="maid_baby_ex_happiness_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#maid_baby_ex_happiness_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#maid_baby_ex_happiness_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#maid_baby_ex_happiness_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#maid_baby_ex_happiness_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#maid_baby_ex_happiness_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_happiness_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.26"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.26"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="maid_baby_ex_happinessL_ec_l"><path d="M 194.94 173 C 189.14 159.465, 169.565 161.465, 165.94 171 C 170.29 182.32, 189.14 182.32, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 159.465, 169.565 161.465, 165.94 171 C 170.29 182.32, 189.14 182.32, 194.94 173 Z" fill="url(#maid_baby_ex_happinessL_sclera)" stroke="none"/>
+  
+    <clipPath id="maid_baby_ex_happinessR_ec_r"><path d="M 219.65 173 C 224.638 159.465, 241.4725 161.465, 244.59 171 C 240.849 182.32, 224.638 182.32, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 159.465, 241.4725 161.465, 244.59 171 C 240.849 182.32, 224.638 182.32, 219.65 173 Z" fill="url(#maid_baby_ex_happinessR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#maid_baby_ex_happinessL_ec_l)">
+      
+      <ellipse cx="180.44" cy="171.0325" rx="8.99" ry="10.75" fill="url(#maid_baby_ex_happinessL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="172.0325" rx="4.192936" ry="4.94766448" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 160.175 L 169.94 160.175 L 169.94 168.2375 Q 180.44 166.0875 190.94 168.2375 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 174.4725 Q 180.44 179.4175 185.3845 174.4725" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="168.6675" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="174.4725" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#maid_baby_ex_happinessR_ec_r)">
+      
+      <ellipse cx="232.12" cy="171.0325" rx="7.731400000000001" ry="10.75" fill="url(#maid_baby_ex_happinessR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="172.0325" rx="3.6059249600000003" ry="4.2549914528" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 160.175 L 248.59 160.175 L 248.59 168.2375 Q 232.12 166.0875 215.65 168.2375 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 174.4725 Q 232.12 179.4175 236.37227000000001 174.4725" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="168.6675" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="174.4725" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 156.965 Q 180.44 153.465 167.94 157.965" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 159.465, 169.565 161.465, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 181.82 Q 180.44 183.51999999999998 168.84 181.32" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 156.965 Q 232.12 153.465 242.59 157.965" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 159.465, 241.4725 161.465, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 181.82 Q 232.12 183.51999999999998 242.096 181.32" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 166.94 147.5 Q 180.44 141.5 193.94 145.5" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 147.5 Q 232.12 141.5 243.73000000000002 145.5" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 201.54000000000002 197.7 Q 209.9 202.64 218.26 197.7" fill="none" stroke="#1E1626" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M 206.1 200.73999999999998 Q 209.9 201.88 213.70000000000002 200.73999999999998" fill="none" stroke="#D48486" stroke-width="1.4" opacity="0.7" stroke-linecap="round"/>
+      
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#maid_baby_ex_happiness_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#maid_baby_ex_happiness_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+      
+  </g>
+
+        </svg>
+        <text x="752.5" y="402" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">HAPPINESS</text>
+      </g>
+    
+
+      <g>
+        <rect x="985" y="135" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="1080" y="147" width="245" height="225" viewBox="70 45 260 250">
+          
+  
+  <defs>
+    <linearGradient id="maid_baby_ex_sadness_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D4A894"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sadness_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#966552"/>
+      <stop offset="30%" stop-color="#6A4335"/>
+      <stop offset="86%" stop-color="#3B221B"/>
+      <stop offset="100%" stop-color="#3B221B"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sadness_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#D9CCB6"/>
+      <stop offset="68%" stop-color="#D9CCB6"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sadness_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D3B47"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sadness_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8926E"/>
+      <stop offset="45%" stop-color="#8C6548"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sadness_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6E4730"/>
+      <stop offset="78%" stop-color="#B88462"/>
+      <stop offset="100%" stop-color="#6E4730"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sadness_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="maid_baby_ex_sadness_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="maid_baby_ex_sadness_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#maid_baby_ex_sadness_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#maid_baby_ex_sadness_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#maid_baby_ex_sadness_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#maid_baby_ex_sadness_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#maid_baby_ex_sadness_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_sadness_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_sadness_stress)" opacity="0.18"/>
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="maid_baby_ex_sadnessL_ec_l"><path d="M 194.94 173 C 189.14 159.71, 169.565 161.71, 165.94 171 C 170.29 182.08, 189.14 182.08, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 159.71, 169.565 161.71, 165.94 171 C 170.29 182.08, 189.14 182.08, 194.94 173 Z" fill="url(#maid_baby_ex_sadnessL_sclera)" stroke="none"/>
+  
+    <clipPath id="maid_baby_ex_sadnessR_ec_r"><path d="M 219.65 173 C 224.638 159.71, 241.4725 161.71, 244.59 171 C 240.849 182.08, 224.638 182.08, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 159.71, 241.4725 161.71, 244.59 171 C 240.849 182.08, 224.638 182.08, 219.65 173 Z" fill="url(#maid_baby_ex_sadnessR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#maid_baby_ex_sadnessL_ec_l)">
+      
+      <ellipse cx="180.44" cy="170.6455" rx="8.99" ry="10.75" fill="url(#maid_baby_ex_sadnessL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="171.6455" rx="4.113824" ry="4.85431232" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 160.45 L 169.94 160.45 L 169.94 168.325 Q 180.44 166.225 190.94 168.325 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 174.0855 Q 180.44 179.0305 185.3845 174.0855" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="168.2805" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="174.0855" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#maid_baby_ex_sadnessR_ec_r)">
+      
+      <ellipse cx="232.12" cy="170.6455" rx="7.731400000000001" ry="10.75" fill="url(#maid_baby_ex_sadnessR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="171.6455" rx="3.5378886400000003" ry="4.1747085952" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 160.45 L 248.59 160.45 L 248.59 168.325 Q 232.12 166.225 215.65 168.325 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 174.0855 Q 232.12 179.0305 236.37227000000001 174.0855" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="168.2805" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="174.0855" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 157.21 Q 180.44 153.71 167.94 158.21" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 159.71, 169.565 161.71, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 181.58 Q 180.44 183.28 168.84 181.08" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 157.21 Q 232.12 153.71 242.59 158.21" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 159.71, 241.4725 161.71, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 181.58 Q 232.12 183.28 242.096 181.08" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+          <path d="M 176.44 180.75 Q 173.44 196 176.44 210" fill="none" stroke="#DCEEFF" stroke-width="3.0" stroke-linecap="round" opacity="0.35"/>
+          <path d="M 235.12 180.75 Q 238.12 194 235.12 206" fill="none" stroke="#DCEEFF" stroke-width="2.6" stroke-linecap="round" opacity="0.35"/>
+        
+        <path d="M 166.94 145.5 Q 180.44 144.5 193.94 151.5" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 145.5 Q 232.12 144.5 243.73000000000002 151.5" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 203.06 200.73999999999998 Q 209.9 195.42 216.74 200.73999999999998" fill="none" stroke="#1E1626" stroke-width="2.0" stroke-linecap="round"/>
+        <path d="M 206.48000000000002 201.88 Q 209.9 202.64 213.32 201.88" fill="none" stroke="#D4A894" stroke-width="1.3" opacity="0.7"/>
+      
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#maid_baby_ex_sadness_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#maid_baby_ex_sadness_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+      
+  </g>
+
+        </svg>
+        <text x="1202.5" y="402" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">SADNESS</text>
+      </g>
+    
+
+      <g>
+        <rect x="1435" y="135" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="1530" y="147" width="245" height="225" viewBox="70 45 260 250">
+          
+  
+  <defs>
+    <linearGradient id="maid_baby_ex_fear_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D4A894"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_fear_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#966552"/>
+      <stop offset="30%" stop-color="#6A4335"/>
+      <stop offset="86%" stop-color="#3B221B"/>
+      <stop offset="100%" stop-color="#3B221B"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_fear_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#D9CCB6"/>
+      <stop offset="68%" stop-color="#D9CCB6"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_fear_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D3B47"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_fear_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8926E"/>
+      <stop offset="45%" stop-color="#8C6548"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_fear_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6E4730"/>
+      <stop offset="78%" stop-color="#B88462"/>
+      <stop offset="100%" stop-color="#6E4730"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_fear_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="maid_baby_ex_fear_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="maid_baby_ex_fear_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#maid_baby_ex_fear_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#maid_baby_ex_fear_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#maid_baby_ex_fear_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#maid_baby_ex_fear_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#maid_baby_ex_fear_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_fear_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_fear_stress)" opacity="0.52"/>
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="maid_baby_ex_fearL_ec_l"><path d="M 194.94 173 C 189.14 155.9125, 169.565 157.9125, 165.94 171 C 170.29 185.8, 189.14 185.8, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 155.9125, 169.565 157.9125, 165.94 171 C 170.29 185.8, 189.14 185.8, 194.94 173 Z" fill="url(#maid_baby_ex_fearL_sclera)" stroke="none"/>
+  
+    <clipPath id="maid_baby_ex_fearR_ec_r"><path d="M 219.65 173 C 224.638 155.9125, 241.4725 157.9125, 244.59 171 C 240.849 185.8, 224.638 185.8, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 155.9125, 241.4725 157.9125, 244.59 171 C 240.849 185.8, 224.638 185.8, 219.65 173 Z" fill="url(#maid_baby_ex_fearR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#maid_baby_ex_fearL_ec_l)">
+      
+      <ellipse cx="180.44" cy="171.90325" rx="8.99" ry="10.75" fill="url(#maid_baby_ex_fearL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="172.90325" rx="2.531584" ry="2.98726912" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 156.1875 L 169.94 156.1875 L 169.94 166.96875 Q 180.44 164.09375 190.94 166.96875 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 175.34325 Q 180.44 180.28825 185.3845 175.34325" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="169.53825" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="175.34325" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#maid_baby_ex_fearR_ec_r)">
+      
+      <ellipse cx="232.12" cy="171.90325" rx="7.731400000000001" ry="10.75" fill="url(#maid_baby_ex_fearR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="172.90325" rx="2.1771622400000004" ry="2.5690514432000002" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 156.1875 L 248.59 156.1875 L 248.59 166.96875 Q 232.12 164.09375 215.65 166.96875 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 175.34325 Q 232.12 180.28825 236.37227000000001 175.34325" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="169.53825" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="175.34325" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 153.4125 Q 180.44 149.9125 167.94 154.4125" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 155.9125, 169.565 157.9125, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 185.3 Q 180.44 187 168.84 184.8" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 153.4125 Q 232.12 149.9125 242.59 154.4125" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 155.9125, 241.4725 157.9125, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 185.3 Q 232.12 187 242.096 184.8" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 166.94 140.75 Q 180.44 138.5 193.94 148.25" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 140.75 Q 232.12 138.5 243.73000000000002 148.25" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+      
+      <ellipse cx="209.9" cy="199.7" rx="7.6" ry="4.18" fill="#521D29" stroke="#1E1626" stroke-width="2.0"/>
+      <path d="M 204.428 197.40099999999998 Q 209.9 198.237 215.372 197.40099999999998" fill="#FFFDF9"/>
+      <ellipse cx="209.9" cy="201.45559999999998" rx="4.18" ry="1.4629999999999999" fill="#D66873" opacity="0.85"/>
+    
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#maid_baby_ex_fear_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#maid_baby_ex_fear_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+      
+  </g>
+
+        </svg>
+        <text x="1652.5" y="402" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">FEAR</text>
+      </g>
+    
+
+      <g>
+        <rect x="85" y="438" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="180" y="450" width="245" height="225" viewBox="70 45 260 250">
+          
+  
+  <defs>
+    <linearGradient id="maid_baby_ex_shock_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D4A894"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_shock_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#966552"/>
+      <stop offset="30%" stop-color="#6A4335"/>
+      <stop offset="86%" stop-color="#3B221B"/>
+      <stop offset="100%" stop-color="#3B221B"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_shock_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#D9CCB6"/>
+      <stop offset="68%" stop-color="#D9CCB6"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_shock_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D3B47"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_shock_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8926E"/>
+      <stop offset="45%" stop-color="#8C6548"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_shock_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6E4730"/>
+      <stop offset="78%" stop-color="#B88462"/>
+      <stop offset="100%" stop-color="#6E4730"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_shock_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="maid_baby_ex_shock_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="maid_baby_ex_shock_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#maid_baby_ex_shock_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#maid_baby_ex_shock_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#maid_baby_ex_shock_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#maid_baby_ex_shock_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#maid_baby_ex_shock_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_shock_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_shock_stress)" opacity="0.35"/>
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="maid_baby_ex_shockL_ec_l"><path d="M 194.94 173 C 189.14 155.3, 169.565 157.3, 165.94 171 C 170.29 186.4, 189.14 186.4, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 155.3, 169.565 157.3, 165.94 171 C 170.29 186.4, 189.14 186.4, 194.94 173 Z" fill="url(#maid_baby_ex_shockL_sclera)" stroke="none"/>
+  
+    <clipPath id="maid_baby_ex_shockR_ec_r"><path d="M 219.65 173 C 224.638 155.3, 241.4725 157.3, 244.59 171 C 240.849 186.4, 224.638 186.4, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 155.3, 241.4725 157.3, 244.59 171 C 240.849 186.4, 224.638 186.4, 219.65 173 Z" fill="url(#maid_baby_ex_shockR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#maid_baby_ex_shockL_ec_l)">
+      
+      <ellipse cx="180.44" cy="172" rx="8.99" ry="10.75" fill="url(#maid_baby_ex_shockL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="173" rx="2.215136" ry="2.61386048" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 155.5 L 169.94 155.5 L 169.94 166.75 Q 180.44 163.75 190.94 166.75 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 175.44 Q 180.44 180.385 185.3845 175.44" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="169.635" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="175.44" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#maid_baby_ex_shockR_ec_r)">
+      
+      <ellipse cx="232.12" cy="172" rx="7.731400000000001" ry="10.75" fill="url(#maid_baby_ex_shockR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="173" rx="1.9050169600000002" ry="2.2479200128000003" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 155.5 L 248.59 155.5 L 248.59 166.75 Q 232.12 163.75 215.65 166.75 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 175.44 Q 232.12 180.385 236.37227000000001 175.44" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="169.635" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="175.44" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 152.8 Q 180.44 149.3 167.94 153.8" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 155.3, 169.565 157.3, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 185.9 Q 180.44 187.6 168.84 185.4" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 152.8 Q 232.12 149.3 242.59 153.8" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 155.3, 241.4725 157.3, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 185.9 Q 232.12 187.6 242.096 185.4" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 166.94 140.5 Q 180.44 135.5 193.94 144.5" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 140.5 Q 232.12 135.5 243.73000000000002 144.5" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+      
+      <ellipse cx="209.9" cy="199.7" rx="6.46" ry="7.6" fill="#521D29" stroke="#1E1626" stroke-width="2.0"/>
+      <path d="M 205.24880000000002 195.51999999999998 Q 209.9 197.04 214.5512 195.51999999999998" fill="#FFFDF9"/>
+      <ellipse cx="209.9" cy="202.892" rx="3.5530000000000004" ry="2.6599999999999997" fill="#D66873" opacity="0.85"/>
+    
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#maid_baby_ex_shock_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#maid_baby_ex_shock_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+      
+  </g>
+
+        </svg>
+        <text x="302.5" y="705" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">SHOCK</text>
+      </g>
+    
+
+      <g>
+        <rect x="535" y="438" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="630" y="450" width="245" height="225" viewBox="70 45 260 250">
+          
+  
+  <defs>
+    <linearGradient id="maid_baby_ex_anger_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D4A894"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_anger_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#966552"/>
+      <stop offset="30%" stop-color="#6A4335"/>
+      <stop offset="86%" stop-color="#3B221B"/>
+      <stop offset="100%" stop-color="#3B221B"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_anger_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#D9CCB6"/>
+      <stop offset="68%" stop-color="#D9CCB6"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_anger_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D3B47"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_anger_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8926E"/>
+      <stop offset="45%" stop-color="#8C6548"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_anger_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6E4730"/>
+      <stop offset="78%" stop-color="#B88462"/>
+      <stop offset="100%" stop-color="#6E4730"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_anger_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="maid_baby_ex_anger_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="maid_baby_ex_anger_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#maid_baby_ex_anger_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#maid_baby_ex_anger_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#maid_baby_ex_anger_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#maid_baby_ex_anger_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#maid_baby_ex_anger_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_anger_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_anger_stress)" opacity="0.32"/>
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="maid_baby_ex_angerL_ec_l"><path d="M 194.94 173 C 189.14 159.955, 169.565 161.955, 165.94 171 C 170.29 181.84, 189.14 181.84, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 159.955, 169.565 161.955, 165.94 171 C 170.29 181.84, 189.14 181.84, 194.94 173 Z" fill="url(#maid_baby_ex_angerL_sclera)" stroke="none"/>
+  
+    <clipPath id="maid_baby_ex_angerR_ec_r"><path d="M 219.65 173 C 224.638 159.955, 241.4725 161.955, 244.59 171 C 240.849 181.84, 224.638 181.84, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 159.955, 241.4725 161.955, 244.59 171 C 240.849 181.84, 224.638 181.84, 219.65 173 Z" fill="url(#maid_baby_ex_angerR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#maid_baby_ex_angerL_ec_l)">
+      
+      <ellipse cx="180.44" cy="170.54875" rx="8.99" ry="10.75" fill="url(#maid_baby_ex_angerL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="171.54875" rx="3.243592" ry="3.82743856" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 160.725 L 169.94 160.725 L 169.94 168.4125 Q 180.44 166.3625 190.94 168.4125 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 173.98875 Q 180.44 178.93375 185.3845 173.98875" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="168.18375" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="173.98875" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#maid_baby_ex_angerR_ec_r)">
+      
+      <ellipse cx="232.12" cy="170.54875" rx="7.731400000000001" ry="10.75" fill="url(#maid_baby_ex_angerR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="171.54875" rx="2.78948912" ry="3.2915971615999995" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 160.725 L 248.59 160.725 L 248.59 168.4125 Q 232.12 166.3625 215.65 168.4125 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 173.98875 Q 232.12 178.93375 236.37227000000001 173.98875" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="168.18375" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="173.98875" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 157.455 Q 180.44 153.955 167.94 158.455" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 159.955, 169.565 161.955, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 181.34 Q 180.44 183.04 168.84 180.84" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 157.455 Q 232.12 153.955 242.59 158.455" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 159.955, 241.4725 161.955, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 181.34 Q 232.12 183.04 242.096 180.84" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 166.94 159 Q 180.44 152.5 193.94 150" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 159 Q 232.12 152.5 243.73000000000002 150" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 201.54000000000002 199.7 Q 209.9 194.66 218.26 199.7 Q 209.9 202.26 201.54000000000002 199.7 Z" fill="#FFFDF9" stroke="#1E1626" stroke-width="1.9"/>
+        <line x1="203.06" y1="199.2" x2="216.74" y2="199.2" stroke="#1E1626" stroke-width="1.1" opacity="0.6"/>
+      
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#maid_baby_ex_anger_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#maid_baby_ex_anger_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+      
+  </g>
+
+        </svg>
+        <text x="752.5" y="705" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">ANGER</text>
+      </g>
+    
+
+      <g>
+        <rect x="985" y="438" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="1080" y="450" width="245" height="225" viewBox="70 45 260 250">
+          
+  
+  <defs>
+    <linearGradient id="maid_baby_ex_determination_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D4A894"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_determination_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#966552"/>
+      <stop offset="30%" stop-color="#6A4335"/>
+      <stop offset="86%" stop-color="#3B221B"/>
+      <stop offset="100%" stop-color="#3B221B"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_determination_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#D9CCB6"/>
+      <stop offset="68%" stop-color="#D9CCB6"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_determination_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D3B47"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_determination_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8926E"/>
+      <stop offset="45%" stop-color="#8C6548"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_determination_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6E4730"/>
+      <stop offset="78%" stop-color="#B88462"/>
+      <stop offset="100%" stop-color="#6E4730"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_determination_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="maid_baby_ex_determination_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="maid_baby_ex_determination_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#maid_baby_ex_determination_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#maid_baby_ex_determination_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#maid_baby_ex_determination_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#maid_baby_ex_determination_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#maid_baby_ex_determination_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_determination_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_determination_stress)" opacity="0.12"/>
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="maid_baby_ex_determinationL_ec_l"><path d="M 194.94 173 C 189.14 159.22, 169.565 161.22, 165.94 171 C 170.29 182.56, 189.14 182.56, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 159.22, 169.565 161.22, 165.94 171 C 170.29 182.56, 189.14 182.56, 194.94 173 Z" fill="url(#maid_baby_ex_determinationL_sclera)" stroke="none"/>
+  
+    <clipPath id="maid_baby_ex_determinationR_ec_r"><path d="M 219.65 173 C 224.638 159.22, 241.4725 161.22, 244.59 171 C 240.849 182.56, 224.638 182.56, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 159.22, 241.4725 161.22, 244.59 171 C 240.849 182.56, 224.638 182.56, 219.65 173 Z" fill="url(#maid_baby_ex_determinationR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#maid_baby_ex_determinationL_ec_l)">
+      
+      <ellipse cx="180.44" cy="170.790625" rx="8.99" ry="10.75" fill="url(#maid_baby_ex_determinationL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="171.790625" rx="3.639152" ry="4.29419936" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 159.9 L 169.94 159.9 L 169.94 168.15 Q 180.44 165.95 190.94 168.15 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 174.230625 Q 180.44 179.175625 185.3845 174.230625" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="168.425625" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="174.230625" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#maid_baby_ex_determinationR_ec_r)">
+      
+      <ellipse cx="232.12" cy="170.790625" rx="7.731400000000001" ry="10.75" fill="url(#maid_baby_ex_determinationR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="171.790625" rx="3.1296707200000005" ry="3.6930114496" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 159.9 L 248.59 159.9 L 248.59 168.15 Q 232.12 165.95 215.65 168.15 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 174.230625 Q 232.12 179.175625 236.37227000000001 174.230625" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="168.425625" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="174.230625" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 156.72 Q 180.44 153.22 167.94 157.72" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 159.22, 169.565 161.22, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 182.06 Q 180.44 183.76 168.84 181.56" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 156.72 Q 232.12 153.22 242.59 157.72" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 159.22, 241.4725 161.22, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 182.06 Q 232.12 183.76 242.096 181.56" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 166.94 155.25 Q 180.44 149.5 193.94 149.75" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 155.25 Q 232.12 149.5 243.73000000000002 149.75" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M 203.06 198.7 L 216.74 198.7" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#maid_baby_ex_determination_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#maid_baby_ex_determination_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+      
+  </g>
+
+        </svg>
+        <text x="1202.5" y="705" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">DETERMINATION</text>
+      </g>
+    
+
+      <g>
+        <rect x="1435" y="438" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="1530" y="450" width="245" height="225" viewBox="70 45 260 250">
+          
+  
+  <defs>
+    <linearGradient id="maid_baby_ex_grief_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D4A894"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_grief_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#966552"/>
+      <stop offset="30%" stop-color="#6A4335"/>
+      <stop offset="86%" stop-color="#3B221B"/>
+      <stop offset="100%" stop-color="#3B221B"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_grief_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#D9CCB6"/>
+      <stop offset="68%" stop-color="#D9CCB6"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_grief_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D3B47"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_grief_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8926E"/>
+      <stop offset="45%" stop-color="#8C6548"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_grief_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6E4730"/>
+      <stop offset="78%" stop-color="#B88462"/>
+      <stop offset="100%" stop-color="#6E4730"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_grief_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="maid_baby_ex_grief_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="maid_baby_ex_grief_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#maid_baby_ex_grief_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#maid_baby_ex_grief_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#maid_baby_ex_grief_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#maid_baby_ex_grief_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#maid_baby_ex_grief_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_grief_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_grief_stress)" opacity="0.62"/>
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="maid_baby_ex_griefL_ec_l"><path d="M 194.94 173 C 189.14 161.18, 169.565 163.18, 165.94 171 C 170.29 180.64, 189.14 180.64, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 161.18, 169.565 163.18, 165.94 171 C 170.29 180.64, 189.14 180.64, 194.94 173 Z" fill="url(#maid_baby_ex_griefL_sclera)" stroke="none"/>
+  
+    <clipPath id="maid_baby_ex_griefR_ec_r"><path d="M 219.65 173 C 224.638 161.18, 241.4725 163.18, 244.59 171 C 240.849 180.64, 224.638 180.64, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 161.18, 241.4725 163.18, 244.59 171 C 240.849 180.64, 224.638 180.64, 219.65 173 Z" fill="url(#maid_baby_ex_griefR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#maid_baby_ex_griefL_ec_l)">
+      
+      <ellipse cx="180.44" cy="170.2585" rx="8.99" ry="10.75" fill="url(#maid_baby_ex_griefL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="171.2585" rx="3.876488" ry="4.57425584" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 162.1 L 169.94 162.1 L 169.94 168.85 Q 180.44 167.05 190.94 168.85 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 173.6985 Q 180.44 178.6435 185.3845 173.6985" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="167.8935" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="173.6985" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#maid_baby_ex_griefR_ec_r)">
+      
+      <ellipse cx="232.12" cy="170.2585" rx="7.731400000000001" ry="10.75" fill="url(#maid_baby_ex_griefR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="171.2585" rx="3.33377968" ry="3.9338600223999998" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 162.1 L 248.59 162.1 L 248.59 168.85 Q 232.12 167.05 215.65 168.85 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 173.6985 Q 232.12 178.6435 236.37227000000001 173.6985" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="167.8935" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="173.6985" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 158.68 Q 180.44 155.18 167.94 159.68" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 161.18, 169.565 163.18, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 180.14 Q 180.44 181.83999999999997 168.84 179.64" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 158.68 Q 232.12 155.18 242.59 159.68" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 161.18, 241.4725 163.18, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 180.14 Q 232.12 181.83999999999997 242.096 179.64" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+          <path d="M 176.44 180.75 Q 173.44 196 176.44 210" fill="none" stroke="#DCEEFF" stroke-width="3.0" stroke-linecap="round" opacity="0.85"/>
+          <path d="M 235.12 180.75 Q 238.12 194 235.12 206" fill="none" stroke="#DCEEFF" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+        
+        <path d="M 166.94 143 Q 180.44 142.5 193.94 152" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 143 Q 232.12 142.5 243.73000000000002 152" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 203.06 200.73999999999998 Q 209.9 195.42 216.74 200.73999999999998" fill="none" stroke="#1E1626" stroke-width="2.0" stroke-linecap="round"/>
+        <path d="M 206.48000000000002 201.88 Q 209.9 202.64 213.32 201.88" fill="none" stroke="#D4A894" stroke-width="1.3" opacity="0.7"/>
+      
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#maid_baby_ex_grief_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#maid_baby_ex_grief_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+      
+  </g>
+
+        </svg>
+        <text x="1652.5" y="705" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">GRIEF</text>
+      </g>
+    
+
+      <g>
+        <rect x="85" y="741" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="180" y="753" width="245" height="225" viewBox="70 45 260 250">
+          
+  
+  <defs>
+    <linearGradient id="maid_baby_ex_exhaustion_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D4A894"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_exhaustion_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#966552"/>
+      <stop offset="30%" stop-color="#6A4335"/>
+      <stop offset="86%" stop-color="#3B221B"/>
+      <stop offset="100%" stop-color="#3B221B"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_exhaustion_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#D9CCB6"/>
+      <stop offset="68%" stop-color="#D9CCB6"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_exhaustion_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D3B47"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_exhaustion_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8926E"/>
+      <stop offset="45%" stop-color="#8C6548"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_exhaustion_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6E4730"/>
+      <stop offset="78%" stop-color="#B88462"/>
+      <stop offset="100%" stop-color="#6E4730"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_exhaustion_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="maid_baby_ex_exhaustion_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="maid_baby_ex_exhaustion_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#maid_baby_ex_exhaustion_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#maid_baby_ex_exhaustion_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#maid_baby_ex_exhaustion_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#maid_baby_ex_exhaustion_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#maid_baby_ex_exhaustion_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_exhaustion_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_exhaustion_stress)" opacity="0.82"/>
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="maid_baby_ex_exhaustionL_ec_l"><path d="M 194.94 173 C 189.14 162.65, 169.565 164.65, 165.94 171 C 170.29 179.2, 189.14 179.2, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 162.65, 169.565 164.65, 165.94 171 C 170.29 179.2, 189.14 179.2, 194.94 173 Z" fill="url(#maid_baby_ex_exhaustionL_sclera)" stroke="none"/>
+  
+    <clipPath id="maid_baby_ex_exhaustionR_ec_r"><path d="M 219.65 173 C 224.638 162.65, 241.4725 164.65, 244.59 171 C 240.849 179.2, 224.638 179.2, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 162.65, 241.4725 164.65, 244.59 171 C 240.849 179.2, 224.638 179.2, 219.65 173 Z" fill="url(#maid_baby_ex_exhaustionR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#maid_baby_ex_exhaustionL_ec_l)">
+      
+      <ellipse cx="180.44" cy="169.8715" rx="8.99" ry="10.75" fill="url(#maid_baby_ex_exhaustionL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="170.8715" rx="3.56004" ry="4.200847199999999" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 163.75 L 169.94 163.75 L 169.94 169.375 Q 180.44 167.875 190.94 169.375 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 173.3115 Q 180.44 178.2565 185.3845 173.3115" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="167.5065" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="173.3115" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#maid_baby_ex_exhaustionR_ec_r)">
+      
+      <ellipse cx="232.12" cy="169.8715" rx="7.731400000000001" ry="10.75" fill="url(#maid_baby_ex_exhaustionR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="170.8715" rx="3.0616344000000004" ry="3.6127285920000003" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 163.75 L 248.59 163.75 L 248.59 169.375 Q 232.12 167.875 215.65 169.375 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 173.3115 Q 232.12 178.2565 236.37227000000001 173.3115" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="167.5065" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="173.3115" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 160.15 Q 180.44 156.65 167.94 161.15" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 162.65, 169.565 164.65, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 178.7 Q 180.44 180.39999999999998 168.84 178.2" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 160.15 Q 232.12 156.65 242.59 161.15" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 162.65, 241.4725 164.65, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 178.7 Q 232.12 180.39999999999998 242.096 178.2" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 166.94 150.5 Q 180.44 150.5 193.94 154.5" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 150.5 Q 232.12 150.5 243.73000000000002 154.5" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M 203.82 199.7 Q 207.9 196.7 215.98000000000002 200.7" fill="none" stroke="#1E1626" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#maid_baby_ex_exhaustion_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#maid_baby_ex_exhaustion_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+      
+  </g>
+
+        </svg>
+        <text x="302.5" y="1008" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">EXHAUSTION</text>
+      </g>
+    
+
+      <g>
+        <rect x="535" y="741" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="630" y="753" width="245" height="225" viewBox="70 45 260 250">
+          
+  
+  <defs>
+    <linearGradient id="maid_baby_ex_suspicion_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D4A894"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_suspicion_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#966552"/>
+      <stop offset="30%" stop-color="#6A4335"/>
+      <stop offset="86%" stop-color="#3B221B"/>
+      <stop offset="100%" stop-color="#3B221B"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_suspicion_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#D9CCB6"/>
+      <stop offset="68%" stop-color="#D9CCB6"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_suspicion_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D3B47"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_suspicion_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8926E"/>
+      <stop offset="45%" stop-color="#8C6548"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_suspicion_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6E4730"/>
+      <stop offset="78%" stop-color="#B88462"/>
+      <stop offset="100%" stop-color="#6E4730"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_suspicion_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="maid_baby_ex_suspicion_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="maid_baby_ex_suspicion_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#maid_baby_ex_suspicion_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#maid_baby_ex_suspicion_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#maid_baby_ex_suspicion_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#maid_baby_ex_suspicion_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#maid_baby_ex_suspicion_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_suspicion_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_suspicion_stress)" opacity="0.28"/>
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="maid_baby_ex_suspicionL_ec_l"><path d="M 194.94 173 C 189.14 161.67, 169.565 163.67, 165.94 171 C 170.29 180.16, 189.14 180.16, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 161.67, 169.565 163.67, 165.94 171 C 170.29 180.16, 189.14 180.16, 194.94 173 Z" fill="url(#maid_baby_ex_suspicionL_sclera)" stroke="none"/>
+  
+    <clipPath id="maid_baby_ex_suspicionR_ec_r"><path d="M 219.65 173 C 224.638 161.67, 241.4725 163.67, 244.59 171 C 240.849 180.16, 224.638 180.16, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 161.67, 241.4725 163.67, 244.59 171 C 240.849 180.16, 224.638 180.16, 219.65 173 Z" fill="url(#maid_baby_ex_suspicionR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#maid_baby_ex_suspicionL_ec_l)">
+      
+      <ellipse cx="180.44" cy="170.16175" rx="8.99" ry="10.75" fill="url(#maid_baby_ex_suspicionL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="171.16175" rx="3.322704" ry="3.92079072" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 162.65 L 169.94 162.65 L 169.94 169.025 Q 180.44 167.325 190.94 169.025 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 173.60175 Q 180.44 178.54675 185.3845 173.60175" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="167.79675" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="173.60175" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#maid_baby_ex_suspicionR_ec_r)">
+      
+      <ellipse cx="232.12" cy="170.16175" rx="7.731400000000001" ry="10.75" fill="url(#maid_baby_ex_suspicionR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="171.16175" rx="2.85752544" ry="3.3718800192" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 162.65 L 248.59 162.65 L 248.59 169.025 Q 232.12 167.325 215.65 169.025 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 173.60175 Q 232.12 178.54675 236.37227000000001 173.60175" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="167.79675" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="173.60175" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 159.17 Q 180.44 155.67 167.94 160.17" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 161.67, 169.565 163.67, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 179.66 Q 180.44 181.35999999999999 168.84 179.16" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 159.17 Q 232.12 155.67 242.59 160.17" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 161.67, 241.4725 163.67, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 179.66 Q 232.12 181.35999999999999 242.096 179.16" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 166.94 156 Q 180.44 152.5 193.94 151" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 147.5 Q 232.12 144.5 243.73000000000002 149.5" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M 203.44 198.7 Q 212.9 199.98 218.26 196.17999999999998" fill="none" stroke="#1E1626" stroke-width="2.0" stroke-linecap="round"/>
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#maid_baby_ex_suspicion_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#maid_baby_ex_suspicion_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+      
+  </g>
+
+        </svg>
+        <text x="752.5" y="1008" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">SUSPICION</text>
+      </g>
+    
+
+      <g>
+        <rect x="985" y="741" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="1080" y="753" width="245" height="225" viewBox="70 45 260 250">
+          
+  
+  <defs>
+    <linearGradient id="maid_baby_ex_sinister_smile_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#F7DEC9"/>
+      <stop offset="70%" stop-color="#F7DEC9"/>
+      <stop offset="100%" stop-color="#D4A894"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sinister_smile_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#966552"/>
+      <stop offset="30%" stop-color="#6A4335"/>
+      <stop offset="86%" stop-color="#3B221B"/>
+      <stop offset="100%" stop-color="#3B221B"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sinister_smile_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#D9CCB6"/>
+      <stop offset="68%" stop-color="#D9CCB6"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sinister_smile_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D3B47"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sinister_smile_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B8926E"/>
+      <stop offset="45%" stop-color="#8C6548"/>
+      <stop offset="100%" stop-color="#A6957E"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sinister_smile_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#6E4730"/>
+      <stop offset="78%" stop-color="#B88462"/>
+      <stop offset="100%" stop-color="#6E4730"/>
+    </linearGradient>
+    <linearGradient id="maid_baby_ex_sinister_smile_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="maid_baby_ex_sinister_smile_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="maid_baby_ex_sinister_smile_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 200 380)">
+    
+        
+        <g transform="rotate(0 200 210)"><ellipse cx="200" cy="160" rx="69.36" ry="62.699999999999996" fill="url(#maid_baby_ex_sinister_smile_hair)" stroke="#1E1626" stroke-width="2.6"/></g>
+        
+        
+        
+        
+    
+    <g id="layer_swaddle_torso">
+      <!-- Soft blanket collar nestling under chin (no floating neck gap) -->
+      <ellipse cx="200" cy="232" rx="57.8" ry="20" fill="url(#maid_baby_ex_sinister_smile_cloth1)" stroke="#1E1626" stroke-width="2.8"/>
+      <path d="M 142.88 232 C 121.80000000000001 284, 128.6 379, 166 410
+               Q 200 424 234 410
+               C 271.4 379, 278.2 284, 257.12 232
+               Q 200 248 142.88 232 Z"
+            fill="url(#maid_baby_ex_sinister_smile_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_swaddle_folds">
+        <path d="M 144.24 252 Q 208 290 259.84000000000003 278" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 255.76 248 Q 192 304 140.16 298" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 137.44 304 Q 200 324 262.56 304 L 259.84000000000003 332 Q 200 350 140.16 332 Z"
+              fill="url(#maid_baby_ex_sinister_smile_cloth2)" stroke="#1E1626" stroke-width="2.5"/>
+        
+      </g>
+    
+        <g transform="rotate(0 200 210)">
+    <g id="layer_head">
+      <path d="M 136.08 170 C 121.12 160, 122.48 192, 140.16 192" fill="url(#maid_baby_ex_sinister_smile_skin)" stroke="#1E1626" stroke-width="2.2"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_sinister_smile_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 132 158.76
+                     C 129.28 99.36, 270.72 99.36, 268 158.76
+                     C 272.08 204.96, 242.16 230.7, 207 231.36
+                     C 157.84 230.7, 127.92 204.96, 132 158.76 Z" fill="url(#maid_baby_ex_sinister_smile_stress)" opacity="0.38"/>
+      
+      <ellipse cx="176.36" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+         <ellipse cx="239.6" cy="187" rx="11" ry="5.5" fill="#E88B84" opacity="0.24"/>
+      <path d="M 211 169 L 214.5 182 L 210.5 184.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      
+    </g>
+  
+    <clipPath id="maid_baby_ex_sinister_smileL_ec_l"><path d="M 194.94 173 C 189.14 160.69, 169.565 162.69, 165.94 171 C 170.29 181.12, 189.14 181.12, 194.94 173 Z"/></clipPath>
+    <path d="M 194.94 173 C 189.14 160.69, 169.565 162.69, 165.94 171 C 170.29 181.12, 189.14 181.12, 194.94 173 Z" fill="url(#maid_baby_ex_sinister_smileL_sclera)" stroke="none"/>
+  
+    <clipPath id="maid_baby_ex_sinister_smileR_ec_r"><path d="M 219.65 173 C 224.638 160.69, 241.4725 162.69, 244.59 171 C 240.849 181.12, 224.638 181.12, 219.65 173 Z"/></clipPath>
+    <path d="M 219.65 173 C 224.638 160.69, 241.4725 162.69, 244.59 171 C 240.849 181.12, 224.638 181.12, 219.65 173 Z" fill="url(#maid_baby_ex_sinister_smileR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#maid_baby_ex_sinister_smileL_ec_l)">
+      
+      <ellipse cx="180.44" cy="170.452" rx="8.99" ry="10.75" fill="url(#maid_baby_ex_sinister_smileL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="180.44" cy="171.452" rx="3.085368" ry="3.6407342399999996" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 190.94 161.55 L 169.94 161.55 L 169.94 168.675 Q 180.44 166.775 190.94 168.675 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 175.4955 173.892 Q 180.44 178.837 185.3845 173.892" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="177.2036" cy="168.087" rx="2.5172000000000003" ry="1.9778" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="183.3168" cy="173.892" r="1.0788" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#maid_baby_ex_sinister_smileR_ec_r)">
+      
+      <ellipse cx="232.12" cy="170.452" rx="7.731400000000001" ry="10.75" fill="url(#maid_baby_ex_sinister_smileR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="232.12" cy="171.452" rx="2.65341648" ry="3.1310314464" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 215.65 161.55 L 248.59 161.55 L 248.59 168.675 Q 232.12 166.775 215.65 168.675 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 227.86773 173.892 Q 232.12 178.837 236.37227000000001 173.892" fill="none" stroke="#B88462" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="229.33669600000002" cy="168.087" rx="2.1647920000000003" ry="1.700908" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="234.59404800000002" cy="173.892" r="0.927768" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 192.94 158.19 Q 180.44 154.69 167.94 159.19" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 194.94 173 C 189.14 160.69, 169.565 162.69, 161.94 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 191.315 180.62 Q 180.44 182.32 168.84 180.12" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 221.65 158.19 Q 232.12 154.69 242.59 159.19" fill="none" stroke="#D4A894" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 219.65 173 C 224.638 160.69, 241.4725 162.69, 248.59 169" fill="none" stroke="#1E1626" stroke-width="3.8" stroke-linecap="round"/>
+    <path d="M 222.7675 180.62 Q 232.12 182.32 242.096 180.12" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 166.94 157 Q 180.44 149.5 193.94 150" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 220.51 155 Q 232.12 146.5 243.73000000000002 148" fill="none" stroke="#3B221B" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 200.78 199.7 Q 211.9 203.39999999999998 220.54000000000002 194.66" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 206.86 201.88 Q 212.9 203.39999999999998 216.36 199.98" fill="none" stroke="#D48486" stroke-width="1.4" opacity="0.75" stroke-linecap="round"/>
+      
+      <path d="M 140.16 160
+               C 140.16 96.72, 259.84000000000003 96.72, 259.84000000000003 160
+               Q 235.36 145.56 222 157.44
+               Q 212 138.96 198 156.12
+               Q 182 138.3 166 156.12
+               Q 153.76 144.24 140.16 160 Z"
+            fill="url(#maid_baby_ex_sinister_smile_hair)" stroke="#1E1626" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M 194 105.30000000000001 Q 210 90.12 220 108.6" fill="none" stroke="#1E1626" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+        <g><circle cx="232" cy="265.1649613942396" r="10.5" fill="url(#maid_baby_ex_sinister_smile_skin)" stroke="#1E1626" stroke-width="2.1"/>
+            <path d="M 228 263.1649613942396 q 4 -3 8 0" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.6"/></g>
+        
+      
+  </g>
+
+        </svg>
+        <text x="1202.5" y="1008" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">SINISTER SMILE</text>
+      </g>
+    
+</svg>

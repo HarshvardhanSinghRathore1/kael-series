@@ -1,0 +1,39 @@
+{
+  "name": "kael-series",
+  "version": "0.1.0",
+  "description": "KAEL — Dark Fantasy Animated Series (Phase 0: Reusable 2.5D Asset Library & Interactive Asset Gallery)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "viewer": "vite --port 5175 --open",
+    "viewer:build": "vite build",
+    "studio": "npx remotion studio src/index.ts",
+    "typecheck": "npx tsc --noEmit",
+    "render:stills": "node scripts/render_stills.mjs",
+    "render:tests": "node scripts/render_tests.mjs",
+    "qa:assets": "python scripts/qa_assets.py"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.1.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.290",
+    "@remotion/cli": "4.0.290",
+    "@remotion/renderer": "4.0.290",
+    "@remotion/three": "4.0.290",
+    "postprocessing": "6.37.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.290",
+    "three": "0.175.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "0.175.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "playwright-core": "^1.51.1",
+    "typescript": "^5.8.2",
+    "vite": "^6.3.2"
+  }
+}

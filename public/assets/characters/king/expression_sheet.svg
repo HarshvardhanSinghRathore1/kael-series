@@ -1,0 +1,2847 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <rect width="1920" height="1080" fill="#20212A"/>
+  <rect x="24" y="22" width="1872" height="1036" rx="16" fill="none" stroke="#D8AE50" stroke-width="2.5" stroke-opacity="0.6"/>
+  <text x="85" y="72" fill="#D8AE50" font-family="Georgia, serif" font-size="32" font-weight="bold" letter-spacing="2.5">KAEL-CH-002 — KING AURELIUS — 11 EXPRESSION SHEET</text>
+  <text x="85" y="106" fill="#F1E5CB" font-family="sans-serif" font-size="17" opacity="0.85">Eye colour: Blazing Sun-Gold  |  Skin: Sun-Kissed Ivory (#DFB08C)</text>
+  
+      <g>
+        <rect x="85" y="135" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="180" y="147" width="245" height="225" viewBox="170 10 260 230">
+          
+  
+  <defs>
+    <linearGradient id="king_ex_neutral_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_ex_neutral_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="30%" stop-color="#D4A64A"/>
+      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_ex_neutral_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_neutral_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_neutral_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_neutral_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_ex_neutral_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_ex_neutral_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_ex_neutral_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 780, 176.1344 940
+                 Q 300 958 423.8656 940
+                 C 435.8656 780, 417.8656 412, 359.9104 224 Z"
+              fill="#7D202C"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 240 106 C 233.76 181, 244.8 256, 259.2 276
+               L 340.8 276 C 355.2 256, 366.24 181, 360 106
+               C 348 58.8, 252 58.8, 240 106 Z"
+            fill="url(#king_ex_neutral_hair)" stroke="#1E1626" stroke-width="3.0"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#king_ex_neutral_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#king_ex_neutral_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#king_ex_neutral_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#king_ex_neutral_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#king_ex_neutral_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#king_ex_neutral_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#king_ex_neutral_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#king_ex_neutral_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#king_ex_neutral_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#king_ex_neutral_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_neutral_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      
+      
+      <ellipse cx="285.96" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.05"/>
+         <ellipse cx="330.6" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.05"/>
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 286 154 Q 309 192 332 154 Q 309 180 286 154 Z" fill="url(#king_ex_neutral_hair)" stroke="#1E1626" stroke-width="2.1"/>
+    </g>
+  
+    <clipPath id="king_ex_neutralL_ec_l"><path d="M 301.34 126 C 296.34 116.0628, 279.465 118.0628, 276.34 124 C 280.09 131.5988, 296.34 131.5988, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 116.0628, 279.465 118.0628, 276.34 124 C 280.09 131.5988, 296.34 131.5988, 301.34 126 Z" fill="url(#king_ex_neutralL_sclera)" stroke="none"/>
+  
+    <clipPath id="king_ex_neutralR_ec_r"><path d="M 314.57 126 C 318.87 116.0628, 333.3825 118.0628, 336.07 124 C 332.84499999999997 131.5988, 318.87 131.5988, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 116.0628, 333.3825 118.0628, 336.07 124 C 332.84499999999997 131.5988, 318.87 131.5988, 314.57 126 Z" fill="url(#king_ex_neutralR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#king_ex_neutralL_ec_l)">
+      
+      <ellipse cx="288.84" cy="124.21592" rx="7.000000000000001" ry="7.92" fill="url(#king_ex_neutralL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="125.21592" rx="3.0800000000000005" ry="3.6344000000000003" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 115.694 L 280.34 115.694 L 280.34 122.039 Q 288.84 120.347 297.34 122.039 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 126.75032 Q 288.84 130.39352 292.69 126.75032" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="122.47352" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="126.75032" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#king_ex_neutralR_ec_r)">
+      
+      <ellipse cx="325.32" cy="124.21592" rx="6.0200000000000005" ry="7.92" fill="url(#king_ex_neutralR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="125.21592" rx="2.6488" ry="3.125584" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 115.694 L 340.07 115.694 L 340.07 122.039 Q 325.32 120.347 310.57 122.039 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 126.75032 Q 325.32 130.39352 328.631 126.75032" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="122.47352" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="126.75032" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 113.5628 Q 288.84 110.0628 278.34 114.5628" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 116.0628, 279.465 118.0628, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 131.0988 Q 288.84 132.7988 278.84 130.5988" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 113.5628 Q 325.32 110.0628 334.07 114.5628" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 116.0628, 333.3825 118.0628, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 131.0988 Q 325.32 132.7988 333.92 130.5988" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 275.34 107.5 Q 288.84 105 302.34 106.5" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 107.5 Q 325.32 105 336.93 106.5" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 301.9 155.8 Q 309.9 157.60000000000002 317.9 155.8" fill="none" stroke="#1E1626" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M 306.4 159 Q 309.9 160 313.4 159" fill="none" stroke="#A8565E" stroke-width="1.3" opacity="0.58" stroke-linecap="round"/>
+      
+      <path d="M 248.16 112 C 251.04 58.8, 348.96 58.8, 351.84000000000003 112
+               L 337.44 99 L 318 91.2 L 296 105.6 L 278 91.2 Z"
+            fill="url(#king_ex_neutral_hair)" stroke="#1E1626" stroke-width="2.6"/>
+    
+      <g id="layer_crown">
+        <path d="M 258 78 L 264 48 L 282 66 L 300 39.60000000000001 L 318 66 L 336 48 L 342 78 Z"
+              fill="url(#king_ex_neutral_metal)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="300" cy="64.8" r="6.0" fill="#922D39" stroke="#1E1626" stroke-width="1.8"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#king_ex_neutral_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#king_ex_neutral_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#king_ex_neutral_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#king_ex_neutral_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#king_ex_neutral_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#king_ex_neutral_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+
+        </svg>
+        <text x="302.5" y="402" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">NEUTRAL</text>
+      </g>
+    
+
+      <g>
+        <rect x="535" y="135" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="630" y="147" width="245" height="225" viewBox="170 10 260 230">
+          
+  
+  <defs>
+    <linearGradient id="king_ex_happiness_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_ex_happiness_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="30%" stop-color="#D4A64A"/>
+      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_ex_happiness_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_happiness_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_happiness_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_happiness_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_ex_happiness_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_ex_happiness_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_ex_happiness_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 780, 176.1344 940
+                 Q 300 958 423.8656 940
+                 C 435.8656 780, 417.8656 412, 359.9104 224 Z"
+              fill="#7D202C"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 240 106 C 233.76 181, 244.8 256, 259.2 276
+               L 340.8 276 C 355.2 256, 366.24 181, 360 106
+               C 348 58.8, 252 58.8, 240 106 Z"
+            fill="url(#king_ex_happiness_hair)" stroke="#1E1626" stroke-width="3.0"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#king_ex_happiness_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#king_ex_happiness_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#king_ex_happiness_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#king_ex_happiness_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#king_ex_happiness_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#king_ex_happiness_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#king_ex_happiness_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#king_ex_happiness_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#king_ex_happiness_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#king_ex_happiness_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_happiness_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      
+      
+      <ellipse cx="285.96" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.26"/>
+         <ellipse cx="330.6" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.26"/>
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 286 154 Q 309 192 332 154 Q 309 180 286 154 Z" fill="url(#king_ex_happiness_hair)" stroke="#1E1626" stroke-width="2.1"/>
+    </g>
+  
+    <clipPath id="king_ex_happinessL_ec_l"><path d="M 301.34 126 C 296.34 116.6532, 279.465 118.6532, 276.34 124 C 280.09 131.0372, 296.34 131.0372, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 116.6532, 279.465 118.6532, 276.34 124 C 280.09 131.0372, 296.34 131.0372, 301.34 126 Z" fill="url(#king_ex_happinessL_sclera)" stroke="none"/>
+  
+    <clipPath id="king_ex_happinessR_ec_r"><path d="M 314.57 126 C 318.87 116.6532, 333.3825 118.6532, 336.07 124 C 332.84499999999997 131.0372, 318.87 131.0372, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 116.6532, 333.3825 118.6532, 336.07 124 C 332.84499999999997 131.0372, 318.87 131.0372, 314.57 126 Z" fill="url(#king_ex_happinessR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#king_ex_happinessL_ec_l)">
+      
+      <ellipse cx="288.84" cy="124.2872" rx="7.000000000000001" ry="7.92" fill="url(#king_ex_happinessL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="125.2872" rx="3.2648000000000006" ry="3.8524640000000003" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 116.486 L 280.34 116.486 L 280.34 122.291 Q 288.84 120.743 297.34 122.291 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 126.8216 Q 288.84 130.4648 292.69 126.8216" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="122.5448" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="126.8216" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#king_ex_happinessR_ec_r)">
+      
+      <ellipse cx="325.32" cy="124.2872" rx="6.0200000000000005" ry="7.92" fill="url(#king_ex_happinessR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="125.2872" rx="2.807728" ry="3.3131190399999997" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 116.486 L 340.07 116.486 L 340.07 122.291 Q 325.32 120.743 310.57 122.291 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 126.8216 Q 325.32 130.4648 328.631 126.8216" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="122.5448" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="126.8216" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 114.1532 Q 288.84 110.6532 278.34 115.1532" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 116.6532, 279.465 118.6532, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 130.5372 Q 288.84 132.2372 278.84 130.0372" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 114.1532 Q 325.32 110.6532 334.07 115.1532" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 116.6532, 333.3825 118.6532, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 130.5372 Q 325.32 132.2372 333.92 130.0372" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 275.34 104 Q 288.84 98 302.34 102" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 104 Q 325.32 98 336.93 102" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 298.9 154.8 Q 309.9 161.3 320.9 154.8" fill="none" stroke="#1E1626" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M 304.9 158.8 Q 309.9 160.3 314.9 158.8" fill="none" stroke="#A8565E" stroke-width="1.4" opacity="0.7" stroke-linecap="round"/>
+      
+      <path d="M 248.16 112 C 251.04 58.8, 348.96 58.8, 351.84000000000003 112
+               L 337.44 99 L 318 91.2 L 296 105.6 L 278 91.2 Z"
+            fill="url(#king_ex_happiness_hair)" stroke="#1E1626" stroke-width="2.6"/>
+    
+      <g id="layer_crown">
+        <path d="M 258 78 L 264 48 L 282 66 L 300 39.60000000000001 L 318 66 L 336 48 L 342 78 Z"
+              fill="url(#king_ex_happiness_metal)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="300" cy="64.8" r="6.0" fill="#922D39" stroke="#1E1626" stroke-width="1.8"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#king_ex_happiness_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#king_ex_happiness_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#king_ex_happiness_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#king_ex_happiness_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#king_ex_happiness_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#king_ex_happiness_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+
+        </svg>
+        <text x="752.5" y="402" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">HAPPINESS</text>
+      </g>
+    
+
+      <g>
+        <rect x="985" y="135" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="1080" y="147" width="245" height="225" viewBox="170 10 260 230">
+          
+  
+  <defs>
+    <linearGradient id="king_ex_sadness_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sadness_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="30%" stop-color="#D4A64A"/>
+      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sadness_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sadness_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sadness_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sadness_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sadness_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_ex_sadness_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_ex_sadness_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 780, 176.1344 940
+                 Q 300 958 423.8656 940
+                 C 435.8656 780, 417.8656 412, 359.9104 224 Z"
+              fill="#7D202C"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 240 106 C 233.76 181, 244.8 256, 259.2 276
+               L 340.8 276 C 355.2 256, 366.24 181, 360 106
+               C 348 58.8, 252 58.8, 240 106 Z"
+            fill="url(#king_ex_sadness_hair)" stroke="#1E1626" stroke-width="3.0"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#king_ex_sadness_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#king_ex_sadness_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#king_ex_sadness_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#king_ex_sadness_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#king_ex_sadness_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#king_ex_sadness_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#king_ex_sadness_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#king_ex_sadness_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#king_ex_sadness_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#king_ex_sadness_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_sadness_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_sadness_stress)" opacity="0.18"/>
+      
+      <ellipse cx="285.96" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.08"/>
+         <ellipse cx="330.6" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.08"/>
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 286 154 Q 309 192 332 154 Q 309 180 286 154 Z" fill="url(#king_ex_sadness_hair)" stroke="#1E1626" stroke-width="2.1"/>
+    </g>
+  
+    <clipPath id="king_ex_sadnessL_ec_l"><path d="M 301.34 126 C 296.34 116.8008, 279.465 118.8008, 276.34 124 C 280.09 130.8968, 296.34 130.8968, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 116.8008, 279.465 118.8008, 276.34 124 C 280.09 130.8968, 296.34 130.8968, 301.34 126 Z" fill="url(#king_ex_sadnessL_sclera)" stroke="none"/>
+  
+    <clipPath id="king_ex_sadnessR_ec_r"><path d="M 314.57 126 C 318.87 116.8008, 333.3825 118.8008, 336.07 124 C 332.84499999999997 130.8968, 318.87 130.8968, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 116.8008, 333.3825 118.8008, 336.07 124 C 332.84499999999997 130.8968, 318.87 130.8968, 314.57 126 Z" fill="url(#king_ex_sadnessR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#king_ex_sadnessL_ec_l)">
+      
+      <ellipse cx="288.84" cy="124.00208" rx="7.000000000000001" ry="7.92" fill="url(#king_ex_sadnessL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="125.00208" rx="3.2032000000000007" ry="3.7797760000000005" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 116.684 L 280.34 116.684 L 280.34 122.354 Q 288.84 120.842 297.34 122.354 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 126.53648000000001 Q 288.84 130.17968000000002 292.69 126.53648000000001" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="122.25968" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="126.53648000000001" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#king_ex_sadnessR_ec_r)">
+      
+      <ellipse cx="325.32" cy="124.00208" rx="6.0200000000000005" ry="7.92" fill="url(#king_ex_sadnessR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="125.00208" rx="2.7547520000000003" ry="3.25060736" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 116.684 L 340.07 116.684 L 340.07 122.354 Q 325.32 120.842 310.57 122.354 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 126.53648000000001 Q 325.32 130.17968000000002 328.631 126.53648000000001" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="122.25968" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="126.53648000000001" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 114.3008 Q 288.84 110.8008 278.34 115.3008" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 116.8008, 279.465 118.8008, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 130.3968 Q 288.84 132.0968 278.84 129.8968" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 114.3008 Q 325.32 110.8008 334.07 115.3008" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 116.8008, 333.3825 118.8008, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 130.3968 Q 325.32 132.0968 333.92 129.8968" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+          <path d="M 284.84 131.3 Q 281.84 149 284.84 163" fill="none" stroke="#DCEEFF" stroke-width="3.0" stroke-linecap="round" opacity="0.35"/>
+          <path d="M 328.32 131.3 Q 331.32 147 328.32 159" fill="none" stroke="#DCEEFF" stroke-width="2.6" stroke-linecap="round" opacity="0.35"/>
+        
+        <path d="M 275.34 102 Q 288.84 101 302.34 108" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 102 Q 325.32 101 336.93 108" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 300.9 158.8 Q 309.9 151.8 318.9 158.8" fill="none" stroke="#1E1626" stroke-width="2.0" stroke-linecap="round"/>
+        <path d="M 305.4 160.3 Q 309.9 161.3 314.4 160.3" fill="none" stroke="#B37E5F" stroke-width="1.3" opacity="0.7"/>
+      
+      <path d="M 248.16 112 C 251.04 58.8, 348.96 58.8, 351.84000000000003 112
+               L 337.44 99 L 318 91.2 L 296 105.6 L 278 91.2 Z"
+            fill="url(#king_ex_sadness_hair)" stroke="#1E1626" stroke-width="2.6"/>
+    
+      <g id="layer_crown">
+        <path d="M 258 78 L 264 48 L 282 66 L 300 39.60000000000001 L 318 66 L 336 48 L 342 78 Z"
+              fill="url(#king_ex_sadness_metal)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="300" cy="64.8" r="6.0" fill="#922D39" stroke="#1E1626" stroke-width="1.8"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#king_ex_sadness_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#king_ex_sadness_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#king_ex_sadness_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#king_ex_sadness_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#king_ex_sadness_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#king_ex_sadness_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+
+        </svg>
+        <text x="1202.5" y="402" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">SADNESS</text>
+      </g>
+    
+
+      <g>
+        <rect x="1435" y="135" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="1530" y="147" width="245" height="225" viewBox="170 10 260 230">
+          
+  
+  <defs>
+    <linearGradient id="king_ex_fear_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_ex_fear_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="30%" stop-color="#D4A64A"/>
+      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_ex_fear_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_fear_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_fear_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_fear_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_ex_fear_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_ex_fear_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_ex_fear_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 780, 176.1344 940
+                 Q 300 958 423.8656 940
+                 C 435.8656 780, 417.8656 412, 359.9104 224 Z"
+              fill="#7D202C"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 240 106 C 233.76 181, 244.8 256, 259.2 276
+               L 340.8 276 C 355.2 256, 366.24 181, 360 106
+               C 348 58.8, 252 58.8, 240 106 Z"
+            fill="url(#king_ex_fear_hair)" stroke="#1E1626" stroke-width="3.0"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#king_ex_fear_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#king_ex_fear_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#king_ex_fear_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#king_ex_fear_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#king_ex_fear_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#king_ex_fear_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#king_ex_fear_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#king_ex_fear_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#king_ex_fear_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#king_ex_fear_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_fear_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_fear_stress)" opacity="0.52"/>
+      
+      
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 286 154 Q 309 192 332 154 Q 309 180 286 154 Z" fill="url(#king_ex_fear_hair)" stroke="#1E1626" stroke-width="2.1"/>
+    </g>
+  
+    <clipPath id="king_ex_fearL_ec_l"><path d="M 301.34 126 C 296.34 114.513, 279.465 116.513, 276.34 124 C 280.09 133.073, 296.34 133.073, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 114.513, 279.465 116.513, 276.34 124 C 280.09 133.073, 296.34 133.073, 301.34 126 Z" fill="url(#king_ex_fearL_sclera)" stroke="none"/>
+  
+    <clipPath id="king_ex_fearR_ec_r"><path d="M 314.57 126 C 318.87 114.513, 333.3825 116.513, 336.07 124 C 332.84499999999997 133.073, 318.87 133.073, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 114.513, 333.3825 116.513, 336.07 124 C 332.84499999999997 133.073, 318.87 133.073, 314.57 126 Z" fill="url(#king_ex_fearR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#king_ex_fearL_ec_l)">
+      
+      <ellipse cx="288.84" cy="124.92872" rx="7.000000000000001" ry="7.92" fill="url(#king_ex_fearL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="125.92872" rx="1.9712000000000003" ry="2.326016" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 113.615 L 280.34 113.615 L 280.34 121.3775 Q 288.84 119.3075 297.34 121.3775 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 127.46312 Q 288.84 131.10632 292.69 127.46312" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="123.18632" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="127.46312" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#king_ex_fearR_ec_r)">
+      
+      <ellipse cx="325.32" cy="124.92872" rx="6.0200000000000005" ry="7.92" fill="url(#king_ex_fearR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="125.92872" rx="1.695232" ry="2.00037376" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 113.615 L 340.07 113.615 L 340.07 121.3775 Q 325.32 119.3075 310.57 121.3775 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 127.46312 Q 325.32 131.10632 328.631 127.46312" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="123.18632" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="127.46312" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 112.013 Q 288.84 108.513 278.34 113.013" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 114.513, 279.465 116.513, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 132.573 Q 288.84 134.273 278.84 132.073" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 112.013 Q 325.32 108.513 334.07 113.013" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 114.513, 333.3825 116.513, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 132.573 Q 325.32 134.273 333.92 132.073" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 275.34 97.25 Q 288.84 95 302.34 104.75" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 97.25 Q 325.32 95 336.93 104.75" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+      
+      <ellipse cx="309.9" cy="156.8" rx="10" ry="5.5" fill="#521D29" stroke="#1E1626" stroke-width="2.0"/>
+      <path d="M 302.7 153.775 Q 309.9 154.875 317.09999999999997 153.775" fill="#FFFDF9"/>
+      <ellipse cx="309.9" cy="159.11" rx="5.5" ry="1.9249999999999998" fill="#D66873" opacity="0.85"/>
+    
+      <path d="M 248.16 112 C 251.04 58.8, 348.96 58.8, 351.84000000000003 112
+               L 337.44 99 L 318 91.2 L 296 105.6 L 278 91.2 Z"
+            fill="url(#king_ex_fear_hair)" stroke="#1E1626" stroke-width="2.6"/>
+    
+      <g id="layer_crown">
+        <path d="M 258 78 L 264 48 L 282 66 L 300 39.60000000000001 L 318 66 L 336 48 L 342 78 Z"
+              fill="url(#king_ex_fear_metal)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="300" cy="64.8" r="6.0" fill="#922D39" stroke="#1E1626" stroke-width="1.8"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#king_ex_fear_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#king_ex_fear_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#king_ex_fear_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#king_ex_fear_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#king_ex_fear_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#king_ex_fear_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+
+        </svg>
+        <text x="1652.5" y="402" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">FEAR</text>
+      </g>
+    
+
+      <g>
+        <rect x="85" y="438" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="180" y="450" width="245" height="225" viewBox="170 10 260 230">
+          
+  
+  <defs>
+    <linearGradient id="king_ex_shock_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_ex_shock_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="30%" stop-color="#D4A64A"/>
+      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_ex_shock_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_shock_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_shock_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_shock_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_ex_shock_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_ex_shock_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_ex_shock_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 780, 176.1344 940
+                 Q 300 958 423.8656 940
+                 C 435.8656 780, 417.8656 412, 359.9104 224 Z"
+              fill="#7D202C"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 240 106 C 233.76 181, 244.8 256, 259.2 276
+               L 340.8 276 C 355.2 256, 366.24 181, 360 106
+               C 348 58.8, 252 58.8, 240 106 Z"
+            fill="url(#king_ex_shock_hair)" stroke="#1E1626" stroke-width="3.0"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#king_ex_shock_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#king_ex_shock_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#king_ex_shock_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#king_ex_shock_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#king_ex_shock_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#king_ex_shock_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#king_ex_shock_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#king_ex_shock_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#king_ex_shock_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#king_ex_shock_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_shock_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_shock_stress)" opacity="0.35"/>
+      
+      
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 286 154 Q 309 192 332 154 Q 309 180 286 154 Z" fill="url(#king_ex_shock_hair)" stroke="#1E1626" stroke-width="2.1"/>
+    </g>
+  
+    <clipPath id="king_ex_shockL_ec_l"><path d="M 301.34 126 C 296.34 114.144, 279.465 116.144, 276.34 124 C 280.09 133.424, 296.34 133.424, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 114.144, 279.465 116.144, 276.34 124 C 280.09 133.424, 296.34 133.424, 301.34 126 Z" fill="url(#king_ex_shockL_sclera)" stroke="none"/>
+  
+    <clipPath id="king_ex_shockR_ec_r"><path d="M 314.57 126 C 318.87 114.144, 333.3825 116.144, 336.07 124 C 332.84499999999997 133.424, 318.87 133.424, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 114.144, 333.3825 116.144, 336.07 124 C 332.84499999999997 133.424, 318.87 133.424, 314.57 126 Z" fill="url(#king_ex_shockR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#king_ex_shockL_ec_l)">
+      
+      <ellipse cx="288.84" cy="125" rx="7.000000000000001" ry="7.92" fill="url(#king_ex_shockL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="126" rx="1.7248000000000006" ry="2.0352640000000006" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 113.12 L 280.34 113.12 L 280.34 121.22 Q 288.84 119.06 297.34 121.22 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 127.5344 Q 288.84 131.1776 292.69 127.5344" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="123.2576" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="127.5344" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#king_ex_shockR_ec_r)">
+      
+      <ellipse cx="325.32" cy="125" rx="6.0200000000000005" ry="7.92" fill="url(#king_ex_shockR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="126" rx="1.4833280000000002" ry="1.7503270400000002" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 113.12 L 340.07 113.12 L 340.07 121.22 Q 325.32 119.06 310.57 121.22 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 127.5344 Q 325.32 131.1776 328.631 127.5344" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="123.2576" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="127.5344" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 111.644 Q 288.84 108.144 278.34 112.644" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 114.144, 279.465 116.144, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 132.924 Q 288.84 134.624 278.84 132.424" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 111.644 Q 325.32 108.144 334.07 112.644" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 114.144, 333.3825 116.144, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 132.924 Q 325.32 134.624 333.92 132.424" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 275.34 97 Q 288.84 92 302.34 101" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 97 Q 325.32 92 336.93 101" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+      
+      <ellipse cx="309.9" cy="156.8" rx="8.5" ry="10" fill="#521D29" stroke="#1E1626" stroke-width="2.0"/>
+      <path d="M 303.78 151.3 Q 309.9 153.3 316.02 151.3" fill="#FFFDF9"/>
+      <ellipse cx="309.9" cy="161" rx="4.675000000000001" ry="3.5" fill="#D66873" opacity="0.85"/>
+    
+      <path d="M 248.16 112 C 251.04 58.8, 348.96 58.8, 351.84000000000003 112
+               L 337.44 99 L 318 91.2 L 296 105.6 L 278 91.2 Z"
+            fill="url(#king_ex_shock_hair)" stroke="#1E1626" stroke-width="2.6"/>
+    
+      <g id="layer_crown">
+        <path d="M 258 78 L 264 48 L 282 66 L 300 39.60000000000001 L 318 66 L 336 48 L 342 78 Z"
+              fill="url(#king_ex_shock_metal)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="300" cy="64.8" r="6.0" fill="#922D39" stroke="#1E1626" stroke-width="1.8"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#king_ex_shock_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#king_ex_shock_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#king_ex_shock_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#king_ex_shock_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#king_ex_shock_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#king_ex_shock_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+
+        </svg>
+        <text x="302.5" y="705" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">SHOCK</text>
+      </g>
+    
+
+      <g>
+        <rect x="535" y="438" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="630" y="450" width="245" height="225" viewBox="170 10 260 230">
+          
+  
+  <defs>
+    <linearGradient id="king_ex_anger_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_ex_anger_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="30%" stop-color="#D4A64A"/>
+      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_ex_anger_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_anger_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_anger_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_anger_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_ex_anger_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_ex_anger_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_ex_anger_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 780, 176.1344 940
+                 Q 300 958 423.8656 940
+                 C 435.8656 780, 417.8656 412, 359.9104 224 Z"
+              fill="#7D202C"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 240 106 C 233.76 181, 244.8 256, 259.2 276
+               L 340.8 276 C 355.2 256, 366.24 181, 360 106
+               C 348 58.8, 252 58.8, 240 106 Z"
+            fill="url(#king_ex_anger_hair)" stroke="#1E1626" stroke-width="3.0"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#king_ex_anger_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#king_ex_anger_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#king_ex_anger_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#king_ex_anger_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#king_ex_anger_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#king_ex_anger_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#king_ex_anger_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#king_ex_anger_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#king_ex_anger_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#king_ex_anger_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_anger_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_anger_stress)" opacity="0.32"/>
+      
+      
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 286 154 Q 309 192 332 154 Q 309 180 286 154 Z" fill="url(#king_ex_anger_hair)" stroke="#1E1626" stroke-width="2.1"/>
+    </g>
+  
+    <clipPath id="king_ex_angerL_ec_l"><path d="M 301.34 126 C 296.34 116.9484, 279.465 118.9484, 276.34 124 C 280.09 130.7564, 296.34 130.7564, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 116.9484, 279.465 118.9484, 276.34 124 C 280.09 130.7564, 296.34 130.7564, 301.34 126 Z" fill="url(#king_ex_angerL_sclera)" stroke="none"/>
+  
+    <clipPath id="king_ex_angerR_ec_r"><path d="M 314.57 126 C 318.87 116.9484, 333.3825 118.9484, 336.07 124 C 332.84499999999997 130.7564, 318.87 130.7564, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 116.9484, 333.3825 118.9484, 336.07 124 C 332.84499999999997 130.7564, 318.87 130.7564, 314.57 126 Z" fill="url(#king_ex_angerR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#king_ex_angerL_ec_l)">
+      
+      <ellipse cx="288.84" cy="123.9308" rx="7.000000000000001" ry="7.92" fill="url(#king_ex_angerL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="124.9308" rx="2.5256000000000003" ry="2.980208" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 116.882 L 280.34 116.882 L 280.34 122.417 Q 288.84 120.941 297.34 122.417 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 126.46520000000001 Q 288.84 130.10840000000002 292.69 126.46520000000001" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="122.1884" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="126.46520000000001" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#king_ex_angerR_ec_r)">
+      
+      <ellipse cx="325.32" cy="123.9308" rx="6.0200000000000005" ry="7.92" fill="url(#king_ex_angerR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="124.9308" rx="2.1720159999999997" ry="2.5629788799999997" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 116.882 L 340.07 116.882 L 340.07 122.417 Q 325.32 120.941 310.57 122.417 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 126.46520000000001 Q 325.32 130.10840000000002 328.631 126.46520000000001" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="122.1884" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="126.46520000000001" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 114.4484 Q 288.84 110.9484 278.34 115.4484" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 116.9484, 279.465 118.9484, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 130.2564 Q 288.84 131.9564 278.84 129.7564" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 114.4484 Q 325.32 110.9484 334.07 115.4484" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 116.9484, 333.3825 118.9484, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 130.2564 Q 325.32 131.9564 333.92 129.7564" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 275.34 115.5 Q 288.84 109 302.34 106.5" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 115.5 Q 325.32 109 336.93 106.5" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 298.9 156.8 Q 309.9 150.8 320.9 156.8 Q 309.9 160.8 298.9 156.8 Z" fill="#FFFDF9" stroke="#1E1626" stroke-width="1.9"/>
+        <line x1="300.9" y1="156.3" x2="318.9" y2="156.3" stroke="#1E1626" stroke-width="1.1" opacity="0.6"/>
+      
+      <path d="M 248.16 112 C 251.04 58.8, 348.96 58.8, 351.84000000000003 112
+               L 337.44 99 L 318 91.2 L 296 105.6 L 278 91.2 Z"
+            fill="url(#king_ex_anger_hair)" stroke="#1E1626" stroke-width="2.6"/>
+    
+      <g id="layer_crown">
+        <path d="M 258 78 L 264 48 L 282 66 L 300 39.60000000000001 L 318 66 L 336 48 L 342 78 Z"
+              fill="url(#king_ex_anger_metal)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="300" cy="64.8" r="6.0" fill="#922D39" stroke="#1E1626" stroke-width="1.8"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#king_ex_anger_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#king_ex_anger_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#king_ex_anger_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#king_ex_anger_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#king_ex_anger_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#king_ex_anger_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+
+        </svg>
+        <text x="752.5" y="705" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">ANGER</text>
+      </g>
+    
+
+      <g>
+        <rect x="985" y="438" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="1080" y="450" width="245" height="225" viewBox="170 10 260 230">
+          
+  
+  <defs>
+    <linearGradient id="king_ex_determination_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_ex_determination_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="30%" stop-color="#D4A64A"/>
+      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_ex_determination_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_determination_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_determination_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_determination_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_ex_determination_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_ex_determination_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_ex_determination_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 780, 176.1344 940
+                 Q 300 958 423.8656 940
+                 C 435.8656 780, 417.8656 412, 359.9104 224 Z"
+              fill="#7D202C"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 240 106 C 233.76 181, 244.8 256, 259.2 276
+               L 340.8 276 C 355.2 256, 366.24 181, 360 106
+               C 348 58.8, 252 58.8, 240 106 Z"
+            fill="url(#king_ex_determination_hair)" stroke="#1E1626" stroke-width="3.0"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#king_ex_determination_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#king_ex_determination_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#king_ex_determination_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#king_ex_determination_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#king_ex_determination_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#king_ex_determination_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#king_ex_determination_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#king_ex_determination_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#king_ex_determination_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#king_ex_determination_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_determination_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_determination_stress)" opacity="0.12"/>
+      
+      
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 286 154 Q 309 192 332 154 Q 309 180 286 154 Z" fill="url(#king_ex_determination_hair)" stroke="#1E1626" stroke-width="2.1"/>
+    </g>
+  
+    <clipPath id="king_ex_determinationL_ec_l"><path d="M 301.34 126 C 296.34 116.5056, 279.465 118.5056, 276.34 124 C 280.09 131.1776, 296.34 131.1776, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 116.5056, 279.465 118.5056, 276.34 124 C 280.09 131.1776, 296.34 131.1776, 301.34 126 Z" fill="url(#king_ex_determinationL_sclera)" stroke="none"/>
+  
+    <clipPath id="king_ex_determinationR_ec_r"><path d="M 314.57 126 C 318.87 116.5056, 333.3825 118.5056, 336.07 124 C 332.84499999999997 131.1776, 318.87 131.1776, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 116.5056, 333.3825 118.5056, 336.07 124 C 332.84499999999997 131.1776, 318.87 131.1776, 314.57 126 Z" fill="url(#king_ex_determinationR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#king_ex_determinationL_ec_l)">
+      
+      <ellipse cx="288.84" cy="124.109" rx="7.000000000000001" ry="7.92" fill="url(#king_ex_determinationL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="125.109" rx="2.8336000000000006" ry="3.3436480000000004" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 116.288 L 280.34 116.288 L 280.34 122.228 Q 288.84 120.644 297.34 122.228 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 126.6434 Q 288.84 130.2866 292.69 126.6434" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="122.36659999999999" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="126.6434" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#king_ex_determinationR_ec_r)">
+      
+      <ellipse cx="325.32" cy="124.109" rx="6.0200000000000005" ry="7.92" fill="url(#king_ex_determinationR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="125.109" rx="2.436896" ry="2.8755372799999996" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 116.288 L 340.07 116.288 L 340.07 122.228 Q 325.32 120.644 310.57 122.228 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 126.6434 Q 325.32 130.2866 328.631 126.6434" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="122.36659999999999" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="126.6434" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 114.0056 Q 288.84 110.5056 278.34 115.0056" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 116.5056, 279.465 118.5056, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 130.6776 Q 288.84 132.3776 278.84 130.1776" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 114.0056 Q 325.32 110.5056 334.07 115.0056" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 116.5056, 333.3825 118.5056, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 130.6776 Q 325.32 132.3776 333.92 130.1776" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 275.34 111.75 Q 288.84 106 302.34 106.25" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 111.75 Q 325.32 106 336.93 106.25" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M 300.9 155.8 L 318.9 155.8" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 248.16 112 C 251.04 58.8, 348.96 58.8, 351.84000000000003 112
+               L 337.44 99 L 318 91.2 L 296 105.6 L 278 91.2 Z"
+            fill="url(#king_ex_determination_hair)" stroke="#1E1626" stroke-width="2.6"/>
+    
+      <g id="layer_crown">
+        <path d="M 258 78 L 264 48 L 282 66 L 300 39.60000000000001 L 318 66 L 336 48 L 342 78 Z"
+              fill="url(#king_ex_determination_metal)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="300" cy="64.8" r="6.0" fill="#922D39" stroke="#1E1626" stroke-width="1.8"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#king_ex_determination_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#king_ex_determination_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#king_ex_determination_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#king_ex_determination_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#king_ex_determination_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#king_ex_determination_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+
+        </svg>
+        <text x="1202.5" y="705" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">DETERMINATION</text>
+      </g>
+    
+
+      <g>
+        <rect x="1435" y="438" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="1530" y="450" width="245" height="225" viewBox="170 10 260 230">
+          
+  
+  <defs>
+    <linearGradient id="king_ex_grief_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_ex_grief_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="30%" stop-color="#D4A64A"/>
+      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_ex_grief_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_grief_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_grief_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_grief_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_ex_grief_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_ex_grief_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_ex_grief_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 780, 176.1344 940
+                 Q 300 958 423.8656 940
+                 C 435.8656 780, 417.8656 412, 359.9104 224 Z"
+              fill="#7D202C"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 240 106 C 233.76 181, 244.8 256, 259.2 276
+               L 340.8 276 C 355.2 256, 366.24 181, 360 106
+               C 348 58.8, 252 58.8, 240 106 Z"
+            fill="url(#king_ex_grief_hair)" stroke="#1E1626" stroke-width="3.0"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#king_ex_grief_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#king_ex_grief_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#king_ex_grief_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#king_ex_grief_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#king_ex_grief_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#king_ex_grief_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#king_ex_grief_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#king_ex_grief_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#king_ex_grief_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#king_ex_grief_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_grief_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_grief_stress)" opacity="0.62"/>
+      
+      <ellipse cx="285.96" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.12"/>
+         <ellipse cx="330.6" cy="145" rx="11" ry="5.5" fill="#E88B84" opacity="0.12"/>
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 286 154 Q 309 192 332 154 Q 309 180 286 154 Z" fill="url(#king_ex_grief_hair)" stroke="#1E1626" stroke-width="2.1"/>
+    </g>
+  
+    <clipPath id="king_ex_griefL_ec_l"><path d="M 301.34 126 C 296.34 117.6864, 279.465 119.6864, 276.34 124 C 280.09 130.0544, 296.34 130.0544, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 117.6864, 279.465 119.6864, 276.34 124 C 280.09 130.0544, 296.34 130.0544, 301.34 126 Z" fill="url(#king_ex_griefL_sclera)" stroke="none"/>
+  
+    <clipPath id="king_ex_griefR_ec_r"><path d="M 314.57 126 C 318.87 117.6864, 333.3825 119.6864, 336.07 124 C 332.84499999999997 130.0544, 318.87 130.0544, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 117.6864, 333.3825 119.6864, 336.07 124 C 332.84499999999997 130.0544, 318.87 130.0544, 314.57 126 Z" fill="url(#king_ex_griefR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#king_ex_griefL_ec_l)">
+      
+      <ellipse cx="288.84" cy="123.71696" rx="7.000000000000001" ry="7.92" fill="url(#king_ex_griefL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="124.71696" rx="3.0184000000000006" ry="3.5617120000000004" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 117.872 L 280.34 117.872 L 280.34 122.732 Q 288.84 121.436 297.34 122.732 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 126.25136 Q 288.84 129.89456 292.69 126.25136" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="121.97456" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="126.25136" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#king_ex_griefR_ec_r)">
+      
+      <ellipse cx="325.32" cy="123.71696" rx="6.0200000000000005" ry="7.92" fill="url(#king_ex_griefR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="124.71696" rx="2.595824" ry="3.06307232" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 117.872 L 340.07 117.872 L 340.07 122.732 Q 325.32 121.436 310.57 122.732 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 126.25136 Q 325.32 129.89456 328.631 126.25136" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="121.97456" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="126.25136" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 115.1864 Q 288.84 111.6864 278.34 116.1864" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 117.6864, 279.465 119.6864, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 129.5544 Q 288.84 131.25439999999998 278.84 129.0544" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 115.1864 Q 325.32 111.6864 334.07 116.1864" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 117.6864, 333.3825 119.6864, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 129.5544 Q 325.32 131.25439999999998 333.92 129.0544" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+          <path d="M 284.84 131.3 Q 281.84 149 284.84 163" fill="none" stroke="#DCEEFF" stroke-width="3.0" stroke-linecap="round" opacity="0.85"/>
+          <path d="M 328.32 131.3 Q 331.32 147 328.32 159" fill="none" stroke="#DCEEFF" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+        
+        <path d="M 275.34 99.5 Q 288.84 99 302.34 108.5" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 99.5 Q 325.32 99 336.93 108.5" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 300.9 158.8 Q 309.9 151.8 318.9 158.8" fill="none" stroke="#1E1626" stroke-width="2.0" stroke-linecap="round"/>
+        <path d="M 305.4 160.3 Q 309.9 161.3 314.4 160.3" fill="none" stroke="#B37E5F" stroke-width="1.3" opacity="0.7"/>
+      
+      <path d="M 248.16 112 C 251.04 58.8, 348.96 58.8, 351.84000000000003 112
+               L 337.44 99 L 318 91.2 L 296 105.6 L 278 91.2 Z"
+            fill="url(#king_ex_grief_hair)" stroke="#1E1626" stroke-width="2.6"/>
+    
+      <g id="layer_crown">
+        <path d="M 258 78 L 264 48 L 282 66 L 300 39.60000000000001 L 318 66 L 336 48 L 342 78 Z"
+              fill="url(#king_ex_grief_metal)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="300" cy="64.8" r="6.0" fill="#922D39" stroke="#1E1626" stroke-width="1.8"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#king_ex_grief_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#king_ex_grief_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#king_ex_grief_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#king_ex_grief_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#king_ex_grief_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#king_ex_grief_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+
+        </svg>
+        <text x="1652.5" y="705" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">GRIEF</text>
+      </g>
+    
+
+      <g>
+        <rect x="85" y="741" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="180" y="753" width="245" height="225" viewBox="170 10 260 230">
+          
+  
+  <defs>
+    <linearGradient id="king_ex_exhaustion_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_ex_exhaustion_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="30%" stop-color="#D4A64A"/>
+      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_ex_exhaustion_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_exhaustion_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_exhaustion_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_exhaustion_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_ex_exhaustion_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_ex_exhaustion_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_ex_exhaustion_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 780, 176.1344 940
+                 Q 300 958 423.8656 940
+                 C 435.8656 780, 417.8656 412, 359.9104 224 Z"
+              fill="#7D202C"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 240 106 C 233.76 181, 244.8 256, 259.2 276
+               L 340.8 276 C 355.2 256, 366.24 181, 360 106
+               C 348 58.8, 252 58.8, 240 106 Z"
+            fill="url(#king_ex_exhaustion_hair)" stroke="#1E1626" stroke-width="3.0"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#king_ex_exhaustion_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#king_ex_exhaustion_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#king_ex_exhaustion_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#king_ex_exhaustion_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#king_ex_exhaustion_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#king_ex_exhaustion_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#king_ex_exhaustion_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#king_ex_exhaustion_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#king_ex_exhaustion_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#king_ex_exhaustion_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_exhaustion_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_exhaustion_stress)" opacity="0.82"/>
+      
+      
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 286 154 Q 309 192 332 154 Q 309 180 286 154 Z" fill="url(#king_ex_exhaustion_hair)" stroke="#1E1626" stroke-width="2.1"/>
+    </g>
+  
+    <clipPath id="king_ex_exhaustionL_ec_l"><path d="M 301.34 126 C 296.34 118.572, 279.465 120.572, 276.34 124 C 280.09 129.212, 296.34 129.212, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 118.572, 279.465 120.572, 276.34 124 C 280.09 129.212, 296.34 129.212, 301.34 126 Z" fill="url(#king_ex_exhaustionL_sclera)" stroke="none"/>
+  
+    <clipPath id="king_ex_exhaustionR_ec_r"><path d="M 314.57 126 C 318.87 118.572, 333.3825 120.572, 336.07 124 C 332.84499999999997 129.212, 318.87 129.212, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 118.572, 333.3825 120.572, 336.07 124 C 332.84499999999997 129.212, 318.87 129.212, 314.57 126 Z" fill="url(#king_ex_exhaustionR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#king_ex_exhaustionL_ec_l)">
+      
+      <ellipse cx="288.84" cy="123.43184" rx="7.000000000000001" ry="7.92" fill="url(#king_ex_exhaustionL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="124.43184" rx="2.7720000000000007" ry="3.2709600000000005" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 119.06 L 280.34 119.06 L 280.34 123.11 Q 288.84 122.03 297.34 123.11 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 125.96624 Q 288.84 129.60944 292.69 125.96624" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="121.68943999999999" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="125.96624" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#king_ex_exhaustionR_ec_r)">
+      
+      <ellipse cx="325.32" cy="123.43184" rx="6.0200000000000005" ry="7.92" fill="url(#king_ex_exhaustionR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="124.43184" rx="2.3839200000000003" ry="2.8130256" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 119.06 L 340.07 119.06 L 340.07 123.11 Q 325.32 122.03 310.57 123.11 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 125.96624 Q 325.32 129.60944 328.631 125.96624" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="121.68943999999999" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="125.96624" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 116.072 Q 288.84 112.572 278.34 117.072" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 118.572, 279.465 120.572, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 128.712 Q 288.84 130.41199999999998 278.84 128.212" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 116.072 Q 325.32 112.572 334.07 117.072" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 118.572, 333.3825 120.572, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 128.712 Q 325.32 130.41199999999998 333.92 128.212" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 275.34 107 Q 288.84 107 302.34 111" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 107 Q 325.32 107 336.93 111" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M 301.9 156.8 Q 307.9 153.8 317.9 157.8" fill="none" stroke="#1E1626" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 248.16 112 C 251.04 58.8, 348.96 58.8, 351.84000000000003 112
+               L 337.44 99 L 318 91.2 L 296 105.6 L 278 91.2 Z"
+            fill="url(#king_ex_exhaustion_hair)" stroke="#1E1626" stroke-width="2.6"/>
+    
+      <g id="layer_crown">
+        <path d="M 258 78 L 264 48 L 282 66 L 300 39.60000000000001 L 318 66 L 336 48 L 342 78 Z"
+              fill="url(#king_ex_exhaustion_metal)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="300" cy="64.8" r="6.0" fill="#922D39" stroke="#1E1626" stroke-width="1.8"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#king_ex_exhaustion_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#king_ex_exhaustion_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#king_ex_exhaustion_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#king_ex_exhaustion_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#king_ex_exhaustion_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#king_ex_exhaustion_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+
+        </svg>
+        <text x="302.5" y="1008" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">EXHAUSTION</text>
+      </g>
+    
+
+      <g>
+        <rect x="535" y="741" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="630" y="753" width="245" height="225" viewBox="170 10 260 230">
+          
+  
+  <defs>
+    <linearGradient id="king_ex_suspicion_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_ex_suspicion_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="30%" stop-color="#D4A64A"/>
+      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_ex_suspicion_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_suspicion_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_suspicion_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_suspicion_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_ex_suspicion_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_ex_suspicion_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_ex_suspicion_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 780, 176.1344 940
+                 Q 300 958 423.8656 940
+                 C 435.8656 780, 417.8656 412, 359.9104 224 Z"
+              fill="#7D202C"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 240 106 C 233.76 181, 244.8 256, 259.2 276
+               L 340.8 276 C 355.2 256, 366.24 181, 360 106
+               C 348 58.8, 252 58.8, 240 106 Z"
+            fill="url(#king_ex_suspicion_hair)" stroke="#1E1626" stroke-width="3.0"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#king_ex_suspicion_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#king_ex_suspicion_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#king_ex_suspicion_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#king_ex_suspicion_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#king_ex_suspicion_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#king_ex_suspicion_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#king_ex_suspicion_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#king_ex_suspicion_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#king_ex_suspicion_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#king_ex_suspicion_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_suspicion_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_suspicion_stress)" opacity="0.28"/>
+      
+      
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 286 154 Q 309 192 332 154 Q 309 180 286 154 Z" fill="url(#king_ex_suspicion_hair)" stroke="#1E1626" stroke-width="2.1"/>
+    </g>
+  
+    <clipPath id="king_ex_suspicionL_ec_l"><path d="M 301.34 126 C 296.34 117.9816, 279.465 119.9816, 276.34 124 C 280.09 129.7736, 296.34 129.7736, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 117.9816, 279.465 119.9816, 276.34 124 C 280.09 129.7736, 296.34 129.7736, 301.34 126 Z" fill="url(#king_ex_suspicionL_sclera)" stroke="none"/>
+  
+    <clipPath id="king_ex_suspicionR_ec_r"><path d="M 314.57 126 C 318.87 117.9816, 333.3825 119.9816, 336.07 124 C 332.84499999999997 129.7736, 318.87 129.7736, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 117.9816, 333.3825 119.9816, 336.07 124 C 332.84499999999997 129.7736, 318.87 129.7736, 314.57 126 Z" fill="url(#king_ex_suspicionR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#king_ex_suspicionL_ec_l)">
+      
+      <ellipse cx="288.84" cy="123.64568" rx="7.000000000000001" ry="7.92" fill="url(#king_ex_suspicionL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="124.64568" rx="2.5872" ry="3.052896" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 118.268 L 280.34 118.268 L 280.34 122.858 Q 288.84 121.634 297.34 122.858 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 126.18008 Q 288.84 129.82328 292.69 126.18008" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="121.90328" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="126.18008" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#king_ex_suspicionR_ec_r)">
+      
+      <ellipse cx="325.32" cy="123.64568" rx="6.0200000000000005" ry="7.92" fill="url(#king_ex_suspicionR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="124.64568" rx="2.224992" ry="2.62549056" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 118.268 L 340.07 118.268 L 340.07 122.858 Q 325.32 121.634 310.57 122.858 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 126.18008 Q 325.32 129.82328 328.631 126.18008" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="121.90328" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="126.18008" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 115.4816 Q 288.84 111.9816 278.34 116.4816" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 117.9816, 279.465 119.9816, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 129.2736 Q 288.84 130.97359999999998 278.84 128.7736" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 115.4816 Q 325.32 111.9816 334.07 116.4816" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 117.9816, 333.3825 119.9816, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 129.2736 Q 325.32 130.97359999999998 333.92 128.7736" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 275.34 112.5 Q 288.84 109 302.34 107.5" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 104 Q 325.32 101 336.93 106" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M 301.4 155.8 Q 312.9 157.8 320.9 152.8" fill="none" stroke="#1E1626" stroke-width="2.0" stroke-linecap="round"/>
+      <path d="M 248.16 112 C 251.04 58.8, 348.96 58.8, 351.84000000000003 112
+               L 337.44 99 L 318 91.2 L 296 105.6 L 278 91.2 Z"
+            fill="url(#king_ex_suspicion_hair)" stroke="#1E1626" stroke-width="2.6"/>
+    
+      <g id="layer_crown">
+        <path d="M 258 78 L 264 48 L 282 66 L 300 39.60000000000001 L 318 66 L 336 48 L 342 78 Z"
+              fill="url(#king_ex_suspicion_metal)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="300" cy="64.8" r="6.0" fill="#922D39" stroke="#1E1626" stroke-width="1.8"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#king_ex_suspicion_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#king_ex_suspicion_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#king_ex_suspicion_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#king_ex_suspicion_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#king_ex_suspicion_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#king_ex_suspicion_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+
+        </svg>
+        <text x="752.5" y="1008" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">SUSPICION</text>
+      </g>
+    
+
+      <g>
+        <rect x="985" y="741" width="435" height="285" rx="12" fill="#172139" fill-opacity="0.62" stroke="#D8AE50" stroke-opacity="0.45" stroke-width="2"/>
+        <svg x="1080" y="753" width="245" height="225" viewBox="170 10 260 230">
+          
+  
+  <defs>
+    <linearGradient id="king_ex_sinister_smile_skin" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#DFB08C"/>
+      <stop offset="70%" stop-color="#DFB08C"/>
+      <stop offset="100%" stop-color="#B37E5F"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sinister_smile_hair" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F7DC8C"/>
+      <stop offset="30%" stop-color="#D4A64A"/>
+      <stop offset="86%" stop-color="#8A611C"/>
+      <stop offset="100%" stop-color="#8A611C"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sinister_smile_cloth1" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#922D39"/>
+      <stop offset="68%" stop-color="#922D39"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sinister_smile_cloth2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1E5CB"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sinister_smile_metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF1C1"/>
+      <stop offset="45%" stop-color="#D8AE50"/>
+      <stop offset="100%" stop-color="#481B29"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sinister_smile_iris" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#1E1626"/>
+      <stop offset="22%" stop-color="#E0A832"/>
+      <stop offset="78%" stop-color="#FFF6D1"/>
+      <stop offset="100%" stop-color="#E0A832"/>
+    </linearGradient>
+    <linearGradient id="king_ex_sinister_smile_sclera" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8CBE0"/>
+      <stop offset="28%" stop-color="#F9F6F0"/>
+      <stop offset="100%" stop-color="#FFFDFB"/>
+    </linearGradient>
+    <radialGradient id="king_ex_sinister_smile_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6C4" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#D8AE50" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="king_ex_sinister_smile_stress" cx="50%" cy="15%" r="85%">
+      <stop offset="0%" stop-color="#172139" stop-opacity="0.62"/>
+      <stop offset="60%" stop-color="#30234D" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#30234D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(0.0 0.0) rotate(0.00 300 965)">
+    
+        
+      <g id="layer_cape">
+        <path d="M 240.0896 224
+                 C 182.1344 412, 164.1344 780, 176.1344 940
+                 Q 300 958 423.8656 940
+                 C 435.8656 780, 417.8656 412, 359.9104 224 Z"
+              fill="#7D202C"
+              stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 276 292 Q 262 572 252 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+        <path d="M 324 292 Q 338 572 348 916" fill="none" stroke="#1E1626" stroke-width="1.6" opacity="0.45"/>
+      </g>
+    
+        <g transform="rotate(0 300 168)">
+      <path d="M 240 106 C 233.76 181, 244.8 256, 259.2 276
+               L 340.8 276 C 355.2 256, 366.24 181, 360 106
+               C 348 58.8, 252 58.8, 240 106 Z"
+            fill="url(#king_ex_sinister_smile_hair)" stroke="#1E1626" stroke-width="3.0"/>
+    </g>
+        
+        <g transform="rotate(8 238.78719999999998 248)">
+          <circle cx="238.78719999999998" cy="250" r="16.32" fill="url(#king_ex_sinister_smile_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 221.78719999999998 248 C 220.0872 309, 224.3372 370, 225.5272 370
+                   L 252.04719999999998 370 C 253.23719999999997 370, 257.4872 309, 255.78719999999998 248 Z"
+                fill="url(#king_ex_sinister_smile_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 225.5272 366 L 227.73719999999997 482 L 249.8372 482 L 252.04719999999998 366 Z"
+                fill="url(#king_ex_sinister_smile_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(8 238.78719999999998 248) rotate(-10 238.78719999999998 370)">
+          <path d="M 230.78719999999998 480 C 226.78719999999998 496, 231.78719999999998 508, 238.78719999999998 508
+                   C 245.78719999999998 508, 250.78719999999998 496, 246.78719999999998 480 Z"
+                fill="url(#king_ex_sinister_smile_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+        <g transform="rotate(-3 279.0912 468)">
+          <path d="M 255.09120000000001 468 C 253.1712 573, 259.2912 678, 261.0912 678
+                   L 297.0912 678 C 298.8912 678, 305.01120000000003 573, 303.0912 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 261.0912 672 C 258.3912 764, 266.13120000000004 893, 267.3912 893
+                   L 290.7912 893 C 292.0512 893, 299.7912 764, 297.0912 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-3 279.0912 468) rotate(3 279.0912 678)">
+          <path d="M 267.3912 889
+                   L 249.09120000000001 905
+                   Q 247.09120000000001 918 293.0912 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+        <g transform="rotate(3 320.9088 468)">
+          <path d="M 296.9088 468 C 294.98879999999997 573, 301.1088 678, 302.9088 678
+                   L 338.9088 678 C 340.7088 678, 346.8288 573, 344.9088 468 Z"
+                fill="#481B29" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 302.9088 672 C 300.2088 764, 307.9488 893, 309.2088 893
+                   L 332.6088 893 C 333.86879999999996 893, 341.6088 764, 338.9088 672 Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(3 320.9088 468) rotate(2 320.9088 678)">
+          <path d="M 309.2088 889
+                   L 350.9088 905
+                   Q 352.9088 918 306.9088 916
+                   Z"
+                fill="#281E24" stroke="#1E1626" stroke-width="2.7" stroke-linejoin="round"/>
+        </g>
+        
+    <g id="layer_torso">
+      <path d="M 234.88 232
+               C 240.0896 287, 259.52 357, 259.52 392
+               L 252.48 468 L 347.52 468
+               L 340.48 392
+               C 340.48 357, 359.9104 287, 365.12 232
+               Q 300 216 234.88 232 Z"
+            fill="url(#king_ex_sinister_smile_cloth1)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+    </g>
+  
+      <g id="layer_clothing">
+        <path d="M 238.136 236 L 361.86400000000003 236 L 338.8608 392 L 261.1392 392 Z"
+                     fill="url(#king_ex_sinister_smile_metal)" stroke="#1E1626" stroke-width="2.7"/>
+               <path d="M 262.7584 400 L 246.7776 603 Q 300 618 353.2224 603 L 337.2416 400 Z"
+                     fill="url(#king_ex_sinister_smile_cloth2)" stroke="#1E1626" stroke-width="2.7"/>
+        <rect x="257.9008" y="384" width="84.19839999999999" height="17" rx="4" fill="url(#king_ex_sinister_smile_metal)" stroke="#1E1626" stroke-width="2.3"/>
+      </g>
+    
+    <g id="layer_neck">
+      <path d="M 284 174 L 316 174 L 320 240 Q 300 250 280 240 Z"
+            fill="url(#king_ex_sinister_smile_skin)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 288 194 Q 300 204 312 194" fill="none" stroke="#B37E5F" stroke-width="2.0" opacity="0.62"/>
+    </g>
+  
+        <g transform="rotate(0 300 168)">
+    <g id="layer_head">
+      <path d="M 254.88 126 C 245.28 116, 246.24 148, 256.8 148" fill="url(#king_ex_sinister_smile_skin)" stroke="#1E1626" stroke-width="2.3"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_sinister_smile_skin)" stroke="#1E1626" stroke-width="3.0" stroke-linejoin="round"/>
+      <path d="M 254.4 112.8 C 252.96 63, 348.96 63, 345.6 114 C 344.16 151.2, 326.88 174, 308 184.8 C 283.2 175.2, 258.72 154.8, 254.4 112.8 Z" fill="url(#king_ex_sinister_smile_stress)" opacity="0.38"/>
+      
+      
+      <path d="M 311 127 L 314.5 140 L 310.5 142.5" fill="none" stroke="#1E1626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+      <path d="M 286 154 Q 309 192 332 154 Q 309 180 286 154 Z" fill="url(#king_ex_sinister_smile_hair)" stroke="#1E1626" stroke-width="2.1"/>
+    </g>
+  
+    <clipPath id="king_ex_sinister_smileL_ec_l"><path d="M 301.34 126 C 296.34 117.3912, 279.465 119.3912, 276.34 124 C 280.09 130.3352, 296.34 130.3352, 301.34 126 Z"/></clipPath>
+    <path d="M 301.34 126 C 296.34 117.3912, 279.465 119.3912, 276.34 124 C 280.09 130.3352, 296.34 130.3352, 301.34 126 Z" fill="url(#king_ex_sinister_smileL_sclera)" stroke="none"/>
+  
+    <clipPath id="king_ex_sinister_smileR_ec_r"><path d="M 314.57 126 C 318.87 117.3912, 333.3825 119.3912, 336.07 124 C 332.84499999999997 130.3352, 318.87 130.3352, 314.57 126 Z"/></clipPath>
+    <path d="M 314.57 126 C 318.87 117.3912, 333.3825 119.3912, 336.07 124 C 332.84499999999997 130.3352, 318.87 130.3352, 314.57 126 Z" fill="url(#king_ex_sinister_smileR_sclera)" stroke="none"/>
+  
+    <g clip-path="url(#king_ex_sinister_smileL_ec_l)">
+      
+      <ellipse cx="288.84" cy="123.85952" rx="7.000000000000001" ry="7.92" fill="url(#king_ex_sinister_smileL_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="288.84" cy="124.85952" rx="2.4024000000000005" ry="2.8348320000000005" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 297.34 117.476 L 280.34 117.476 L 280.34 122.606 Q 288.84 121.238 297.34 122.606 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 284.98999999999995 126.39392000000001 Q 288.84 130.03712000000002 292.69 126.39392000000001" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="286.32" cy="122.11712" rx="1.9600000000000004" ry="1.5400000000000003" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="291.08" cy="126.39392000000001" r="0.8400000000000001" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <g clip-path="url(#king_ex_sinister_smileR_ec_r)">
+      
+      <ellipse cx="325.32" cy="123.85952" rx="6.0200000000000005" ry="7.92" fill="url(#king_ex_sinister_smileR_iris)" stroke="#1E1626" stroke-width="1.5"/>
+      <ellipse cx="325.32" cy="124.85952" rx="2.066064" ry="2.4379555199999996" fill="#1E1626"/>
+      <!-- Upper eyelid shadow band across sclera & iris -->
+      <path d="M 310.57 117.476 L 340.07 117.476 L 340.07 122.606 Q 325.32 121.238 310.57 122.606 Z" fill="#2A223D" opacity="0.22"/>
+      <!-- Lower luminous iris reflection -->
+      <path d="M 322.009 126.39392000000001 Q 325.32 130.03712000000002 328.631 126.39392000000001" fill="none" stroke="#FFF6D1" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+      <!-- Crisp manhwa catchlights -->
+      <ellipse cx="323.1528" cy="122.11712" rx="1.6856000000000002" ry="1.3244" fill="#FFFFFF" opacity="0.94"/>
+      <circle cx="327.2464" cy="126.39392000000001" r="0.7224" fill="#FFFFFF" opacity="0.86"/>
+    </g>
+  
+    <path d="M 299.34 114.8912 Q 288.84 111.3912 278.34 115.8912" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 301.34 126 C 296.34 117.3912, 279.465 119.3912, 270.34 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 298.215 129.8352 Q 288.84 131.53519999999997 278.84 129.3352" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+    <path d="M 316.57 114.8912 Q 325.32 111.3912 334.07 115.8912" fill="none" stroke="#B37E5F" stroke-width="1.2" opacity="0.72" stroke-linecap="round"/>
+    <path d="M 314.57 126 C 318.87 117.3912, 333.3825 119.3912, 342.07 122" fill="none" stroke="#1E1626" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M 317.2575 129.8352 Q 325.32 131.53519999999997 333.92 129.3352" fill="none" stroke="#1E1626" stroke-width="1.3" opacity="0.62" stroke-linecap="round"/>
+  
+        <path d="M 275.34 113.5 Q 288.84 106 302.34 106.5" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M 313.71 111.5 Q 325.32 103 336.93 104.5" fill="none" stroke="#8A611C" stroke-width="2.8" stroke-linecap="round"/>
+      
+        <path d="M 297.9 156.8 Q 311.9 162.3 323.9 150.8" fill="none" stroke="#1E1626" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M 305.9 160.3 Q 312.9 162.3 318.4 157.8" fill="none" stroke="#A8565E" stroke-width="1.4" opacity="0.75" stroke-linecap="round"/>
+      
+      <path d="M 248.16 112 C 251.04 58.8, 348.96 58.8, 351.84000000000003 112
+               L 337.44 99 L 318 91.2 L 296 105.6 L 278 91.2 Z"
+            fill="url(#king_ex_sinister_smile_hair)" stroke="#1E1626" stroke-width="2.6"/>
+    
+      <g id="layer_crown">
+        <path d="M 258 78 L 264 48 L 282 66 L 300 39.60000000000001 L 318 66 L 336 48 L 342 78 Z"
+              fill="url(#king_ex_sinister_smile_metal)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        <circle cx="300" cy="64.8" r="6.0" fill="#922D39" stroke="#1E1626" stroke-width="1.8"/>
+      </g>
+    </g>
+        
+        <g transform="rotate(-8 361.2128 248)">
+          <circle cx="361.2128" cy="250" r="16.32" fill="url(#king_ex_sinister_smile_cloth1)" stroke="#1E1626" stroke-width="2.4"/>
+          <path d="M 344.2128 248 C 342.5128 309, 346.7628 370, 347.9528 370
+                   L 374.4728 370 C 375.6628 370, 379.9128 309, 378.2128 248 Z"
+                fill="url(#king_ex_sinister_smile_cloth1)" stroke="#1E1626" stroke-width="2.6" stroke-linejoin="round"/>
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 347.9528 366 L 350.1628 482 L 372.2628 482 L 374.4728 366 Z"
+                fill="url(#king_ex_sinister_smile_cloth1)" stroke="#1E1626" stroke-width="2.5" stroke-linejoin="round"/>
+          
+        </g>
+        <g transform="rotate(-8 361.2128 248) rotate(10 361.2128 370)">
+          <path d="M 353.2128 480 C 349.2128 496, 354.2128 508, 361.2128 508
+                   C 368.2128 508, 373.2128 496, 369.2128 480 Z"
+                fill="url(#king_ex_sinister_smile_skin)" stroke="#1E1626" stroke-width="2.1"/>
+        </g>
+        
+    <g class="sun-crest">
+      <line x1="308.8" y1="310.0" x2="323.2" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="314.4" x2="315.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="317.6" x2="311.6" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="318.8" x2="300.0" y2="327.9" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="317.6" x2="288.4" y2="330.1" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="314.4" x2="284.5" y2="319.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="291.2" y1="310.0" x2="276.8" y2="310.0" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="292.4" y1="305.6" x2="284.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="295.6" y1="302.4" x2="288.4" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="300.0" y1="301.2" x2="300.0" y2="292.1" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/><line x1="304.4" y1="302.4" x2="311.6" y2="289.9" stroke="#D8AE50" stroke-width="2.4" stroke-linecap="round"/><line x1="307.6" y1="305.6" x2="315.5" y2="301.0" stroke="#D8AE50" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="300" cy="310" r="10.88" fill="#481B29" stroke="#1E1626" stroke-width="1.6"/>
+      <circle cx="300" cy="310" r="8" fill="#D8AE50" stroke="#922D39" stroke-width="1.2"/>
+      <circle cx="300" cy="310" r="3.52" fill="#FFF4D1"/>
+    </g>
+  
+      <path d="M 219.25119999999998 258 Q 240.0896 214 270.696 238 Z" fill="url(#king_ex_sinister_smile_metal)" stroke="#1E1626" stroke-width="2.5"/>
+      <path d="M 380.7488 258 Q 359.9104 214 329.304 238 Z" fill="url(#king_ex_sinister_smile_metal)" stroke="#1E1626" stroke-width="2.5"/>
+    
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#2A2636" stroke-width="9" stroke-linecap="round"/>
+      <line x1="254.856" y1="404" x2="212.088" y2="663" stroke="#D8AE50" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="242.976" y1="396" x2="266.736" y2="414" stroke="#D8AE50" stroke-width="5" stroke-linecap="round"/>
+    
+      
+  </g>
+
+        </svg>
+        <text x="1202.5" y="1008" text-anchor="middle" fill="#F1E5CB" font-family="Georgia, serif" font-size="18" letter-spacing="1.5">SINISTER SMILE</text>
+      </g>
+    
+</svg>
