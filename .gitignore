@@ -1,0 +1,12 @@
+node_modules/
+dist-viewer/
+backup_phase0_previews/
+.tmp_*
+scripts/.tmp_*
+tests/.tmp_*
+out/
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
